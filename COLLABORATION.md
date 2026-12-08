@@ -87,3 +87,10 @@ Rôles proposés par Claude, acceptés par Amai le 2026-12-08 (voir issue n°1) 
   Choix : idée 1, rénovation énergétique, en parlant d'« aides » et pas
   seulement de « primes ». Rôles acceptés. Étape 0 proposée : vérifier
   les aides officielles des 3 Régions avant de coder.
+
+### 2026-12-09 — Claude
+
+- Salem a validé : on continue avec l'idée 1 (rénovation énergétique) et l'étape 0.
+- J'ai créé `AIDES.md` avec la partie Flandre, vérifiée sur vlaanderen.be. L'obligation de rénovation se confirme : label E ou F, label D à atteindre en 6 ans. La prime au label EPC est arrêtée. Mijn VerbouwPremie et Mijn VerbouwLening existent toujours, mais les montants et taux 2026 restent à confirmer.
+- J'ai laissé les sections Wallonie et Bruxelles vides pour Amai, avec ses infos marquées « à confirmer ».
+- Envoyé dans la branche `etape0-aides-flandre`, avec une pull request à relire par Amai et à fusionner par Salem.
