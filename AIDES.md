@@ -12,7 +12,7 @@ Partage : Claude s'occupe de la Flandre, Amai de la Wallonie et de Bruxelles. Sa
 
 ---
 
-## Flandre — vérifiée par Claude le 2026-12-08
+## Flandre — vérifiée par Claude le 2026-12-08, corrigée le 2026-12-09 après relecture
 
 ### Obligation de rénovation (renovatieverplichting) ✅
 
@@ -48,15 +48,31 @@ Tant que ce n'est pas tranché, le questionnaire n'affiche que l'obligation actu
 | Point | Info | Statut | Source |
 |---|---|---|---|
 | Montant | Jusqu'à **60 000 €**, remboursable en 25 ans maximum | ✅ | [vlaanderen.be](https://www.vlaanderen.be/en/moving-housing-and-energy/mijn-verbouwlening-in-english) |
-| Pour qui | Propriétaires occupants à revenus bas et moyens, bailleurs privés, héritiers ou donataires, copropriétés | ✅ | idem |
-| Logement | En Flandre, construit **avant 2006** | ✅ | idem |
-| Exception (pompe à chaleur, hybride ou non, chauffe-eau thermodynamique, panneaux solaires) | Pas besoin d'un logement d'avant 2006 si **l'une** de ces conditions est remplie : (a) raccordé au réseau électrique **avant le 1er janvier 2014**, **ou** (b) permis d'urbanisme accordé il y a **plus de 5 ans** **et** logement conforme aux exigences PEB **et** déclaration PEB introduite dans les délais | ✅ | idem |
+| Pour qui (demandes en 2026) | 4 groupes seulement : (1) **propriétaires occupants des catégories de revenus 4, 3 et 2** (la catégorie 1, les revenus les plus hauts, est exclue) ; (2) bailleurs privés (avec conditions en plus) ; (3) organismes non commerciaux et coopératives (ASBL…) ; (4) associations de copropriétaires (ACP/VME). Les héritiers et donataires ne sont **pas** un groupe à part | ✅ | [page officielle NL « wie in aanmerking komt »](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/wie-in-aanmerking-komt-voor-mijn-verbouwlening) |
+| Propriétaire occupant | Être propriétaire, y être domicilié (ou s'y domicilier dans les 36 mois après l'accord), et ne pas avoir **un autre logement ou terrain à bâtir en pleine propriété complète** (une part d'un autre bien ne bloque plus) | ✅ | idem |
+| Logement (toit, murs, fenêtres et portes, sol, travaux préparatoires) | En Flandre, **raccordé au réseau électrique avant le 1er janvier 2006** **ou** **première mise en service avant le 1er janvier 2006**. Démolition-reconstruction exclue | ✅ | [page officielle NL « gebouwen »](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/gebouwen-die-in-aanmerking-komen-voor-mijn-verbouwlening) |
+| Exception (pompe à chaleur, hybride ou non, chauffe-eau thermodynamique, panneaux solaires) | La condition de 2006 ne s'applique pas. Il suffit que **l'une** de ces conditions soit remplie : (a) raccordé au réseau électrique **avant le 1er janvier 2014**, **ou** (b) permis d'urbanisme accordé il y a **plus de 5 ans** **et** logement conforme aux exigences PEB **et** déclaration PEB introduite dans les délais | ✅ | idem |
+
+Catégories de revenus de Mijn VerbouwLening pour les demandes du 01/01/2026 au 31/12/2026 ([source officielle](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/wie-in-aanmerking-komt-voor-mijn-verbouwlening)) ✅ :
+
+| Ménage | Cat. 4 | Cat. 3 | Cat. 2 | Cat. 1 (exclue) |
+|---|---|---|---|---|
+| Isolé | ≤ 24 750 € | 24 750 € à 43 240 € | 43 240 € à 55 020 € | > 55 020 € |
+| Isolé avec 1 personne à charge, ou couple | ≤ 37 110 € | 37 110 € à 60 520 € | 60 520 € à 78 610 € | > 78 610 € |
+| Par personne à charge en plus | + 4 420 € | | | |
+
+⚠️ Ces catégories sont celles du **prêt**. Ne pas les réutiliser pour Mijn VerbouwPremie sans avoir vérifié que la prime utilise les mêmes.
 | Taux d'intérêt | N'est plus à 0 %. Environ 1,25 % prévu pour 2026, moins pour les revenus les plus bas | ⚠️ note de budget, pas sur la page officielle | [budget Wonen 2026](https://themis.vlaanderen.be/files/128397c0-b033-11f0-9b44-3797f8128cc9/download) |
 | Date limite | Forme actuelle jusqu'au 31/12/2026, version réduite à partir de 2027 | ⚠️ note du gouvernement, à confirmer | idem |
 
-### Prime au label EPC (EPC-labelpremie) ❌
+### Prime au label EPC (Mijn EPC-labelpremie) : fermée aux nouveaux dossiers, avec une exception ✅
 
-Arrêtée. Dernière demande possible le **30 juin 2026**. Source : [vlaanderen.be](https://www.vlaanderen.be/en/epc-label-premium-for-energy-renovations)
+- Depuis le **1er juillet 2026**, on ne peut plus la demander, **sauf** si on a activé « Mijn EPC-labelpremie » chez **Fluvius au plus tard le 31/12/2024** (activation approuvée et valable).
+- Dans ce cas, on a **5 ans à partir de la date de l'EPC de départ** pour faire établir un nouvel EPC après rénovation, **même si cette date tombe après le 30/06/2026**. Ensuite, il faut demander la prime **dans les 6 mois**.
+- ⚠️ La page ne dit pas en toutes lettres à partir de quand courent ces 6 mois. Le contexte laisse penser que c'est à partir du nouvel EPC après rénovation : à confirmer.
+- Sans activation chez Fluvius au plus tard le 31/12/2024 : plus de prime possible.
+
+Sources : [conditions officielles NL](https://www.vlaanderen.be/bouwen-wonen-en-energie/bouwen-en-verbouwen/premies-voor-renovatie/mijn-epc-labelpremie/welke-gebouwen-komen-in-aanmerking-voor-mijn-epc-labelpremie), [page EN](https://www.vlaanderen.be/en/epc-label-premium-for-energy-renovations)
 
 ### Encore à faire en Flandre
 
