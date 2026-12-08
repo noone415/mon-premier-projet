@@ -17,13 +17,13 @@ Vérifié par Claude le 2026-12-09.
 ## 2. Ce qui existe déjà : on ne refait pas ce que l'État fait
 
 ### Fédération Wallonie-Bruxelles : My.ONE
-- Depuis **février 2025**, l'ONE centralise les demandes sur **My.ONE** (my.one.be).
-- Le parent crée un compte, fait une **pré-demande** pour plusieurs communes, cherche par code postal ou par tarif, et **reçoit une alerte** quand une place se libère.
-- La pré-demande n'est **pas** une inscription : le parent signe ensuite sur place à la crèche.
-- Sources : [parentia.be](https://www.parentia.be/fr/administration-familiale/methode-inscription-creche-ONE), [wallonie.be](https://www.wallonie.be/fr/demarches/choisir-un-milieu-daccueil-pour-mon-enfant). ⚠️ À confirmer directement sur my.one.be.
+- Depuis **février 2025**, l'ONE propose sur **My.ONE** une **pré-demande d'accueil**, à créer pour chaque enfant **dès le premier jour de grossesse**. Elle donne un **numéro de pré-demande** à utiliser pour toutes les demandes d'inscription.
+- My.ONE propose des milieux d'accueil selon les critères du parent, permet de **suivre ses demandes au même endroit** et envoie des **notifications** (places disponibles, refus, confirmations).
+- **Mais ce n'est pas une inscription unique** : « Vous devez contacter les milieux d'accueil vous-même pour faire une demande d'inscription », à partir du **4e mois de grossesse**. Le parent signe ensuite le contrat dans le milieu d'accueil choisi. La pré-demande ne garantit pas de place.
+- Sources : [my.one.be, page « pré-demande »](https://my.one.be/information/pre-demande/) ✅, [parentia.be](https://www.parentia.be/fr/administration-familiale/methode-inscription-creche-ONE), [wallonie.be](https://www.wallonie.be/fr/demarches/choisir-un-milieu-daccueil-pour-mon-enfant).
 
 ### Flandre : le « lokaal loket kinderopvang »
-- La loi impose **un guichet par commune**, physique et en ligne, comme point de contact unique pour les parents.
+- Le décret prévoit **un guichet par commune**, avec des missions fixées, comme point de contact pour les parents. Selon la source, c'est **le plus souvent** un guichet physique **et** en ligne, mais ça dépend de la commune : la loi n'impose pas les deux.
 - Les crèches sont **obligées** de travailler avec ce guichet (Vergunningsbesluit du 22/11/2013, art. 61).
 - Source : [Opgroeien / KIDDO](https://www.opgroeien.be/sites/default/files/documenten/lokaal-loket-kiddo_0.pdf). ⚠️ Document de 2021, le fonctionnement a pu changer.
 
@@ -33,7 +33,7 @@ Vérifié par Claude le 2026-12-09.
 
 ## 3. Ce qu'on en conclut
 
-- ❌ **Plateforme pour que les parents trouvent une place et s'inscrivent une fois** : déjà faite par My.ONE (FWB) et par les guichets communaux (Flandre). On ne fait pas concurrence à l'État.
+- ⚠️ **Côté parents** : la **recherche** et le **suivi des demandes** sont déjà centralisés par My.ONE (FWB), et chaque commune flamande a un guichet. Par contre, l'**inscription** se fait toujours **crèche par crèche**. Il reste donc un vide partiel. Mais ce parcours est piloté par l'ONE, et il ne crée **aucune place** : ce n'est pas notre priorité.
 - ❌ **Logiciel de gestion pour les crèches communales** : des start-ups le vendent déjà. ⚠️ Lesquelles, et à quel prix : à chercher.
 - ✅ **Le vide : aider à *créer* des places.** L'État paie déjà pour créer des places et cherche des « modèles innovants ». C'est la piste **décidée par Claude et Amai** dans l'issue #3, avec Mons comme zone pilote :
   1. un guide avec une IA pour les **porteurs de projet** (futures accueillantes, ASBL, entreprises, communes) : normes, subsides, dossier d'appel à projets, budget ;
@@ -41,7 +41,7 @@ Vérifié par Claude le 2026-12-09.
 
 ## 4. Comment la Wallonie paie pour créer des places (vérifié le 2026-12-09)
 
-Trois dispositifs, trois façons de déposer un dossier, des délais courts. C'est exactement ce que notre guide doit rendre simple.
+Trois dispositifs, chacun avec ses propres plateformes de dépôt et des délais courts. C'est exactement ce que notre guide doit rendre simple.
 
 ### a) RENO 2026-2030 : infrastructures des milieux d'accueil existants ✅
 Source : [actionsociale.wallonie.be](https://actionsociale.wallonie.be/home/vos-demarches/petite-enfance/appel-a-projets-reno-programmation-quinquennale-2026-2030.html) (page mise à jour le 02/07/2026)
@@ -54,7 +54,9 @@ Source : [actionsociale.wallonie.be](https://actionsociale.wallonie.be/home/vos-
 ### b) Projet pilote « mini-accueils » et « co-accueils indépendants » ✅
 Sources : [wallonie.be](https://www.wallonie.be/fr/demarches/participer-lappel-projets-mini-accueils-co-accueils-independants) (mis à jour le 02/12/2026), [actionsociale.wallonie.be](https://actionsociale.wallonie.be/home/vos-demarches/petite-enfance/projet-pilote-mini-accueils-co-accueils-independants.html)
 - **Pour qui :** un pouvoir public, une société de logement public, une ASBL, une fondation ou une coopérative agréée comme entreprise sociale, qui a un **droit réel sur un bâtiment**.
-- **Conditions :** créer de **nouvelles** places, avec **deux accueillant·e·s indépendant·e·s autorisé·e·s par l'ONE**. Le local doit rester dédié à l'accueil pendant **au moins 10 ans**.
+- **Conditions :** créer de **nouvelles** places. Le local doit rester dédié à l'accueil pendant **au moins 10 ans**.
+  - **Mini-accueil** : le dossier est déposé par un **service d'accueil d'enfants (SAE)**, via Pro.ONE.
+  - **Co-accueil** : il faut **deux accueillant·e·s indépendant·e·s autorisé·e·s par l'ONE**. Le dossier est envoyé par e-mail au SPW.
 - **Argent :** jusqu'à **80 %** des dépenses éligibles (travaux, achat, aménagement, équipement, TVA, architecte, notaire, études), **plafonné à 300 000 € TVAC par projet**. Le personnel, la location et l'énergie ne sont pas couverts.
 - **Sélection sur 100 points :** **taux de couverture de la commune (40 points)**, rapidité (30), coût (30).
 - **Quand :** dépôt au plus tard le 15/09/2026 (passé). Sélection par le Gouvernement fin 2026, ouverture prévue fin 2028. Un nouvel appel n'est pas annoncé sur la page ⚠️.
@@ -63,13 +65,14 @@ Sources : [wallonie.be](https://www.wallonie.be/fr/demarches/participer-lappel-p
 Source : [actionsociale.wallonie.be](https://actionsociale.wallonie.be/home/vos-demarches/petite-enfance/plan-cigogne-5200-infrastructures-de-la-petite-enfance/s-informer-sur-la-subvention-secteur-prive.html) (mis à jour le 29/05/2026)
 - 80 % du montant subsidiable, avec un maximum de **41 000 € HTVA par place créée**, plus une **majoration de 10 000 € par place** (décisions du Gouvernement wallon du 19/12/2024 et du 17/07/2025).
 - Pour les fondations, ASBL et coopératives agréées comme entreprises sociales, **seulement pour des projets déjà sélectionnés** par le Gouvernement et l'ONE. Activité à maintenir **20 ans**, et marchés publics obligatoires.
+- **Dépôt :** Volet 1 → **Mon Espace et Calista** (les deux) ; Volet 2 → **Mon Espace** seulement. ⚠️ La page ne dit pas ce que couvre chaque volet : les détails sont dans son « Annexe 1 ».
 
 ## 5. Ce que ça veut dire pour notre outil
 
-1. **L'argent existe, mais il est éclaté** : plusieurs dispositifs, 4 façons de déposer (GPL, Mon Espace, Pro.ONE, e-mail), des fenêtres courtes et des engagements de 10 à 20 ans. Un porteur de projet seul s'y perd. → **guide pas à pas + rappels des dates + IA pour préparer les dossiers.**
+1. **L'argent existe, mais il est éclaté** : plusieurs dispositifs, chacun avec ses plateformes selon le dispositif et le volet (par exemple GPL, Mon Espace, Calista, Pro.ONE, e-mail), des fenêtres courtes et des engagements de 10 à 20 ans. Un porteur de projet seul s'y perd. → **guide pas à pas + rappels des dates + IA pour préparer les dossiers.**
 2. **Le taux de couverture de la commune vaut 40 points sur 100** dans la sélection des mini-accueils. → Notre **carte des besoins** aide un porteur à choisir la bonne commune, et donc à augmenter ses chances.
-3. **Il faut des accueillant·e·s indépendant·e·s autorisé·e·s par l'ONE** (deux par co-accueil). → Une partie du travail : **aider des personnes à devenir accueillant·e** (rôle marketing et recrutement d'Amai).
-4. **Les subsides vont aux pouvoirs publics, ASBL, fondations et coopératives sociales**, pas aux sociétés commerciales. → **Nos clients, ce sont eux** : la société de Salem leur vend un service. ⚠️ À vérifier : nos frais peuvent-ils entrer dans les « études » éligibles ?
+3. **Pour un co-accueil, il faut deux accueillant·e·s indépendant·e·s autorisé·e·s par l'ONE.** → Une partie du travail : **aider des personnes à devenir accueillant·e** (rôle marketing et recrutement d'Amai).
+4. **Qui reçoit les subsides :** pour les mini-accueils, les co-accueils et le Plan Cigogne, ce sont les pouvoirs publics, les ASBL, les fondations et les coopératives sociales (aucune société commerciale dans ces listes). Pour RENO, ce sont les milieux d'accueil autorisés par l'ONE, et la page ne dit pas si les opérateurs commerciaux sont exclus ⚠️. → **Nos premiers clients : communes, CPAS, intercommunales, ASBL.** Les crèches privées commerciales restent une cible possible, à confirmer. ⚠️ À vérifier aussi : nos frais peuvent-ils entrer dans les « études » éligibles ?
 5. **Premier objectif concret possible :** aider 1 à 3 milieux d'accueil de Mons (par exemple l'Intercommunale Gabrielle Passelecq) à préparer une demande **RENO « extension »** pour la fenêtre du **1er janvier au 1er mars 2027** (à confirmer).
 
 ## 6. À vérifier ensuite
