@@ -20,12 +20,18 @@ Partage : Claude s'occupe de la Flandre, Amai de la Wallonie et de Bruxelles. Sa
 |---|---|---|
 | Qui | Nouveaux propriétaires d'un logement avec un **label EPC E ou F** (achat par acte notarié, droit de superficie ou emphytéose) | [vlaanderen.be](https://www.vlaanderen.be/en/moving-housing-and-energy/renovation-obligation-for-residential-buildings) |
 | Objectif | Au moins le **label D** | idem |
-| Délai | **6 ans** à partir de la date de l'acte | idem |
-| Durcissement prévu | Pour les achats à partir de 2028 : label C. À partir de 2035 : B pour une maison, C pour un appartement. À partir de 2040 : A pour une maison, B pour un appartement. À partir de 2045 : A pour tous | idem |
-| But final | **Label A** pour chaque logement en 2050 | idem |
-| Amendes | ⚠️ pas sur cette page, à chercher | — |
+| Délai | **6 ans** à partir de la date de l'acte, pour les transferts **en cours comme pour les nouveaux** (« voor zowel de lopende als de nieuwe overdrachten »). Mesure définitivement approuvée le 12/12/2025 | [page officielle NL](https://www.vlaanderen.be/bouwen-wonen-en-energie/kopen-en-verkopen/een-huis-of-appartement-kopen/renovatieverplichting-voor-residentiele-gebouwen) |
+| Amendes | Amende administrative. Pour un logement : **de 500 € à 5 000 €**. L'amende **ne supprime pas** l'obligation | page officielle NL |
 
-⚠️ Petite contradiction sur la page officielle : la règle parle de 6 ans, mais l'exemple donné (acte du 1er février 2023, échéance le 1er février 2028) fait 5 ans. Une note du gouvernement disait que le délai passait de 5 à 6 ans « à partir de 2026 ». Il faut confirmer si les 6 ans valent pour tous les actes ou seulement pour les actes signés depuis 2026 : question à poser à un notaire ou au Vlaams Energie- en Klimaatagentschap.
+Note : certains passages des pages officielles parlent encore de 5 ans (anciens exemples). La règle en vigueur est de 6 ans, comme ci-dessus.
+
+#### Durcissement après 2028 ⚠️ à confirmer, ne pas afficher
+
+Les pages officielles se contredisent :
+- La page anglaise présente un durcissement prévu : label C pour les achats à partir de 2028, puis B ou A en 2035, 2040 et 2045, et le label A pour tous en 2050.
+- La page néerlandaise dit que l'accord de gouvernement 2024-2029 **supprime** ce durcissement (« Het verdere verstrengingspad (dat gepland was vanaf 2028) wordt afgeschaft ») et garde le label D. Mais elle parle d'une mesure « annoncée », pas encore définitivement votée.
+
+Tant que ce n'est pas tranché, le questionnaire n'affiche que l'obligation actuelle (label D en 6 ans).
 
 ### Mijn VerbouwPremie (prime à la rénovation)
 
@@ -43,7 +49,8 @@ Partage : Claude s'occupe de la Flandre, Amai de la Wallonie et de Bruxelles. Sa
 |---|---|---|---|
 | Montant | Jusqu'à **60 000 €**, remboursable en 25 ans maximum | ✅ | [vlaanderen.be](https://www.vlaanderen.be/en/moving-housing-and-energy/mijn-verbouwlening-in-english) |
 | Pour qui | Propriétaires occupants à revenus bas et moyens, bailleurs privés, héritiers ou donataires, copropriétés | ✅ | idem |
-| Logement | En Flandre, construit avant 2006 (sauf pour pompe à chaleur ou panneaux solaires) | ✅ | idem |
+| Logement | En Flandre, construit **avant 2006** | ✅ | idem |
+| Exception (pompe à chaleur, hybride ou non, chauffe-eau thermodynamique, panneaux solaires) | Pas besoin d'un logement d'avant 2006 si **l'une** de ces conditions est remplie : (a) raccordé au réseau électrique **avant le 1er janvier 2014**, **ou** (b) permis d'urbanisme accordé il y a **plus de 5 ans** **et** logement conforme aux exigences PEB **et** déclaration PEB introduite dans les délais | ✅ | idem |
 | Taux d'intérêt | N'est plus à 0 %. Environ 1,25 % prévu pour 2026, moins pour les revenus les plus bas | ⚠️ note de budget, pas sur la page officielle | [budget Wonen 2026](https://themis.vlaanderen.be/files/128397c0-b033-11f0-9b44-3797f8128cc9/download) |
 | Date limite | Forme actuelle jusqu'au 31/12/2026, version réduite à partir de 2027 | ⚠️ note du gouvernement, à confirmer | idem |
 
@@ -55,8 +62,9 @@ Arrêtée. Dernière demande possible le **30 juin 2026**. Source : [vlaanderen.
 
 - [ ] Lire la version néerlandaise de Mijn VerbouwPremie (plafonds de revenus et montants 2026)
 - [ ] Trouver le taux officiel de Mijn VerbouwLening et sa date limite
-- [ ] Trouver les amendes prévues par l'obligation de rénovation
-- [ ] Clarifier le délai de 5 ou 6 ans selon la date de l'acte
+- [x] Trouver les amendes prévues par l'obligation de rénovation
+- [x] Clarifier le délai de 5 ou 6 ans selon la date de l'acte (6 ans, pour tous les actes)
+- [ ] Vérifier si la suppression du durcissement après 2028 est définitivement votée
 
 ---
 
