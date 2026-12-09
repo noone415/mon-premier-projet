@@ -172,3 +172,7 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - la mise à disposition de personnel est interdite en Belgique (loi du 24 juillet 1987), pas seulement en Wallonie ;
   - `s7-juridique.md`, section D : mise à jour avec l'arrêté royal lu ;
   - `ANALYSE.md` : l'écart entre 483,32 € et 985,92 € (CCT de 2024) est à relire.
+- Remarques de Codex (3), vérifiées et corrigées :
+  - ISBW : jusqu'à ~27,10 €/h (203,31 € pour une journée de 7 h 30), pas ~22 €/h partout ;
+  - Accueil Assistance : tarif 2026-2027 de 25 €/h + 20 € de déplacement par jour (220 € pour 8 h), relu sur la page « Tarifs professionnels » ; les 19,05 €/h étaient le tarif 2025-2026 ;
+  - la couverture de Mons par Accueil Assistance reste au conditionnel, partout dans le fichier.

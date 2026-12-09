@@ -8,11 +8,11 @@
 ## En bref
 
 - **À Mons, personne ne fait déjà ce travail pour les autres crèches.** Les grosses structures (IRSIA, Intercommunale Gabrielle Passelecq, CPAS) ont chacune leur solution **interne** : des puéricultrices volantes ou une réserve de recrutement pour leurs propres crèches. Les petites crèches indépendantes n'ont rien.
-- **En Wallonie, deux services ressemblent à S7, mais rien n'indique qu'ils couvrent Mons :** les « Puéricultrices relais » de l'ISBW (réservées au Brabant wallon, ~22 €/h) et « Accueil Assistance » de Promemploi (Arlon, province de Luxembourg, ~19 €/h + déplacement ; ⚠️ zone exacte à confirmer par téléphone). Ce sont les deux modèles à battre.
+- **En Wallonie, deux services ressemblent à S7, mais rien n'indique qu'ils couvrent Mons :** les « Puéricultrices relais » de l'ISBW (réservées au Brabant wallon, ~22 à 27 €/h) et « Accueil Assistance » de Promemploi (Arlon, province de Luxembourg, 25 €/h + déplacement en 2026 ; ⚠️ zone exacte à confirmer par téléphone). Ce sont les deux modèles à battre.
 - **L'intérim généraliste existe** (Bruxelles, Brabant wallon, Flandre), mais les prix ne sont pas publics et rien n'indique une activité à Mons. Le coût estimé est de 28 à 37 €/h (voir `s7-juridique.md`).
 - **En France,** le marché est plus mûr : une agence spécialisée (Mila Intérim, réponse en 2 h en urgence) et une plateforme gratuite pour les crèches (Claia, la crèche embauche directement en CDD). Même là, 13 500 ETP manquent (Cnaf, décembre 2024).
 - **Aux Pays-Bas,** ce sont surtout des « flexpools » internes aux grands opérateurs, complétés par des agences avec app. Le pool ne crée pas de personnel, il ne fait que le répartir.
-- **Conclusion honnête :** S7 ne duplique rien à Mons, il comble un vide — à condition d'être plus rapide et plus simple que l'ISBW, moins cher que l'intérim, et de résoudre d'abord le vrai goulot : trouver les remplaçantes.
+- **Conclusion honnête :** S7 ne duplique rien à Mons (d'après tout ce qui a été trouvé), il comble un vide — à condition d'être plus rapide et plus simple que l'ISBW, moins cher que l'intérim, et de résoudre d'abord le vrai goulot : trouver les remplaçantes.
 
 ---
 
@@ -23,7 +23,7 @@
 - **Qui / zone :** Intercommunale sociale du Brabant wallon (ISBW). Réservé aux milieux d'accueil collectifs autorisés par l'ONE **situés en Brabant wallon uniquement**. Le service se décrit lui-même comme « une formule unique dans notre province ». ✅
 - **Comment ça marche :** 4 puéricultrices relais salariées par l'ISBW (3 ETP) + 1 coordinatrice. Convention annuelle obligatoire (minimum 15 jours réservés par an pour le 1er milieu d'accueil, 8 jours pour un milieu supplémentaire du même pouvoir organisateur). Chaque relais est affectée à des milieux prioritaires (visage familier, fiche d'observation du milieu). Journée de familiarisation obligatoire avant la 1re prestation. Prestations de 8 h à 18 h, lundi-vendredi, 7 h 30 de travail par jour. Pas de week-end, fermé entre Noël et Nouvel An. ✅
 - **Qui paie :** le milieu d'accueil. Facturation trimestrielle par anticipation, selon les jours réservés ; les jours non utilisés ne sont pas remboursés (reportables au trimestre suivant seulement). ✅
-- **Combien (public) :** montants 2024, indexés chaque année. Milieu aux barèmes ONE : **168,30 €/jour** (139,12 € + 29,18 € de déplacement), soit environ 22,40 €/h. Milieu hors barèmes ONE : 168,30 € à **203,31 €/jour** selon la participation financière des parents. Journée de familiarisation : 98,74 € à 116,25 €. Heures supplémentaires : 40 €/h. Journée supplémentaire hors quota : +5 €. ✅
+- **Combien (public) :** montants 2024, indexés chaque année. Milieu aux barèmes ONE : **168,30 €/jour** (139,12 € + 29,18 € de déplacement), soit environ 22,40 €/h. Milieu hors barèmes ONE : 168,30 € à **203,31 €/jour** selon la participation financière des parents, soit jusqu'à environ 27,10 €/h. Journée de familiarisation : 98,74 € à 116,25 €. Heures supplémentaires : 40 €/h. Journée supplémentaire hors quota : +5 €. ✅
 - **En combien de temps :** réponse sous 24 h ouvrables. Urgence (demande introduite la veille) : réponse au plus tard à 12 h 30 le jour de l'appel. Une demande ne peut pas dépasser 5 jours consécutifs. Si le quota trimestriel est épuisé, confirmation seulement la veille à midi, et de façon non prioritaire. ✅
 - **Limites :** capacité minuscule (3 ETP pour tout le Brabant wallon), convention + quota annuel obligatoires, pas de remplacement pour un manque structurel, la relais n'est jamais seule dans le milieu d'accueil. ✅
 - **Ce que S7 ferait de différent :** pas de convention annuelle ni de quota minimum ; une réponse le matin même, sans attendre 24 h ; un vivier plus large que 3 ETP ; des horaires dès 7 h – 7 h 30 (les crèches ouvrent souvent avant 8 h).
@@ -35,7 +35,7 @@
 - **Qui / zone :** ASBL Promemploi, basée à Arlon. Service de remplacement de personnel en milieux d'accueil (crèches, MCAE, maisons d'enfants, haltes-garderies, services d'accueillant·e·s, extrascolaire, cantines). Zone géographique exacte ⚠️ **à confirmer** : le règlement dit « à disposition de tous les milieux d'accueil » remplissant leurs obligations ONE, sans limite géographique écrite, mais le service est ancré en province de Luxembourg (Arlon, Libramont) — rien n'indique qu'il intervienne à Mons. À vérifier par téléphone avant de conclure.
 - **Comment ça marche :** des assistantes puéricultrices ou assimilées, salariées du service, qui reprennent les tâches de la personne absente. Inscription préalable par fiche. Permanence téléphonique de 7 h 30 à 12 h du lundi au vendredi, et de 17 h à 19 h les lundi, mardi, mercredi, jeudi et dimanche. Remplacements entre 7 h 30 et 19 h. ✅
 - **Qui paie :** le milieu d'accueil, par déclaration de créance, paiement sous 15 jours. ✅
-- **Combien (public) :** tarifs du 01/02/2025 au 31/01/2026 : **19,05 €/h** (2 h = 38,09 € ; 8 h = 152,37 €) + **forfait déplacement de 20 €/jour**, soit environ 172 € pour une journée de 8 h. Minimum 2 h facturées, toute heure entamée est due. Heures supplémentaires : 25 €/h. Indexation annuelle. ✅ (règlement relu par Claude) ⚠️ Les tarifs en vigueur depuis le 01/02/2026 n'ont pas été trouvés.
+- **Combien (public) :** tarifs du 01/02/2026 au 31/01/2027 : **25 €/h** (2 h = 50 € ; 8 h = 200 €) + **forfait déplacement de 20 €/jour**, soit **220 € pour une journée de 8 h** (~27,50 €/h tout compris). ✅ (page « Tarifs professionnels », relue par Claude) Avant, du 01/02/2025 au 31/01/2026 : 19,05 €/h (8 h = 152,37 €). Règlement de février 2025 : minimum 2 h facturées, toute heure entamée est due, heures supplémentaires à 25 €/h, indexation annuelle. ✅ (règlement relu par Claude)
 - **En combien de temps :** demandes traitées par ordre d'appel et selon les disponibilités ; désistement à signaler la veille ou le matin pour l'après-midi, sinon la prestation est facturée en entier. Pas de remplacement le samedi, le dimanche ni les jours fériés ; maximum 8 h/jour dans une même structure. ✅
 - **Ce que S7 ferait de différent :** couvrir Mons (rien n'indique qu'Accueil Assistance vienne jusqu'à Mons ⚠️) ; répondre le matin même, y compris le week-end si les crèches en ont besoin ; ne pas imposer de minimum de 2 h facturées si la crèche n'a besoin que d'une heure.
 - **Sources :** Promemploi, « Règlement d'ordre intérieur — Milieux d'accueil, février 2025 » — https://www.accueilassistance.be/wp-content/uploads/2025/10/ROI_Milieuxdaccueil_Fevrier_2025.pdf ; https://www.accueilassistance.be/
@@ -104,15 +104,15 @@
 
 | Service | Zone | Prix facturé à la crèche (public) | Délai | Capacité / limite |
 |---|---|---|---|---|
-| ISBW — Puéricultrices relais | Brabant wallon | 168,30–203,31 €/jour (~22 €/h) | 24 h ; urgence : réponse avant 12 h 30 | 3 ETP ; convention + quota 15 j/an min. |
-| Accueil Assistance (Promemploi) | Luxembourg (⚠️ zone à confirmer) | ~19,05 €/h + 20 €/jour (~172 €/8 h), tarifs 2025-2026 | Selon disponibilités, permanence 7 h 30–12 h | Pas de WE / jours fériés ; max 8 h/jour |
+| ISBW — Puéricultrices relais | Brabant wallon | 168,30–203,31 €/jour (~22,40–27,10 €/h, journée de 7 h 30) | 24 h ; urgence : réponse avant 12 h 30 | 3 ETP ; convention + quota 15 j/an min. |
+| Accueil Assistance (Promemploi) | Luxembourg (⚠️ zone à confirmer) | 25 €/h + 20 €/jour (220 €/8 h), tarifs 2026-2027 | Selon disponibilités, permanence 7 h 30–12 h | Pas de WE / jours fériés ; max 8 h/jour |
 | Intérim (DaJobs, Express Medical…) | Bruxelles, Brabant wallon | ⚠️ non public (salaire affiché 18,59–31,46 €/h) | ⚠️ non public | Généraliste santé, pas dédié crèche |
 | Mila Intérim (FR) | Paris, Lille, Bordeaux, Lyon, Marseille | ⚠️ non public (salaire EJE 14–19 €/h brut) | Urgence 2 h ; classique 2–24 h | Agence spécialisée, modèle de référence |
 | Claia (FR) | France (associatives) | Gratuit pour les crèches ⚠️ à confirmer | Publication en 30 s, notification du vivier | La crèche reste employeur (CDD direct) |
 | Flexpools (NL) | Internes aux opérateurs | Salaires CAO éch. 6 : 2 681–3 684 €/mois | Interne | Ne sert que le réseau de l'opérateur |
-| **À Mons** | — | — | — | **Rien d'externe : IRSIA et Passelecq = interne uniquement** |
+| **À Mons** | — | — | — | **Rien d'externe trouvé : IRSIA et Passelecq = interne uniquement** |
 
-Repères de coût déjà établis par le projet (lot 5, à garder) : intérim ~28–37 €/h ; flexi-job ~21–23 €/h. L'ISBW et Accueil Assistance (~21–22 €/h tout compris) sont donc nettement moins chers que l'intérim classique — c'est le prix de référence qu'une crèche wallonne connaît.
+Repères de coût déjà établis par le projet (lot 5, à garder) : intérim ~28–37 €/h ; flexi-job ~21–23 €/h. L'ISBW (~22,40 à 27,10 €/h selon la crèche) et Accueil Assistance (~27,50 €/h tout compris en 2026-2027) restent moins chers que l'intérim classique — c'est le prix de référence qu'une crèche wallonne connaît.
 
 ---
 
@@ -126,7 +126,7 @@ Repères de coût déjà établis par le projet (lot 5, à garder) : intérim ~2
    - **Vitesse :** ISBW = 24 h, urgence limitée, quota trimestriel ; S7 doit viser la réponse le matin même, sans convention annuelle ni quota minimum.
    - **Capacité :** 3 ETP pour toute une province, c'est dérisoire ; S7 doit agréger un vivier plus large (flexi-jobs, retraitées, étudiantes diplômées, intérim en renfort) — mais c'est aussi son plus grand risque : recruter le vivier.
    - **Horaires :** l'ISBW s'arrête à 18 h et ne travaille pas le week-end ; les crèches ouvrent souvent dès 7 h – 7 h 30.
-   - **Prix :** la référence connue des crèches est ~170 €/jour (~21–22 €/h). L'intérim à 28–37 €/h est perçu comme cher. S7 doit se situer proche du prix ISBW / Accueil Assistance pour être adopté, ce qui suppose le flexi-job (~21–23 €/h) plutôt que l'intérim pur.
+   - **Prix :** la référence connue des crèches est d'environ 170 à 220 €/jour (~22 à 27,50 €/h). L'intérim à 28–37 €/h est perçu comme cher. S7 doit se situer proche du prix ISBW / Accueil Assistance pour être adopté, ce qui suppose le flexi-job (~21–23 €/h) plutôt que l'intérim pur.
    - **Numérique :** Claia (France) et ExcellentFlex (Pays-Bas) montrent que la mise en relation par plateforme / app, sans lourdeur de convention, est la direction prise ailleurs. Aucun équivalent numérique n'existe en Wallonie.
 4. **Les pièges à éviter, appris des autres :**
    - Le modèle « pool salarié » est fragile financièrement : l'ISBW a failli perdre ses subsides APE en 2017 et ne survit qu'avec 21 points APE ⚠️ (source à préciser). Sans financement public, un pool salarié à temps plein coûte cher quand personne n'est malade.
@@ -134,7 +134,7 @@ Repères de coût déjà établis par le projet (lot 5, à garder) : intérim ~2
    - La mise à disposition de personnel est en principe interdite en Belgique (loi du 24 juillet 1987, art. 31) : S7 doit passer par l'intérim agréé, le flexi-job ou le groupement d'employeurs — pas par du « prêt de personnel » informel (déjà établi au lot 3, `s7-juridique.md`).
 5. **Test décisif avant de construire :** vérifier auprès de 2–3 directrices de crèches montoises (hors IRSIA / Passelecq) comment elles remplacent aujourd'hui une absence du matin même — si la réponse est « on ferme une section » ou « on appelle une ancienne collègue », S7 a sa place ; si elles appellent déjà une agence qui les satisfait, il faut le savoir avant d'investir. Et vérifier par téléphone si Accueil Assistance intervient réellement hors de la province de Luxembourg (⚠️ point resté ouvert).
 
-**En une phrase : S7 ne duplique rien à Mons, il comble un vide — à condition d'être plus rapide et plus simple que l'ISBW, moins cher que l'intérim, et de résoudre d'abord le vrai goulot : trouver les remplaçantes.**
+**En une phrase : S7 ne duplique rien à Mons (d'après tout ce qui a été trouvé), il comble un vide — à condition d'être plus rapide et plus simple que l'ISBW, moins cher que l'intérim, et de résoudre d'abord le vrai goulot : trouver les remplaçantes.**
 
 ---
 
