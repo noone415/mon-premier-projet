@@ -28,7 +28,7 @@ En Wallonie et à Bruxelles, **1 parent sur 3 n'a pas trouvé de place en crèch
 
 ## Ce qu'on ne vous demande PAS
 
-- **Pas d'argent.** Rien à payer pour ce premier rendez-vous, ni pour le test.
+- **Pas de frais de service.** Rien à payer pour ce premier rendez-vous. Pendant le test, notre service est gratuit, mais la remplaçante reste votre employée : vous payez son salaire et les cotisations (environ 23 €/h en flexi-job, voir `recherche/s7-prix.md`, § 3.4), comme pour toute personne que vous engagez.
 - **Pas d'engagement.** Vous ne signez rien, vous ne promettez rien.
 - **Pas de prix à accepter.** Le prix du service n'est pas encore fixé : il sera discuté avec les crèches pilotes, pas imposé.
 
