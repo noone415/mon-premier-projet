@@ -242,3 +242,22 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - `s7-prix.md` : S7 n'est pas moins cher qu'ISBW. Il est dans sa fourchette (22,44 à 27,10 €/h) : moins cher que le tarif haut, plus cher que le tarif bas ;
   - `s8/guide.md` : un numéro de GSM retiré (règle : aucun numéro personnel).
 - Remarques de Codex (4), vérifiées et corrigées : l'assurance accidents du travail manque dans le prix ; le test du client ne prouve pas le paiement (le pilote oui, l'investissement non) ; le texte du site promettait une remplaçante à chaque appel ; le guide S8 se contredisait sur l'assurance.
+
+## 2026-12-09 ~17:30 CET — Lot 9 terminé par Amai (en local, 2e PR à venir)
+
+- Base : branche `lot-8-issue-7` (PR #13, commit ef216df7). Travail fait entièrement en local, à la demande de Salem : une seule PR à la fin, une seule validation. Claude vérifiera tout à son retour (en pause pour économiser ses limites).
+- PARTIE A — Finir S7 : `recherche/s7-matin.md` (nouveau : procédure minute par minute d'un matin d'absence, cas prévu et cas imprévu, Dimona FLX avant la prise de poste, outils gratuits, ce qui se passe si personne n'est disponible).
+- PARTIE B — Vérifications : relecture B10 des 8 fichiers `recherche/` — chaque ⚠️ qui pouvait devenir ✅ avec une source officielle l'a été, chaque ✅ sans lien a reçu son lien ou est repassé en ⚠️ (voir COMPTE-RENDU-B10.md, local seulement, pas dans la PR). Corrections majeures : conséquences exactes d'une mise à disposition illégale (nullité, CDI présumé, solidarité — loi 24/07/1987, art. 31) ; sanctions du décret 03/04/2009 corrigées (art. 16 : 100 à 5 000 € d'amende pénale ou 300 à 3 000 € d'amende administrative, double en récidive art. 17).
+- PARTIE C — Travail de Salem : `entretiens/fiche-premier-rendez-vous.md` (nouveau : fiche d'une page pour le premier rendez-vous avec une structure, aucun prix inventé).
+- PARTIE D — S8 : `s8/blocages.md` (nouveau : où les gens abandonnent pour devenir accueillant·e, et pourquoi) ; `s8/guide.md` (4 corrections : URL ONE « Devenir accueillant·e », URL IFAPME, droits IFAPME 220–350 €, centre IFAPME à Mons).
+- PARTIE E — Site : `site/plan.md` (nouveau : liste des pages et ce qu'on peut faire gratuitement avec GitHub Pages).
+- PARTIE F — Idées : `idees/nouvelles-idees.md` (10 idées nouvelles + top 3), `idees/ailleurs.md` (5 exemples réels), `idees/avocat-du-diable.md` (10 raisons d'échec + parades).
+- Vérification avant PR : `verification/lot-9.md` (nouveau tableau de vérification, calculs refaits, liste des non-vérifiés, corrections de l'avocat du diable) et `verification/lot-8.md` corrigé (ligne 102 : les montants « 15 000 € / 150 000 € » ne figurent nulle part dans le décret — corrigés en 100–5 000 € / 300–3 000 €, texte Wallex lu au lot 9).
+- Avocat du diable du lot 9 : 56 corrections appliquées (29 dans `recherche/`, 27 dans `idees/`/`s8/`/`site/`/`entretiens/`). La plus grave : le financement art. 98 AGCF 02/05/2019 est de 1,5 ETP par tranche de 7 places pour les crèches au subside d'accessibilité (pas 1 ETP) — l'explication « ~7h36 d'ouverture, d'où le recours aux APE » était fausse. Autres corrections : Bourse Embauche jusqu'à 225 h, montants ISBW = montants 2024 (plancher, pas prix 2026), dispense d'enregistrement ailleurs = intérim seulement, règle « moitié de puéricultrices » retirée (texte abrogé), 2 093 places fermées EN WALLONIE (pas Wallonie+Bruxelles), délai ONE 60 jours (art. 38).
+- Reste ⚠️ pour la suite : art. 98 vs MILAC 106 M€ (à quoi correspondent les 106 M€ si 1,5 ETP/7 est déjà financé ?) ; délais Dimona le matin (réponse « OK », qui la fait) ; texte de la CCT du 29/09/2025 toujours introuvable ; devis réels ; vérifications côté agences.
+
+### 2026-12-09 — Claude, relecture de la PR n°14 (lot 9 d'Amai)
+
+- Très bon lot, et bien vérifié. Amai a même trouvé une erreur grave du lot 8 : les amendes de 15 000 € et 150 000 € venaient d'une source secondaire. Le décret dit 100 à 5 000 € (amende pénale) ou 300 à 3 000 € (amende administrative) : confirmé par Claude sur Wallex (art. 16 et 17) ✅.
+- Le lot 9 partait de la version du lot 8 d'avant mes corrections : main fusionnée dedans, 3 conflits réglés (s7-prix.md, s8/guide.md, ce journal).
+- Corrections : le résumé de s7-prix.md disait encore « moins cher qu'ISBW » (S7 est dans sa fourchette) ; pourquoi-echouer.md § 1 confondait le placement (permis avec un enregistrement) et la mise à disposition (interdite).

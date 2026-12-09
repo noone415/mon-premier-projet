@@ -25,7 +25,7 @@ Pour les 3 chemins, il faut une **autorisation de l'ONE** ✅ (ONE, FAQ Petite e
 
 ## Étape 1 — Vérifier qu'on peut le faire
 
-Avant de commencer, vérifiez ces 5 conditions ✅ (ONE, ASBL ALIS, Cosege — vademecum 2026) :
+Avant de commencer, vérifiez ces 5 conditions ✅ (ONE, page « Devenir accueillant·e d'enfants » : https://www.one.be/professionnel/milieux-daccueil/devenir-accueillante-denfants/ ; ASBL ALIS, Cosege — vademecum 2026). Précision (lot 9) : ce lien de l'ONE renvoie vers sa page d'accueil « Accueil petite enfance », qui contient le lien « Devenir accueillante » — les 5 conditions ci-dessous viennent de l'arrêté du 02/05/2019, d'ALIS et de Cosege :
 
 1. **Avoir au moins 18 ans.** L'âge maximum est de **67 ans** ✅ (arrêté du 02/05/2019, art. 24 — le personnel d'accueil a entre 18 ans et l'âge légal de la pension, maximum 67 ans ; correction de la vérification du lot 8 : le « 65 ans » cité par un service n'est pas la règle).
 2. **Avoir un diplôme reconnu** (voir l'étape 2). Si vous n'en avez pas, il faut d'abord vous former.
@@ -71,15 +71,15 @@ Votre diplôme vient d'un autre pays ? Il faut une **équivalence** de la Fédé
 - Conditions : avoir 18 ans, ne plus être soumis·e à l'obligation scolaire, avoir le **CESS** ✅ (ifapme.be).
 - Forme : **alternance** — environ 8 h de cours en horaire décalé (soir, samedi) et environ 30 h de pratique en entreprise par semaine, rémunérées ✅ ; sinon des stages de pratique professionnelle (250 h selon l'IFAPME, 228 h selon le SIEP — ⚠️ écart à confirmer).
 - Diplôme : diplôme de chef d'entreprise homologué par la Communauté française ✅ (ifapme.be).
-- Coût : droits d'inscription généralement entre **350 et 450 €** ⚠️ (ifapme.be : le montant varie selon la formation).
+- Coût : droits d'inscription généralement entre **220 et 350 €, ou plus** ⚠️ (ifapme.be : « le montant varie d'une formation à l'autre mais est compris généralement entre 220 et 350€ ou plus » ; corrigé au lot 9, c'était 350–450 € par erreur).
 - Débouchés : accueillant·e indépendant·e à domicile, employé·e en crèche ou en service d'accueillant·e·s ✅ (ifapme.be).
 - Le métier est en **pénurie** en Wallonie ✅ (ifapme.be, leforem.be — liste 2026 des métiers en pénurie).
-- ⚠️ Centre IFAPME le plus proche de Mons : à confirmer. La liste citée par le Guide social mentionne Arlon, Charleroi, Dinant, Gembloux, La Louvière, Liège, Tournai, Verviers, Villers-le-Bouillet, Wavre — Mons n'y est pas. Renseignez-vous sur ifapme.be.
-- Site : https://www.ifapme.be
+- ✅ Il y a bien un centre IFAPME à Mons (ifapme.be — liste des centres ; corrigé au lot 9, la liste citée avant ne mentionnait pas Mons par erreur). Précision : la liste montre qu'un centre existe à Mons, pas que la formation « Accueillant·e d'enfants » y est organisée — voir « À confirmer » en bas du guide.
+- Site : https://www.ifapme.be/formations/chef-dentreprise/accueillant-denfants
 
 **2. Enseignement secondaire — puériculture, agent·e d'éducation**
 
-- Certificat de qualification en **puériculture** (7e année professionnelle) ou en **agent·e d'éducation** (5e-6e secondaire), 2 ans ✅ (Guide social).
+- Certificat de qualification en **puériculture** (7e année professionnelle, 1 an) ou en **agent·e d'éducation** (5e-6e secondaire, 2 ans) ✅ (Guide social). (Correction du lot 9 : le « 2 ans » écrit avant s'appliquait aux deux formations — la puériculture, en 7e année, ne dure qu'un an.)
 - Diplôme : CESS + certificat de qualification ✅.
 
 **3. Enseignement de promotion sociale — auxiliaire de l'enfance, éducateur·rice**

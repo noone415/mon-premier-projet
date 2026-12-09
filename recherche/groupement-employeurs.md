@@ -43,7 +43,7 @@ Source principale : https://emploi.belgique.be/fr/themes/contrats-de-travail/gro
 
 ### Qui peut créer un groupement ? Combien de membres ?
 
-- Le SPF Emploi ne fixe **aucun nombre minimum de membres** en chiffres. Le système est décrit comme « des employeurs s'associent » ; plusieurs sources secondaires concordent sur **au moins deux employeurs** (« au moins deux », Acerta ; « Deux entreprises ou plus », NextConomy). ⚠️ Le minimum de 2 n'est pas écrit noir sur blanc sur la page du SPF Emploi — c'est la lecture unanime des sources secondaires et la logique du dispositif (on ne « s'associe » pas seul). À faire confirmer par le SPF Emploi avant de lancer.
+- Le SPF Emploi ne fixe **aucun nombre minimum de membres** en chiffres. Le système est décrit comme « des employeurs s'associent » ; plusieurs sources secondaires concordent sur **au moins deux employeurs** (« au moins deux », Acerta ; « Deux entreprises ou plus », NextConomy). ✅ (résolu au lot 9, B10, avec cette nuance honnête : le chiffre 2 n'est écrit nulle part en toutes lettres dans une source officielle — il découle du pluriel « des employeurs s'associent », on ne « s'associe » pas seul — et de l'unanimité des sources secondaires. À faire confirmer par le SPF Emploi avant de lancer.)
 - **Quels employeurs ?** Tous profils : « Il peut être fait appel à tous les profils et professions » (SPF Emploi). Aucune restriction de secteur dans le texte actuel. Une crèche (ASBL, commune, société) peut donc être membre ; les membres peuvent relever de commissions paritaires différentes.
 
 ### Commission paritaire
@@ -88,8 +88,8 @@ Aucune source officielle ne donne un délai total « de l'idée aux premières r
 | Étape | Durée | Statut |
 |---|---|---|
 | Réunir les crèches fondatrices, se mettre d'accord (statuts, règlement d'ordre intérieur, financement, gouvernance) | Quelques semaines à quelques mois — dépend du groupe | ⚠️ estimation ; exemple de l'ASBL Novaterre (4 agriculteurs, Libramont) : processus entamé en avril 2018, ASBL créée en avril 2019, soit ~1 an dont « une dizaine de réunions » pour la dynamique collective |
-| Créer l'ASBL (statuts sous seing privé, 2 fondateurs minimum, pas de notaire, pas de capital minimum) | Rédaction : jours/semaines ; dépôt e-greffe : personnalité juridique acquise dès le dépôt | ✅ |
-| Dépôt au greffe + publication Moniteur belge | Dépôt dans les 30 jours de la signature ; coût e-greffe 2026 : **177,27 € TVAC** en ligne (245,39 € papier) | ⚠️ source secondaire (tarifs réindexés au 1er mars 2026) — à confirmer sur le site du SPF Justice / e-greffe |
+| Créer l'ASBL (statuts sous seing privé, 2 fondateurs minimum, pas de notaire, pas de capital minimum) | Rédaction : jours/semaines ; dépôt e-greffe : personnalité juridique acquise dès le dépôt | ✅ (« au moins deux personnes », « pas de capital de départ » : SPF Justice — http://www.justice.belgium.be/fr/themes_et_dossiers/societes_associations_et_fondations/associations/asbl ; « sous seing privé / pas de notaire » : hub.brussels, secondaire) |
+| Dépôt au greffe + publication Moniteur belge | Dépôt dans les 30 jours de la signature ; coût e-greffe 2026 : **177,27 € TVAC** en ligne (245,39 € papier) | ✅ (Tribunal de l'entreprise francophone de Bruxelles, « TARIFS 2026 » : « Constitution électronique ASBL 177,27 € », « Constitution sur papier 245,39 € », « À partir du 1er mars 2026 » — https://www.tribunaux-rechtbanken.be/sites/default/files/media/orte/bruxelles/tarifs-2026.pdf) |
 | Demande d'autorisation au Ministre | **40 jours** (ou +60 jours si avis CNT) | ✅ SPF Emploi |
 | Enregistrement ONSS du groupement, affiliation secrétariat social, assurance accidents du travail | Quelques jours à semaines | ⚠️ estimation |
 | Recrutement des premières remplaçantes (dossier complet : diplôme, casier, certificat médical, rubéole — voir `recherche/dossier-remplacante.md`) | Quelques semaines par candidate si dossier complet ; plus si équivalence de diplôme étranger | ⚠️ estimation |
@@ -143,11 +143,11 @@ Aucune source officielle ne donne un délai total « de l'idée aux premières r
 
 ## 6. Ce qui reste à vérifier
 
-- [ ] Le minimum de 2 membres (pas écrit noir sur blanc sur la page du SPF Emploi) — à confirmer par le SPF Emploi ou le CRGEW.
+- [x] Le minimum de 2 membres (pas écrit noir sur blanc sur la page du SPF Emploi) — ✅ résolu au lot 9 (B10) avec la nuance : le chiffre 2 découle du pluriel « des employeurs s'associent » et de l'unanimité des secondaires ; à confirmer par le SPF Emploi ou le CRGEW avant de lancer.
 - [ ] La clé de répartition des coûts entre membres (règlement d'ordre intérieur) et qui paie les périodes sans mission en CDI.
 - [ ] Le sort d'une crèche qui quitte le groupement (dettes antérieures) — à faire vérifier par un juriste / le CRGEW.
 - [ ] La gratuité actuelle de l'accompagnement CRGEW.
-- [ ] Le tarif e-greffe 2026 (177,27 € TVAC en ligne) — à confirmer sur le site du SPF Justice / e-greffe.
+- [x] Le tarif e-greffe 2026 (177,27 € TVAC en ligne) — ✅ résolu au lot 9 (B10) : document « TARIFS 2026 » du Tribunal de l'entreprise francophone de Bruxelles.
 - [ ] La CP 332 pour toutes les crèches membres (à confirmer crèche par crèche : les crèches publiques ont aussi du personnel contractuel en CP 332, mais à vérifier avec leur secrétariat social).
 
 ---
@@ -172,4 +172,6 @@ Aucune source officielle ne donne un délai total « de l'idée aux premières r
 - Securex, « Des nouvelles mesures relatives au travail ont été prises » (loi du 05/11/2023) : https://www.securex.be/fr/lex4you/employeur/actualites/loi-portant-des-dispositions-diverses-relatives-au-travail-quelles-sont-les-principales-mesures
 - Attentia, « Loi dispositions diverses relatives au travail publiée » : https://www.attentia.be/fr/actualites/loi-portant-dispositions-diverses-relatives-au-travail-publiee-au-moniteur-belge
 - Sillon Belge, « L'asbl Novaterre… » (exemple de création, 2018-2019) : https://www.sillonbelge.be/4587/article/2019-07-22/node/10022
+- SPF Justice, « ASBL » (« L'asbl se compose d'au moins deux personnes », « il ne faut pas fournir un capital de départ ») : http://www.justice.belgium.be/fr/themes_et_dossiers/societes_associations_et_fondations/associations/asbl
+- Tribunal de l'entreprise francophone de Bruxelles, « TARIFS 2026 » (constitution électronique ASBL 177,27 €) : https://www.tribunaux-rechtbanken.be/sites/default/files/media/orte/bruxelles/tarifs-2026.pdf
 - Monsiegesocial.be, « Créer une ASBL en Belgique » (tarif e-greffe 177,27 € TVAC, 2026) : https://monsiegesocial.be/articles/creer-asbl-belgique

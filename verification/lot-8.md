@@ -4,6 +4,8 @@
 > **Rédigé :** 9 décembre 2026, par Amai (Muse) — relecture en avocat du diable + vérification des sources, en local uniquement, avant l'ouverture de la PR.
 > **Règle :** ✅ = vérifié sur une source officielle (ou fiable) lue directement · ⚠️ = à confirmer / source secondaire / hypothèse / non vérifié. Les citations entre guillemets sont des phrases exactes des sources.
 > **Portée de cette vérification :** les faits nouveaux ou modifiés au lot 8 ont été rouverts (liens ouverts et lus le 09/12/2026). Les faits repris des lots précédents sans modification sont listés avec leur statut d'origine et la mention « lot 5/6/7, non rouvert ici » — ils ont été vérifiés à leur lot, pas à nouveau ici. Les calculs ont tous été refaits.
+>
+> **⚠️ CORRECTION APPORTÉE AU LOT 9 (09/12/2026) :** la ligne 102 de ce fichier contenait une erreur : « amende administrative de 15 000 € (art. 16) et amende pénale de 150 000 € (art. 17) », tirée de Securex. Ces montants **ne figurent nulle part dans le décret**. Le texte consolidé du décret wallon du 03/04/2009, lu sur Wallex au lot 9, dit : art. 16, § 1er — emprisonnement de 8 jours à 1 an et/ou amende pénale de 100 à 5 000 €, ou amende administrative de 300 à 3 000 € ; art. 17 — en cas de récidive, les peines peuvent être portées au double du maximum. La ligne 102 est corrigée en ce sens et passe en ✅. Les fichiers du lot 9 (`recherche/s7-prix.md`, § 3.3) citent déjà les bons montants.
 
 ## 1. Tableau des faits vérifiés
 
@@ -112,7 +114,7 @@
 | 99 | `entretiens/message-federations-syndicats.md` | Bonne personne et e-mail de contact à vérifier avant d'envoyer | Aucune source | — | ⚠️ |
 | 100 | `entretiens/analyse.md` | Règle du test client : au moins 2 engagements concrets de structures | Règle du projet (Claude, issue #7, commentaire 7535901175) | — | ✅ |
 | 101 | `COLLABORATION.md` (journal Lot 8) | Montant du gel discuté : « un peu plus de 5 M€ » (ministre) / « près de 8 M€ » (députée en question) | Voir #2 | — | ✅ |
-| 102 | `recherche/s7-juridique.md` § 6 | Sanctions : amende administrative de 15 000 € (art. 16) et amende pénale de 150 000 € (art. 17), montant doublé en cas de récidive | Securex, « Mise à disposition interdite » — https://www.securex.be (source secondaire, lot 5/6, non rouverte ici) | — | ⚠️ |
+| 102 | `recherche/s7-juridique.md` § 6 | Sanctions (décret wallon 03/04/2009, art. 16 et 17) : emprisonnement de 8 jours à 1 an et/ou amende pénale de 100 à 5 000 €, ou amende administrative de 300 à 3 000 € ; en cas de récidive, les peines peuvent être portées au double du maximum (art. 17) | Décret wallon 03/04/2009, version consolidée — https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01 | « Sont punis soit d'un emprisonnement de huit jours à un an et d'une amende de 100 euros à 5.000 euros ou de l'une de ces peines seulement, soit d'une amende administrative de 300 à 3.000 euros. » (art. 16, § 1er) ; « En cas de récidive, la peine d'emprisonnement et l'amende visées à l'article 16, §1er, peuvent être portées au double du maximum. » (art. 17) | ✅ |
 | 103 | `recherche/dossier-remplacante.md` § 1 | Plan de formation continue : minimum 2 jours par an en moyenne (art. 61) ; dossier : casier renouvelé tous les 5 ans, certificat médical renouvelé chaque année (art. 56) | AGCF 02/05/2019, art. 56, 61 — https://refli.be/fr/lex/2019014855 (lot 8, relus) | « un minimum de deux jours par an en moyenne sur la durée du plan » (art. 61) | ✅ |
 | 104 | `recherche/agences-interim-mons.md` § 8 | Adresse SPW Emploi : Place de la Wallonie 1, 5100 Jambes | SPW Emploi (lot 8, relue) | « Place de la Wallonie 1, 5100 Jambes » | ✅ |
 | 105 | `recherche/remplacements-existants.md` § 1.3 | IRSIA : 5 puéricultrices volantes internes (réserve interne, pas un service externe) ; Passelecq et CPAS : réserves internes | IRSIA, Passelecq, CPAS (lots 5-6, non rouverts ici) | — | ✅ |
@@ -251,6 +253,14 @@
 - **Ce qui reste non vérifié** (§ 3) relève des devis à demander, des entretiens à mener et de textes introuvables en ligne : c'est le travail des lots suivants, pas un blocage pour cette PR — à condition de ne pas les présenter comme vérifiés, ce qui est le cas.
 
 **Verdict : oui, la PR peut être ouverte après ces corrections**, avec ce fichier `verification/lot-8.md` inclus dans la PR (comme le demande la règle #1 de Salem). Claude vérifiera à son retour, comme prévu. Il reste à attendre la validation unique de Salem pour ouvrir la PR depuis la branche `lot-7-issue-7`.
+
+---
+
+## 7. Correction apportée au lot 9 (09/12/2026)
+
+- **Ligne 102 corrigée (erreur grave) :** les montants « amende administrative de 15 000 € (art. 16) et amende pénale de 150 000 € (art. 17) » venaient de Securex (source secondaire, lot 5/6, non rouverte au lot 8) et **ne figurent nulle part dans le décret**. Texte consolidé du décret wallon du 03/04/2009 relu sur Wallex au lot 9 (version au 01/04/2026) : art. 16, § 1er — « Sont punis soit d'un emprisonnement de huit jours à un an et d'une amende de 100 euros à 5.000 euros ou de l'une de ces peines seulement, soit d'une amende administrative de 300 à 3.000 euros. » ; art. 17 — « En cas de récidive, la peine d'emprisonnement et l'amende visées à l'article 16, §1er, peuvent être portées au double du maximum. » La ligne 102 est corrigée et passe en ✅. Cette copie corrigée est jointe à la PR du lot 9 (chemin `verification/lot-8.md`) pour que la PR du lot 8, déjà ouverte, soit corrigée aussi — à signaler à Claude.
+- Conséquence : les 107 faits deviennent **81 ✅ et 26 ⚠️** (la ligne 102 passe de ⚠️ à ✅).
+- **Lignes 74 et 81 (URL en 404) :** les deux URL signalées en 404 dans ce fichier (page ONE « Devenir accueillant·e » et page IFAPME) ont été corrigées au lot 9 dans `s8/guide.md` (nouvelles adresses trouvées et vérifiées : https://www.one.be/professionnel/milieux-daccueil/devenir-accueillante-denfants/ et https://www.ifapme.be/formations/chef-dentreprise/accueillant-denfants). Les lignes 74 et 81 ci-dessus décrivent l'état du lot 8 ; elles ne sont pas modifiées ici.
 
 ---
 *Fichier rédigé le 09/12/2026. À inclure dans la PR du lot 8.*
