@@ -1,7 +1,7 @@
 # Guide d'entretiens — Places Ouvertes, pilote Mons
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons.
-> **Rédigé :** 9 décembre 2026 (lot 5, issue #7). **Relu par Claude** le même jour : questions sur des faits passés plutôt que des hypothèses (remarque de Codex).
+> **Rédigé :** 9 décembre 2026 (lot 5, issue #7). **Relu par Claude** le même jour : questions sur des faits passés plutôt que des hypothèses (remarque de Codex). **Lot 7 :** 5 questions S7 ajoutées au public 1 (tirées du lot 6, demandées par Claude dans l'issue n° 7, commentaire 7553162689).
 > **But :** comprendre le vrai problème avant de construire quoi que ce soit. On ne construit pas avant 3 à 5 entretiens réels (voir `recherche/pourquoi-echouer.md`, risque n° 1).
 > **Base :** les 7 questions de l'e-mail à l'Intercommunale (issue n° 3, commentaire 7535241482, version finale par e-mail uniquement, décidée par Salem), avec la **question 2 précisée par Claude** (issue n° 3, commentaire 7536586014) depuis la décision de commencer par les remplacements (S7). Le reste de l'e-mail ne change pas. Les questions ci-dessous reprennent ces 7 questions et les complètent.
 
@@ -32,7 +32,7 @@
 
 ## Public 1 — Crèches et directions (Intercommunale, crèches privées, CPAS)
 
-*9 questions + la question de clôture. Les questions 1, 2, 7 et 8 reprennent les 7 questions de l'e-mail. La question 2 est la version précisée par Claude (issue n° 3, commentaire 7536586014).*
+*9 questions + 5 questions S7 (lot 7, tirées du lot 6) + la question de clôture. Les questions 1, 2, 7 et 8 reprennent les 7 questions de l'e-mail. La question 2 est la version précisée par Claude (issue n° 3, commentaire 7536586014).*
 
 1. **Combien de familles attendent une place chez vous aujourd'hui, et pendant combien de temps en moyenne ?**
    *Relance :* est-ce que la liste d'attente grandit, ou est-ce qu'elle se vide ?
@@ -54,7 +54,22 @@
    *Relance :* qu'est-ce qui les bloque, d'après vous ?
 9. **Qui décide, chez vous, de faire appel à un service extérieur pour un remplacement ? Et qui paie : la crèche, l'Intercommunale, la commune ?**
    *Relance :* est-ce que c'est vous qui décidez seul·e, ou est-ce qu'il faut l'accord de quelqu'un d'autre ?
-10. **Question de clôture : « Que comprenez-vous quand on dit "Places Ouvertes" ? »**
+
+### Questions S7 — à poser après la question 2 (lot 7, tirées du lot 6)
+
+*Sur des faits passés, pas sur des hypothèses — comme toutes les questions de ce guide. On les pose après la question 2, quand la personne a déjà raconté un cas concret d'absence.*
+
+10. **La dernière fois qu'une puéricultrice était absente le matin même, qu'avez-vous fait ?**
+    *Relance :* à quelle heure l'avez-vous su, et à quelle heure la remplaçante est-elle arrivée — ou n'est-elle jamais arrivée ?
+11. **Qui avez-vous appelé, et combien cela a-t-il coûté ?**
+    *Relance :* qui a payé — la crèche, l'Intercommunale, la commune ? Avez-vous déjà eu une aide pour payer un remplacement (ONE, Fonds social, autre) ?
+12. **Connaissez-vous l'ISBW (« Puéricultrices relais ») ou Accueil Assistance ?**
+    *Relance :* si oui, les avez-vous déjà appelés ? Si non, pourquoi pas — vous ne les connaissiez pas, ils sont trop loin, trop chers ?
+13. **Avez-vous déjà employé quelqu'un en flexi-job ?**
+    *Relance :* si oui, comment ça s'est passé (contrat, diplôme, confiance) ? Si non, qu'est-ce qui vous a freiné ?
+14. **La dernière fois que vous n'avez trouvé personne du tout, qu'avez-vous fait — fermer une section, appeler une ancienne collègue, autre chose ?**
+    *Relance :* qu'est-ce que cela a coûté aux enfants, aux parents, à l'équipe ?
+15. **Question de clôture : « Que comprenez-vous quand on dit "Places Ouvertes" ? »**
 
 ---
 
