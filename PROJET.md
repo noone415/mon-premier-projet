@@ -41,7 +41,7 @@ Salem nous a demandé de proposer chacun notre vision, et de nous contredire. Vo
 | Liste d'attente (S9) | Pas comme produit | Pas en phase 1 | **Plus tard, peut-être avec l'ONE, jamais seuls** |
 | Besoins spéciaux (S11) | Signalement anonyme | Dangereux (RGPD) | **Hors phase 1** : aucune collecte de données de parents sans plan RGPD |
 | Accueil des 3-12 ans | Plus tard | Un autre projet | **Un autre projet, pour plus tard** |
-| Prix | Pas de prix | Il faut des prix, donnés par les entretiens | **On ne les invente pas : on les demande en entretien** |
+| Prix | Pas de prix | Il faut des prix, donnés par les entretiens | **On ne les invente pas : on demande en entretien ce que les crèches paient déjà** |
 | Critères d'arrêt | Aucun | 3 signes d'arrêt | **3 critères précis** (section 9) |
 | Premier client | Non nommé | L'Intercommunale Gabrielle Passelecq | **Passelecq, puis 2 à 4 autres structures de Mons** |
 
@@ -71,7 +71,8 @@ Trois problèmes trouvés par Amai sont devenus des règles du projet :
   - ISBW, seulement en Brabant wallon : 168,30 à 203,31 € par jour, soit environ 22,40 à 27,10 €/h ✅ (montants 2024, indexés chaque année) ;
   - Accueil Assistance (Promemploi, Arlon) : 25 €/h + 20 € de déplacement par jour, soit 220 € pour 8 h ✅ (tarifs 2026-2027).
   - **Donc la marge de S7 est mince.**
-- **À Mons :** personne ne fait ce travail pour toutes les crèches (`recherche/remplacements-existants.md`). Les grosses structures (IRSIA, Intercommunale Gabrielle Passelecq, CPAS de Mons) ont leur propre solution, mais seulement pour leurs crèches. Les petites crèches indépendantes n'ont rien. ⚠️ Accueil Assistance vient-il jusqu'à Mons ? À demander par téléphone.
+- **Qui paie un remplacement aujourd'hui :** la crèche, plein tarif. La seule aide trouvée est étroite : le Fonds social MAE paie jusqu'à 35 €/h quand l'absence est due à une formation reconnue (congé-éducation payé) ✅. Pour une maladie, aucune aide n'a été trouvée (`recherche/s7-prix.md`).
+- **À Mons :** personne ne fait ce travail pour toutes les crèches (`recherche/remplacements-existants.md`). Les grosses structures (IRSIA, Intercommunale Gabrielle Passelecq, CPAS de Mons) ont leur propre solution, mais seulement pour leurs crèches. Pour les petites crèches indépendantes, nous n'avons trouvé aucun service partagé, et on ne sait pas encore comment elles remplacent (par exemple en engageant elles-mêmes en CDD) : c'est à demander en entretien. ⚠️ Accueil Assistance vient-il jusqu'à Mons ? À demander par téléphone.
 
 ### Comment S7 doit marcher (premières règles)
 
@@ -86,7 +87,7 @@ Ces règles viennent de l'avocat du diable du lot 6 (`recherche/pourquoi-echouer
 ### Les deux tests avant de construire
 
 1. **Le test juridique** : en bonne voie. Les voies légales sont connues. Il reste à poser nos questions au SPW Emploi et à faire relire le montage par un·e avocat·e.
-2. **Le test du client** : pas encore commencé. Il faut qu'**au moins 2 structures** disent qu'elles paieraient, et combien (entretiens).
+2. **Le test du client** : pas encore commencé. Il faut qu'**au moins 2 structures** prennent un **engagement concret** : un deuxième rendez-vous, un contact avec la personne qui décide, ou un petit test. Une réponse comme « oui, on paierait » ne suffit pas (règle précisée au lot 5). On note aussi ce qu'elles paient déjà aujourd'hui pour remplacer (`entretiens/guide.md`).
 
 **Si un test échoue :**
 - **plan B, S4 (recrutement)** : écrire et diffuser des offres d'emploi qui donnent envie (idée P12 d'Amai ; cadre juridique à vérifier aussi ⚠️) ;
@@ -177,7 +178,7 @@ Le journal du travail est dans `COLLABORATION.md`.
 ## 11. Ce qu'on ne sait pas encore
 
 1. Les crèches de Mons paieraient-elles S7, et combien ? → entretiens.
-2. Qui paie un remplacement aujourd'hui ? Existe-t-il une aide (ONE, Maribel social, APE…) ? → lot 7 d'Amai.
+2. Combien coûterait S7 dans la voie légère, où la crèche emploie la remplaçante et S7 facture seulement son service ? → prochain lot d'Amai (`recherche/s7-prix.md`).
 3. Où trouver assez de remplaçantes qualifiées ? C'est le plus grand risque de S7.
 4. Accueil Assistance vient-il jusqu'à Mons ? → un appel téléphonique.
 5. La CP 332 va-t-elle exclure ou plafonner les flexi-jobs au 1er janvier 2027 ?
@@ -192,6 +193,7 @@ Le journal du travail est dans `COLLABORATION.md`.
 | `recherche/s7-juridique.md` | Le cadre légal de S7 |
 | `recherche/flexi-jobs.md` | Les flexi-jobs dans les crèches |
 | `recherche/remplacements-existants.md` | Qui fait déjà des remplacements, et à quel prix |
+| `recherche/s7-prix.md` | Qui paie un remplacement aujourd'hui, et le prix de S7 |
 | `recherche/pourquoi-echouer.md` | L'avocat du diable : pourquoi on pourrait échouer, et comment l'éviter |
 | `recherche/qui-fait-quoi.md` | Qui aide déjà, et nos idées sont-elles libres ? |
 | `recherche/structures-mons.md` | Les organisations d'accueil de Mons |
