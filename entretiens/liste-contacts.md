@@ -8,7 +8,7 @@
 ## Ordre de contact
 
 1. **L'Intercommunale Gabrielle Passelecq d'abord** — par **e-mail, envoyé par Salem lui-même**. Le message est déjà rédigé (issue n° 3, commentaire 7535241482, version finale par e-mail uniquement, décidée par Salem) et pas encore envoyé. **Pas d'appel téléphonique pour ce premier contact.** Le script d'appel (`entretiens/script-appel.md`) sert aux autres structures et aux relances, pas à remplacer cet e-mail.
-2. **Puis les crèches hors IGP** (n° 10 à 13) : profils variés — groupe hospitalier, privée, ASBL.
+2. **Puis les crèches hors IGP** (n° 10 à 13) : profils variés — universitaire, groupe hospitalier, privée, ASBL.
 3. **Puis les 2 services d'accueillant·e·s** (n° 14 et 15) : autre modèle d'accueil, pertinent pour le vivier de remplaçant·e·s.
 4. **Les crèches IGP n° 2 à 9** peuvent être contactées individuellement si l'IGP oriente vers elles, ou directement pour tester le terrain.
 
@@ -25,7 +25,7 @@
 | 7 | Crèche de Jemappes | Crèche | Public (IGP) | 42 | 065 41 75 80 | ✅ |
 | 8 | Les P'tits Fours | Crèche | Public (IGP) | 21 | 065 41 76 30 | ✅ / ⚠️ tél. |
 | 9 | Crèche de Cuesmes | Crèche | Public (IGP) | 42 | 0488 66 05 14 | ✅ |
-| 10 | (voir les notes privées de Salem) | — | — | — | — | — |
+| 10 | Les P'tits Génies (UMONS) | Crèche | Public (UMONS, subventionnée ONE) | 36 | 065 37 30 18 | ✅ / ⚠️ adresse |
 | 11 | Les Enfantill'Âges (Le Bosquet / Jolimont) | Crèche | Privé non-marchand (ASBL, subventionnée ONE) | 24 | 065 44 97 95 | ✅ / ⚠️ adresse |
 | 12 | Le P'tit Jardin des Fées Montois | Crèche | Privé (subventionnée ONE) | 25 (nouveau projet) | 065 43 11 27 | ✅ / ⚠️ places |
 | 13 | Les Zamis de Wally | Crèche | Privé non-marchand (ASBL) | 21 (28 dès 01/09/2026) | 065 58 70 51 | ✅ |
@@ -150,9 +150,19 @@ Dans la région de Mons, la sélection 2026 ne contient aucun mini-accueil. La s
 
 **Sources :** site IGP, https://www.gabriellepasselecq.be/pole-petite-enfance — « La crèche de Cuesmes a ouvert ses portes le 31 août 2026 […] elle accueillera 42 enfants répartis en trois sections verticales » ; « 0488/66.05.14 » ; « Rue de Frameries 18 - 7033 Cuesmes ».
 
-## 10. (fiche retirée de la liste publique)
+## 10. Les P'tits Génies — UMONS ✅ / ⚠️ adresse
 
-Une crèche de la liste est gardée dans les notes privées de Salem (choix de Claude, relecture du lot 11).
+- **Type :** crèche — **Public / privé :** public — pouvoir organisateur : Patrimoine de l'Université de Mons (établissement public) ; crèche subventionnée par l'ONE
+- **Adresse :** Avenue Victor Maistriau 15, 7000 Mons — voir ⚠️ (votrecreche.be indique le n° 19)
+- **Téléphone :** 065 37 30 18 ✅
+- **E-mail :** crechelesptitsgenies@umons.ac.be ✅ (adresse générique de la crèche)
+- **Nombre de places :** 36 (3 sections : bébés 9, moyens 13, grands 14) ✅
+- **Horaires :** lundi–vendredi 7h00–18h30.
+- **Particularité :** priorité d'inscription aux membres du personnel et étudiant·e·s UMONS — profil intéressant pour le vivier de jeunes diplômé·e·s.
+
+**Sources :** contrat d'accueil ONE (My.ONE), https://my.one.be/gw/microservice-my/milieu-accueil/document/31184062 — « Les P'tits Génies 635305310 36 places » ; « Nom du Pouvoir Organisateur : Patrimoine de l'Université de Mons — Statut juridique : Etablissement public » ; « E-mail : crechelesptitsgenies@umons.ac.be » ; « Téléphone fixe: 065373018 ». Cartographie Yapaka (ONE), https://cartographie.yapaka.be/contact/35131 — « avenue Victor Maistriau 15, 7000 Mons — 065/37.30.18 — crechelesptitsgenies@umons.ac.be ».
+
+**⚠️ Adresse :** n° 15 selon le contrat ONE et Yapaka ; n° 19 selon votrecreche.be (https://votrecreche.be/creches/mons). Retenir le 15 (deux sources concordantes, dont le document ONE).
 
 ## 11. Les Enfantill'Âges — Le Bosquet / Groupe Jolimont ✅ / ⚠️ adresse
 
@@ -171,12 +181,12 @@ Une crèche de la liste est gardée dans les notes privées de Salem (choix de C
 
 - **Type :** crèche (maison d'enfants) — **Public / privé :** privé — agréée et subventionnée par l'ONE
 - **Adresse :** Avenue de Jemappes 135B, 7000 Mons ✅ (nouveau bâtiment ; ancien site : Boulevard Sainctelette 73-75)
-- **Téléphone :** 065 43 11 27 ✅
+- **Téléphone :** 065 43 11 27 ✅ (un second numéro, 0492 08 74 41, est affiché sur le site — numéro de structure publié, à n'utiliser qu'en second recours)
 - **E-mail :** ⚠️ seul un e-mail nominatif est publié (site + My.ONE) — non repris. Contacter par téléphone.
 - **Nombre de places :** ⚠️ 25 places annoncées pour le nouveau projet ; capacité actuelle dans les locaux de Jemappes non confirmée par une source lue.
 - **Horaires :** lundi–vendredi 6h30–18h30.
 
-**Sources :** site officiel, https://www.lepetitjardindesfees.be/Contact — « Vous pouvez contacter le P'tit Jardin des Fées Montois par téléphone durant les heures d'ouverture » ; « 065/43.11.27 » ; « Avenue de Jemappes 135B, 7000 Mons ». My.ONE, https://my.one.be/milieu-accueil/5203580 — « Le P'tit Jardin des Fées Montois — AVENUE DE JEMAPPES 135B, 7000 Mons » ; « Téléphone 065/43.11.27 ».
+**Sources :** site officiel, https://www.lepetitjardindesfees.be/Contact — « Vous pouvez contacter le P'tit Jardin des Fées Montois par téléphone durant les heures d'ouverture » ; « 065/43.11.27 ou 0492/08.74.41 » ; « Avenue de Jemappes 135B, 7000 Mons ». My.ONE, https://my.one.be/milieu-accueil/5203580 — « Le P'tit Jardin des Fées Montois — AVENUE DE JEMAPPES 135B, 7000 Mons » ; « Téléphone 065/43.11.27 ».
 
 ## 13. Les Zamis de Wally ✅
 
