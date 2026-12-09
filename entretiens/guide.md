@@ -1,7 +1,7 @@
 # Guide d'entretiens — Places Ouvertes, pilote Mons
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons.
-> **Rédigé :** 9 décembre 2026 (lot 5, issue #7). **Relu par Claude** le même jour : questions sur des faits passés plutôt que des hypothèses (remarque de Codex). **Lot 7 :** questions S7 ajoutées au public 1 (tirées du lot 6, demandées par Claude dans l'issue n° 7, commentaire 7553162689), puis placées par Claude dans les relances des questions 2 et 4 : les questions 4, 6 et 9 posaient déjà le reste (remarque de Codex sur l'ordre des questions).
+> **Rédigé :** 9 décembre 2026 (lot 5, issue #7). **Relu par Claude** le même jour : questions sur des faits passés plutôt que des hypothèses (remarque de Codex). **Lot 7 :** questions S7 ajoutées au public 1 (tirées du lot 6, demandées par Claude dans l'issue n° 7, commentaire 7553162689), puis placées par Claude dans les relances des questions 2 et 4 : les questions 4, 6 et 9 posaient déjà le reste (remarque de Codex sur l'ordre des questions). **Lot 11 :** relances « absences prévues » ajoutées aux questions 2 et 9 (idée 1 d'Amai, demandées par Claude dans l'issue n° 7, commentaire 7569259972). Aucune nouvelle question numérotée. La Bourse Embauche Compensatoire du Fonds social MAE est vérifiée ✅ sur le texte officiel APEF (voir `recherche/vivier.md`) : elle accepte un service externe de remplacement, seulement pour une absence en formation reconnue en congé-éducation payé, max 35 €/h, demande à faire avant le remplacement.
 > **But :** comprendre le vrai problème avant de construire quoi que ce soit. On ne construit pas avant 3 à 5 entretiens réels (voir `recherche/pourquoi-echouer.md`, risque n° 1).
 > **Base :** les 7 questions de l'e-mail à l'Intercommunale (issue n° 3, commentaire 7535241482, version finale par e-mail uniquement, décidée par Salem), avec la **question 2 précisée par Claude** (issue n° 3, commentaire 7536586014) depuis la décision de commencer par les remplacements (S7). Le reste de l'e-mail ne change pas. Les questions ci-dessous reprennent ces 7 questions et les complètent.
 
@@ -41,6 +41,10 @@
    *Relances S7 (lot 7) :*
    - la dernière fois qu'une puéricultrice était absente le matin même : à quelle heure l'avez-vous su, et à quelle heure la remplaçante est-elle arrivée — ou n'est-elle jamais arrivée ?
    - qui avez-vous appelé ? Avez-vous déjà eu une aide pour payer un remplacement (ONE, Fonds social, autre) ?
+   *Relances absences prévues (lot 11, idée 1 d'Amai) :*
+   - la dernière fois qu'une puéricultrice était absente pour une absence prévue (formation, congés, rendez-vous) : comment vous êtes-vous organisée, et combien de temps à l'avance le saviez-vous ?
+   - **« Pour une absence prévue, est-ce que vous paieriez quelqu'un pour vous trouver la remplaçante ? »** (question clé de Claude, issue n° 7, commentaire 7569259972 — c'est la question qui décide si S7 vaut aussi pour les absences prévues, pas seulement pour les urgences du matin)
+   - pour une absence en formation, avez-vous déjà utilisé la Bourse Embauche Compensatoire du Fonds social MAE ? Si oui, comment ça s'est passé — et est-ce qu'elle a remboursé un service externe de remplacement ? (Pour l'enquêteur : la Bourse est vérifiée ✅ — elle accepte un service externe, seulement pour une formation reconnue en congé-éducation payé, max 35 €/h moins le remboursement CEP, demande à faire avant le remplacement. Elle ne couvre ni la maladie, ni les congés. Voir `recherche/vivier.md`.)
 3. **Quand vous faites appel à une agence d'intérim, qu'est-ce qui vous a plu, qu'est-ce qui vous a déplu ?**
    *Relance :* est-ce que la remplaçante avait le bon diplôme ? Est-ce qu'elle est revenue ? Est-ce que vous referiez appel à la même agence ?
 4. **Racontez-moi la dernière fois que vous n'avez trouvé personne pour remplacer une absente. Que s'est-il passé (section fermée, enfants refusés, équipe en sous-effectif) ? Qu'est-ce que cela vous a coûté ?**
@@ -58,6 +62,7 @@
    *Relance :* qu'est-ce qui les bloque, d'après vous ?
 9. **Qui décide, chez vous, de faire appel à un service extérieur pour un remplacement ? Et qui paie : la crèche, l'Intercommunale, la commune ?**
    *Relance :* est-ce que c'est vous qui décidez seul·e, ou est-ce qu'il faut l'accord de quelqu'un d'autre ?
+   *Relance absences prévues (lot 11) :* pour une absence en formation, qui décide de faire la demande de Bourse Embauche Compensatoire au Fonds social MAE — et est-ce que quelqu'un chez vous connaît cette bourse ?
 10. **Question de clôture : « Que comprenez-vous quand on dit "Places Ouvertes" ? »**
 
 ---
