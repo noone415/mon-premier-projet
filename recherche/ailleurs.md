@@ -110,7 +110,7 @@ Partout, c'est la même histoire : on crée des places, mais il manque des gens 
 ### Leçon pour Mons
 - **Copier : la formation à distance et le parcours court pour ouvrir un accueil à domicile.** C'est le modèle de notre S8, et le Québec montre que ça marche quand on ne demande pas aux gens de tout quitter pour se former.
 - **Copier : un objectif chiffré et public, avec un échéancier.** « 10 000 places, voici le calendrier » — les associations québécoises le réclament, et c'est ce que les communes wallonnes attendent aussi de nous : des chiffres, des dates, pas des promesses.
-- **Ne pas copier : baisser les exigences de qualification pour remplir les postes.** Le Québec le fait temporairement, avec des pénalités (500 à 1 000 $) pour ceux qui ne respectent pas le ratio. En Belgique, avec des enfants de 0 à 3 ans et le RGPD, on ne joue pas avec la qualité : notre S7 doit vérifier les diplômes, toujours.
+- **Ne pas copier : baisser les exigences de qualification pour remplir les postes.** Le Québec le fait temporairement, avec des pénalités (500 à 1 000 $) pour ceux qui ne respectent pas le ratio. En Belgique, avec des enfants de 0 à 3 ans, on ne joue pas avec la qualité : notre S7 doit vérifier les diplômes, toujours.
 - **Applicable à Mons : oui, pour S8.** Formation à distance, parcours en 45 heures pour le milieu familial (à vérifier pour la Wallonie — ne pas copier le chiffre québécois tel quel, c'est un autre pays).
 
 ---
@@ -124,7 +124,9 @@ Partout, c'est la même histoire : on crée des places, mais il manque des gens 
 - Financement public de la petite enfance (0-5 ans) : environ **1,3 % du PIB** (Danemark 1,2 %, Finlande 1,3 %, Norvège 1,2 %, Suède 1,5 %) ✅ (même source).
 - Coût pour les familles : **0 à 4 000 $ par an**, contre 15 000 $ aux États-Unis ✅ (même source).
 - Classement UNICEF Innocenti (41 pays riches) : **Islande 2e, Suède 3e, Norvège 4e, Danemark 8e** pour l'ensemble congés + accès + qualité + coût ✅ (source : UNICEF Innocenti, « Where Do Rich Countries Stand on Childcare? »).
-- La Belgique, le Danemark, la Lituanie, la Norvège et la Slovénie sont les seuls pays à offrir un accès gratuit pour les moins de 3 ans ✅ (même rapport UNICEF).
+- Selon le même rapport UNICEF, la Belgique, le Danemark, la Lituanie, la Norvège et la Slovénie seraient les seuls pays à offrir un accès gratuit pour les moins de 3 ans ⚠️.
+  - C'est à revérifier : en Belgique francophone, la crèche n'est pas gratuite, car les parents paient selon leurs revenus.
+  - C'est l'école maternelle, dès 2 ans et demi, qui est gratuite.
 
 ### Leçon pour Mons
 - **La vraie leçon : on paie le métier comme un métier.** Dans les pays nordiques, l'accueil est un service public, tenu par des employé·e·s public·que·s, payé·e·s correctement. Ce n'est pas une astuce, c'est un choix politique de plusieurs décennies (en Suède, 40 ans de mobilisation avant la loi de 1975).

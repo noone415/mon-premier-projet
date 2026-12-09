@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | 1 | **Intercommunale Gabrielle Passelecq — Pôle Petite Enfance** | Intercommunale, 7 à 8 crèches à Mons et Jemappes ✅ | Déjà contactée par Salem (e-mail en cours) ; plus de 280 places ; candidate RENO | https://www.gabriellepasselecq.be — info@gabriellepasselecq.be — 065/41.80.00 ✅ |
 | 2 | **ASBL ALIS** | Service d'accueillant·e·s (SAE), Grand-Mons ✅ | Recrute des accueillant·e·s salarié·e·s ; connaît les candidat·e·s et les freins | Avenue Victor Maistriau 58, 7000 Mons — https://asblalis.be ✅ |
-| 3 | **COSEGE** | Coordination des services d'accueil d'enfants de la FWB ✅ | Basée à Mons ; représente 95 % des SAE ; connaît presque tout le secteur | Avenue Victor Maistriau 58, 7000 Mons — 0477/94.29.06 — https://www.cosege.be ✅ |
+| 3 | **COSEGE** | Coordination des services d'accueil d'enfants de la FWB ✅ | Basée à Mons ; dit être en contact avec 95 % des SAE ; connaît presque tout le secteur | Avenue Victor Maistriau 58, 7000 Mons — https://www.cosege.be ✅ |
 | 4 | **IRSIA — Les Petits Pas** | Intercommunale du Borinage, crèches + service d'accueillant·e·s (15 accueillantes) ✅ | Voisine de Mons ; recrute des puéricultrices et des accueillant·e·s | Rue Voltaire 9, 7340 Colfontaine — 065/45.09.75 — https://www.irsia.be ✅ |
 
 ## Priorité 2 — institutions publiques de Mons

@@ -23,7 +23,9 @@ Pour les 3 chemins, il faut une **autorisation de l'ONE** ✅ (my.one.be, FAQ Pe
 - Avoir **18 ans ou plus** ✅ (ASBL ALIS, Mons : 18 à 67 ans).
 - Avoir une **formation reconnue** (voir « Les diplômes » plus bas) ✅, ou un « passeport » de l'ONE qui dit que votre diplôme vaut une formation reconnue ✅ (ASBL ALIS ; Cosege, vademecum 2026).
 - Un logement qui permet d'accueillir des enfants en sécurité et en hygiène, conforme à l'arrêté infrastructure ✅ (ASBL ALIS).
-- Un **extrait de casier judiciaire modèle 2** et un **certificat médical spécifique**, pour vous et pour les membres de votre famille qui vivent avec vous ✅ (ASBL ALIS).
+- Un **extrait de casier judiciaire modèle 2** et un **certificat médical spécifique**, pour vous et pour les personnes qui vivent avec vous ✅ (ASBL ALIS).
+  - Pour ces personnes, l'ONE fixe des âges. Par exemple : le casier judiciaire à partir de 18 ans, et le certificat médical à partir de 15 ans ⚠️.
+  - Source : communication de l'ONE de 2026, https://pro.one.be/news/wp-content/uploads/2026/01/Communication-evolution-Mon-Equipe-2026.pdf (à confirmer auprès de l'ONE).
 - S'engager à respecter le **Code de qualité de l'ONE** et à écrire un **projet d'accueil** ✅ (my.one.be).
 - ⚠️ Les délais d'autorisation de l'ONE : non vérifiés sur une page officielle. À confirmer auprès de l'ONE ou d'un service de Mons.
 
@@ -44,7 +46,7 @@ Précisions sur le CESS ✅ (Cosege) :
 
 Exceptions ✅ (Cosege) :
 - Une accueillante conventionnée en fonction bénéficie d'une assimilation : elle peut devenir salariée même sans un de ces titres, si elle respecte les autres conditions.
-- Les (co)accueillant·e·s indépendant·e·s peuvent devenir salarié·e·s ou travailler en co-accueil même sans titre requis.
+- Les (co)accueillant·e·s indépendant·e·s **déjà autorisé·e·s par l'ONE** peuvent devenir salarié·e·s ou travailler en co-accueil même sans titre requis.
 - En revanche, pour travailler **en crèche**, une accueillante conventionnée ou salariée sans titre requis doit passer par une **validation des acquis de l'expérience** (VAE) ⚠️ (délai et coût : à confirmer).
 
 ## Comment se former si on n'a pas le diplôme
@@ -79,7 +81,7 @@ C'est le chemin le plus simple pour commencer.
 
 - **Depuis le 1er janvier 2020, les accueillant·e·s qui travaillent pour un service sont salarié·e·s** ✅ (ASBL ALIS). Le service est l'employeur, c'est avec lui que vous signez votre contrat de travail à domicile.
 - Avantages ✅ (ASBL ALIS) : emploi stable, salaire fixe, protection sociale complète, congés payés. Le matériel de puériculture est mis à disposition par le service.
-- Capacité : **4 équivalents temps plein, 5 enfants maximum en même temps** ✅ (ASBL ALIS).
+- Capacité : **4 places en équivalent temps plein, et jamais plus de 5 enfants en même temps** ✅ (ASBL ALIS).
 - Temps de travail ✅ (ASBL ALIS) : temps plein (minimum 10 heures par jour, 5 jours par semaine, 220 jours par an) ou temps partiel d'au moins 4 jours par semaine.
 - Autres conditions ✅ (ASBL ALIS) : ne pas / plus être autorisé·e comme accueillant·e conventionné·e depuis au moins 1 an au moment du dossier ; tous les membres de la famille doivent adhérer au projet et fournir les documents demandés.
 - **Étapes :**
@@ -129,7 +131,7 @@ Un mini-accueil, ce n'est pas un·e accueillant·e seul·e : c'est un petit lieu
 | **Intercommunale Gabrielle Passelecq** (Mons) | 7 à 8 crèches à Mons et Jemappes | info@gabriellepasselecq.be — 065/41.80.00 — https://www.gabriellepasselecq.be |
 | **CPAS de Mons** | Cité de l'Enfance, SASPE La Nacelle (accueil spécialisé, 24 enfants) | Rue de Bouzanton 1, 7000 Mons — 065/41.23.00 — info@cpas.mons.be |
 | **Ville de Mons** | Coordination Accueil Temps Libre, accueil extrascolaire | Grand-Place 22, 7000 Mons — 065/40.51.11 — https://www.mons.be |
-| **COSEGE** (Mons) | Coordination des services d'accueil d'enfants de la FWB | Avenue Victor Maistriau 58, 7000 Mons — 0477/94.29.06 — https://www.cosege.be |
+| **COSEGE** (Mons) | Coordination des services d'accueil d'enfants de la FWB | Avenue Victor Maistriau 58, 7000 Mons — https://www.cosege.be |
 | **Le Forem — Mons** | Métiers en pénurie, formations, aides aux demandeurs d'emploi | https://www.leforem.be |
 | **IFAPME** | Formation Chef·fe d'entreprise « Accueillant·e d'enfants », 2 ans | https://www.ifapme.be — 0800/90.133 (numéro cité par le Guide social ⚠️) |
 

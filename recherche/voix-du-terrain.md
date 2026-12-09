@@ -22,7 +22,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 - **Impossible de prendre des congés, faute de remplaçant·e·s.** Des travailleuses disent être épuisées, dans l'impossibilité de prendre des congés, faute de remplaçant·e·s disponibles. D'autres disent que, malgré un congé posé, elles sont recontactées par leur direction, pressées de revenir, car il n'y a pas assez de personnel pour assurer l'accueil le lendemain ⚠️ (même source).
 - **La spirale : surcharge, burn-out, absentéisme, encore moins de personnel, plus de surcharge.** C'est le mot du secteur, pas le nôtre ⚠️ (même source).
 - **Charge physique et nerveuse.** Porter les enfants, se baisser constamment, bruit et agitation, horaires décalés tôt le matin et tard le soir, responsabilité très élevée pour la sécurité des enfants ⚠️ (source : Trajektoire.be, guide du métier de puéricultrice, consulté le 2026-12-09).
-- **Salaire de départ autour de 2 100 € brut par mois**, perçu comme modeste pour la responsabilité ⚠️ (même source).
+- **Salaire de départ autour de 2 100 € brut par mois**, perçu comme modeste pour la responsabilité ⚠️ (même source). Attention : les barèmes trouvés dans `recherche/s7-juridique.md` sont plus élevés (2 518 à 2 746 € brut à 0 an d'ancienneté). Le montant dépend de l'employeur.
 - **Plus de 98 % de femmes** dans le métier ⚠️ (même source).
 - **Le métier est « intranquille »** : il demande des capacités physiques, cognitives, émotionnelles et relationnelles, mais il est peu reconnu, avec peu de perspectives professionnelles et une formation de base lacunaire sur les relations avec les familles ✅ (source : RIEPP, « La crise de l'emploi dans le secteur de l'accueil de la petite enfance », juin 2025).
 - **Ce qu'elles aiment quand même :** voir les enfants évoluer jour après jour, participer à leur éveil. « Chaque sourire est une victoire » — c'est le côté gratifiant du métier, celui qui fait rester les gens malgré tout ⚠️ (source : Trajektoire.be, témoignage publié).
@@ -68,7 +68,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 
 ### Ce qu'ils disent
 - **20 à 25 listes d'attente.** Une mère dit être sur les listes d'attente de 20 à 25 crèches ⚠️ (source : vidéo Facebook, Les Engagés, janvier 2025 — post politique).
-- **Des places en 2028 seulement.** Une mère de Poperinge, enceinte d'un deuxième enfant pour mars 2027, raconte qu'elle a cherché dès le début de sa grossesse et que les premières places libres sont en janvier 2028, certaines en novembre 2028. Elle devra jongler avec 4 crèches différentes en rotation pendant 7 mois ⚠️ (source : VTM Nieuws, 22/10/2026).
+- **Des places en 2028 seulement.** En Flandre, une famille raconte à la télévision qu'elle a cherché très tôt. Les premières places libres qu'on lui propose sont en 2028. En attendant, elle devra alterner entre 4 crèches différentes pendant 7 mois ⚠️ (source : VTM Nieuws, 22/10/2026 ; détails personnels retirés).
 - **33 % des parents n'ont pas trouvé de place** quand ils en avaient besoin ; **61 %** disent que c'est difficile ou très difficile ; **23 %** ont dû prendre un congé parental, réduire ou arrêter leur activité faute de place ⚠️ (source : Ligue des familles, juin 2025 — étude d'une association, pas une statistique officielle).
 - **« Certains parents feraient n'importe quoi pour obtenir une place »** — pleurer, menacer, offrir un pot-de-vin — c'est l'image que donne une analyse de Couples et Familles (2023) de la détresse des parents ⚠️ (source : Couples et Familles, « Crèches à la dérive et parents dissidents », 2023).
 - **Sans place, pas de travail.** À Mons, lors d'une consultation de l'ONE, un habitant a dit qu'il faut des places en crèche pour que les parents puissent travailler ⚠️ (source : ONE, Instagram, octobre 2025, vidéo « Parlons enfance » à Mons).
@@ -101,7 +101,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 - Couples et Familles, « Crèches à la dérive et parents dissidents », analyse 2023-12.
 - Ligue des familles, étude juin 2025 ; mobilisation décembre 2025 — https://liguedesfamilles.be/article/risque-de-fermeture-de-nombreuses-places-en-creche
 - BRUZZ / Bruxelles Today, novembre 2026 — fermeture de la crèche Windekind à Jette.
-- VTM Nieuws, 22/10/2026 — mère de Poperinge, places en 2028.
+- VTM Nieuws, 22/10/2026 — des places proposées seulement en 2028 (Flandre).
 - ONE, Instagram, octobre 2025 — consultation « Parlons enfance » à Mons.
 - FDSS, rapport d'activités 2025, Relais Familles Mono.
 - ESPRIst-ULiège, synthèse de recherche « État des lieux des services d'accueil d'enfants malades à domicile en Fédération Wallonie-Bruxelles », 2024, à la demande et sur financement de l'ONE — https://orbi.uliege.be/bitstream/2268/327773/2/Synth%c3%a8se%20SAEMD%20-%20FINAL.pdf

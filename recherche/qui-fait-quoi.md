@@ -35,7 +35,7 @@
 ## 3. La Cosege — Coordination des services d'accueil d'enfants
 
 - Rôle ✅ (cosege.be) : développer, soutenir et représenter les services d'accueil d'enfants (SAE) de la Fédération Wallonie-Bruxelles ; revendiquer des conditions de travail adéquates.
-- Elle est basée à **Mons** : Avenue Victor Maistriau 58, 7000 Mons, 0477/94.29.06, cosege@outlook.com ✅.
+- Elle est basée à **Mons** : Avenue Victor Maistriau 58, 7000 Mons — https://www.cosege.be ✅.
 - Elle dit interagir avec **95 % des SAE** en activité sur le territoire ✅ (codef.be).
 - Elle a obtenu le salariat des accueillant·e·s (projet pilote 2018, norme en 2020) ✅ (codef.be).
 - Ce qu'elle ne fait pas : elle ne recrute pas, elle ne gère pas de remplacements ⚠️.
@@ -56,7 +56,7 @@ Ils recrutent et encadrent les accueillant·e·s salarié·e·s. Ce sont nos **p
 |---|---|---|
 | **ASBL ALIS** | Grand-Mons, Dour, Quévy, Quiévrain, Jurbise, Frameries, Saint-Ghislain, Boussu, Quaregnon, Anderlues, Le Roeulx, Binche ✅ | Avenue Victor Maistriau 58, 7000 Mons — https://asblalis.be |
 | **IRSIA — Les Petits Pas** | Borinage (Colfontaine, Quiévrain, Saint-Ghislain, Hornu, Frameries, Quaregnon…) — 15 accueillantes ✅ | Rue Voltaire 9, 7340 Colfontaine — 065/45.09.75 — https://www.irsia.be |
-| **Intercommunale Gabrielle Passelecq** | Mons et Jemappes — 7 à 8 crèches ✅ | info@gabriellepasselecq.be — 065/41.80.00 — https://www.gabriellepasselecq.be |
+| **Intercommunale Gabrielle Passelecq** (des crèches, pas un SAE) | Mons et Jemappes — 7 à 8 crèches ✅ | info@gabriellepasselecq.be — 065/41.80.00 — https://www.gabriellepasselecq.be |
 
 ⚠️ D'autres SAE existent peut-être à Mons même : à confirmer sur my.one.be (moteur de recherche des milieux d'accueil).
 

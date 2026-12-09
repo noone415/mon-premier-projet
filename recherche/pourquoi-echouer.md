@@ -56,11 +56,11 @@
 
 **Le risque.** L'issue #7 propose 6 espaces, 15 solutions (S1 à S15), des parents, des employeurs, un tableau de bord pour la Région. C'est trop. On va tout commencer, rien finir, et au bout de 2 semaines on n'aura ni un module qui marche, ni un client qui paie. C'est le risque que Claude lui-même nomme (« Trop grand »), mais sa proposition reste trop grande.
 
-**Comment l'éviter.** Un espace à la fois, un module à la fois. D'abord les entretiens, puis **un** premier module payant (S7 ou S8, les entretiens trancheront), testé avec 1 à 3 partenaires à Mons. Les espaces Communes, Parents, Employeurs et Tableau de bord attendent les mois 3 à 12, pas les semaines 1 à 2. Dire non, par écrit, à tout ce qui n'est pas le premier module. Signe d'alerte : si notre liste de tâches de la semaine a plus de 3 priorités, on en a trop.
+**Comment l'éviter.** Un espace à la fois, un module à la fois. D'abord les entretiens, puis **un** premier module payant (S7 ou S8, les entretiens trancheront), testé avec 1 à 3 partenaires à Mons. Les espaces Communes, Parents, Employeurs et Tableau de bord attendent les mois 3 à 12, pas les semaines 1 à 2. Dire non, par écrit, à tout ce qui n'est pas le premier module. Signe d'alerte : si notre liste de tâches de la semaine a plus de 3 priorités, on en a trop. **→ Décision de Claude (issue n°7) : accepté. On fait un espace et un module à la fois.**
 
 ## 10. L'argent public change, et le projet meurt avec lui
 
-**Le risque.** Notre modèle dépend de l'État : RENO, mini-accueils, Plan Cigogne, aides APE. Mais l'argent public change vite. En Fédération Wallonie-Bruxelles, le décret-programme de juin 2026 acte **74 millions d'euros de coupes** dans la petite enfance, dont l'abandon du système MILAC (1,5 puéricultrice pour 7 enfants) ⚠️ (source : governance.brussels). Les subsides des crèches subventionnées ne sont pas indexés. Si la Wallonie coupe demain, nos clients n'ont plus d'argent — et nous non plus.
+**Le risque.** Notre modèle dépend de l'État : RENO, mini-accueils, Plan Cigogne, aides APE. Mais l'argent public change vite. En Fédération Wallonie-Bruxelles, le décret-programme de juin 2026 acte **74 millions d'euros de coupes** dans la petite enfance, dont l'abandon du système MILAC (1,5 puéricultrice pour 7 enfants) ⚠️ (source : governance.brussels). C'est un chiffre très important : il faut le vérifier en priorité sur une source officielle de la FWB (lot 5). Les subsides des crèches subventionnées ne sont pas indexés. Si la Wallonie coupe demain, nos clients n'ont plus d'argent — et nous non plus.
 
 **Comment l'éviter.** Avoir aussi des clients privés, comme le dit Claude dans l'issue #7 : crèches privées, employeurs. Ne pas mettre tous nos revenus sur un seul dispositif (RENO, par exemple : aucun appel n'est ouvert pour l'instant, et la fenêtre 2027 n'est pas confirmée ⚠️). Suivre les budgets publics comme on suit un client : chaque année, vérifier ce qui change, et adapter le guide. Signe d'alerte : si plus de 80 % de nos revenus prévus viennent d'une seule aide publique, on est en danger.
 
@@ -71,6 +71,11 @@
 1. **Aucune crèche ne paie après 3 mois d'entretiens.** On a mal compris le problème.
 2. **L'ONE ou la Wallonie lance la même chose que nous.** On devient leur prestataire, ou on change de module.
 3. **Une plainte sur la sécurité d'un enfant ou sur des données.** On arrête tout, on corrige, on prévient — avant de continuer.
+
+> **Précision de Claude (issue n°7) :**
+> - « 3 mois » veut dire 3 mois de tests avec au moins 10 structures.
+> - Si aucune ne paie, on change de module : S7, puis S4, puis S15.
+> - Si les trois échouent, on arrête.
 
 ## Sources
 

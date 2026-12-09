@@ -51,7 +51,7 @@ C'est la voie classique du remplacement rapide.
   Source : même page SPF Emploi ; autorités compétentes : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire/agrement-des-entreprises-de-travail-interimaire
 - En **Wallonie**, l'agrément est délivré par le **SPW — Département de l'Emploi et de la Formation professionnelle, Direction de l'Emploi et des Permis de travail** (Boulevard Cauchy 43-45-47, 5000 Namur). ✅
   Source : SPF Emploi, page des autorités compétentes (voir lien ci-dessus).
-- Pour obtenir l'agrément en Wallonie, il faut notamment : être une personne morale de droit commercial, respecter les CCT de la commission paritaire de l'intérim, ne pas être en faillite, ne pas concentrer plus de 40 % de son activité sur un seul client, ne pas avoir d'arriérés fiscaux ou ONSS, et verser une **garantie au Fonds social pour les intérimaires** (attestation de paiement de la première tranche à joindre à la demande). ✅ (conditions : décret wallon du 3 avril 2009, art. 4 ; garantie : FAQ du SPW Emploi — https://emploi.wallonie.be)
+- Pour obtenir l'agrément en Wallonie, il faut notamment : être une personne morale de droit commercial, respecter les CCT de la commission paritaire de l'intérim, ne pas être en faillite, ne pas concentrer plus de 40 % de son activité sur un seul client, ne pas avoir d'arriérés fiscaux ou ONSS, et verser une **garantie au Fonds social pour les intérimaires** (attestation de paiement de la première tranche à joindre à la demande). ⚠️ (conditions : décret wallon du 3 avril 2009 et son arrêté d'exécution ; l'article exact est à vérifier, car l'art. 4 pose seulement l'obligation d'agrément. Garantie : FAQ du SPW Emploi — https://emploi.wallonie.be)
 - **Motifs autorisés** pour l'intérim (SPF Emploi) : le **remplacement d'un travailleur permanent** (pendant la durée de la suspension, par exemple maladie ou congé) fait partie des 6 motifs autorisés ; aussi l'accroissement temporaire de travail. ✅
   Source : SPF Emploi, page « Travail intérimaire ».
 - **Égalité de rémunération** : la rémunération de l'intérimaire ne peut pas être inférieure à celle d'un travailleur permanent dans les mêmes conditions chez l'utilisateur. ✅
@@ -82,6 +82,21 @@ Plusieurs employeurs (par exemple plusieurs crèches d'une même ville) s'associ
 
 **Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres, une ASBL, une autorisation ministérielle, et une gestion sociale. Ce n'est pas une solution pour un premier test en 2 semaines.
 
+### D. Piste à vérifier : les flexi-jobs (ajout de Claude)
+
+Un flexi-job est un emploi complémentaire, en général pour des personnes qui travaillent déjà au moins à 4/5 ailleurs, ou qui sont pensionnées ⚠️ (règle générale, à vérifier pour notre secteur).
+
+- Depuis le **1er juillet 2026**, les flexi-jobs sont étendus à presque tous les secteurs privés et publics, avec quelques exceptions ⚠️.
+  Source : UCM, « Comprendre les flexi-jobs en 4 points » — https://www.ucm.be/documents/document-telechargeable/comprendre-les-flexi-jobs-en-4-points
+- En Flandre (CP 331), les employeurs dont l'activité principale est la garde d'enfants peuvent déjà les utiliser depuis le **1er avril 2024**. Limite : **20 %** de leur volume d'emploi ⚠️.
+  Source : Partena Professional — https://www.partena-professional.be/fr/nos-connaissances/infoflashes/flexi-job-en-cp-331-il-existe-une-limite
+- Pour les crèches francophones (CP 332) et les crèches publiques, **rien n'est confirmé** ⚠️.
+
+**Pour S7 :** si c'est permis, c'est peut-être une réponse au risque « il n'y a pas de remplaçant·e·s ».
+- Des puéricultrices pensionnées, ou qui travaillent déjà ailleurs, pourraient faire des remplacements.
+- La crèche resterait l'employeur.
+- À vérifier en priorité (lot 5).
+
 ---
 
 ## 3. Ce que le service S7 peut faire SANS être une agence
@@ -96,6 +111,10 @@ La question clé : si le service ne devient pas l'employeur, est-ce qu'il doit q
 - **Art. 4** — fournir des services de travail intérimaire est soumis à un **agrément préalable** (voir section 2B ci-dessus). ✅
 - **Art. 5-6** — une agence agréée/enregistrée à Bruxelles, en Flandre ou en Communauté germanophone est dispensée de l'agrément/enregistrement wallon, sous réserve de l'art. 11. ✅
 - Le décret s'applique en Région de langue française ; les services publics de l'emploi, les services d'insertion des CPAS, etc. sont exclus (art. 2). ✅
+
+> **Vérifié par Claude le 2026-12-09** sur wallonie.be et Wallex : l'enregistrement préalable est bien obligatoire pour le « service de recrutement et de sélection » (art. 1, 9°, et art. 3). ✅
+>
+> **Attention :** le décret a été modifié par un décret-programme du 26 mars 2026 (art. 19). La version à jour s'applique depuis le 1er avril 2026 : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01. Ce qui a changé n'est pas encore vérifié ⚠️.
 
 **Procédure d'enregistrement** (source officielle wallonie.be) : demande en ligne via **Mon Espace** (formulaire « Demande d'enregistrement agence de placement »), traitée par la Direction de l'Emploi et des Permis de travail du SPW ; si la demande est acceptée, l'agence reçoit un **numéro d'enregistrement à durée indéterminée**. ✅
 Source : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement et http://emploi.wallonie.be/home/emploi/agences-de-placement/enregistrement-dune-agence-de-placement.html
@@ -201,6 +220,9 @@ Si la crèche embauche elle-même la remplaçante (contrat de remplacement, sect
 - [ ] Le vrai prix d'une remplaçante via une agence d'intérim en crèche — demander **2 ou 3 devis écrits** à des agences agréées en Wallonie.
 - [ ] Si une aide publique peut prendre en charge une partie du coût d'un remplacement (APE, aide à l'embauche 2023, aide exceptionnelle de 5,7 M€ citée dans ANALYSE.md) — à confirmer auprès du SPW / de l'ONE.
 - [ ] La durée maximale du contrat de remplacement (2 ans) et ses conditions exactes — à confirmer sur la page officielle du SPF Emploi.
+- [ ] **Qui peut demander l'enregistrement** comme agence de placement : faut-il d'abord une ASBL ou une société, avec un numéro d'entreprise (BCE) ? Y a-t-il des frais ? Quel est le délai ? Formulaire officiel : https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
+- [ ] Ce qu'a changé le **décret-programme du 26 mars 2026** (art. 19) dans le décret du 3 avril 2009.
+- [ ] Les **flexi-jobs** sont-ils permis dans les crèches francophones (CP 332) et dans les crèches publiques depuis le 1er juillet 2026 ? Avec quelles limites ?
 
 ---
 

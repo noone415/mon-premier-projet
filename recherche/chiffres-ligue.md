@@ -14,7 +14,7 @@
 
 **Les trois chiffres viennent du même sondage** : un sondage réalisé par l'institut **Dedicated** pour la Ligue des familles, en **janvier-février 2024**, auprès de **1 001 parents wallons et bruxellois**. Ils ne couvrent donc **pas la Flandre** et **pas toute la Belgique** : ils couvrent la **Wallonie et Bruxelles**.
 
-> **Ajout du 2026-12-09 (correction demandée par Claude, commentaire 7535901175) :** la section 7 vérifie un autre chiffre fort du projet, le P15 — « 1 famille sur 3 est monoparentale en Wallonie et à Bruxelles » (FDSS, rapport d'activités 2025). Il est vérifié ✅.
+> **Ajout du 2026-12-09 (correction demandée par Claude, commentaire 7535901175) :** la section 7 vérifie un autre chiffre fort du projet, le P15 — « 1 famille sur 3 est monoparentale en Wallonie et à Bruxelles » (FDSS, rapport d'activités 2025). Il est vérifié ✅ : c'est bien ce que dit la FDSS. Mais c'est le chiffre d'une fédération, pas une statistique officielle. Il faut le recouper avec l'IWEPS avant de l'afficher en public ⚠️.
 
 ---
 
@@ -48,7 +48,7 @@ Page de présentation : https://liguedesfamilles.be/article/barometre-des-parent
 Résumé secondaire : https://www.bornin.brussels/actualites/ouvrir-aussi-des-places-en-creche-la-ou-la-demande-des-parents-est-la-plus-forte/
 
 **Ce que ça couvre exactement :**
-- « Avoir du mal » = trouver cela **difficile ou très difficile**. Ce sont des parents qui ont **finalement trouvé** une place pour la plupart, mais au prix d'une recherche difficile (longue, stressante, beaucoup d'inscriptions). Les 61 % et les 33 % ne s'additionnent pas : les 33 % sont un sous-groupe des parents en difficulté.
+- « Avoir du mal » = trouver cela **difficile ou très difficile**. Ce sont des parents qui ont **finalement trouvé** une place pour la plupart, mais au prix d'une recherche difficile (longue, stressante, beaucoup d'inscriptions). Les 61 % et les 33 % ne s'additionnent pas : ce sont deux questions différentes du même sondage.
 - Même sondage Dedicated, janvier-février 2024, 1 001 parents, Wallonie et Bruxelles (voir section 4).
 
 **⚠️ Ne pas confondre avec un autre 61 % du même Baromètre :**
@@ -84,7 +84,10 @@ Le Baromètre 2024 contient un **deuxième chiffre de 61 %**, qui n'a rien à vo
 - **Représentativité :** quotas par sexe, âge, province et classe sociale ; **marge d'erreur de 3,10 %**.
 - **Publication :** Baromètre des parents 2024, **avril 2024**. L'étude de juin 2025 reprend ces chiffres en citant le même sondage (note de bas de page n° 1, p. 3).
 
-**Ce que ça veut dire :** avec une marge d'erreur de 3,10 %, le vrai chiffre pour les 33 % se situe probablement entre environ 30 % et 36 % dans la population des parents wallons et bruxellois. Ce sont des estimations d'enquête, pas un comptage officiel.
+**Ce que ça veut dire :**
+- La marge d'erreur de 3,10 % vaut pour l'ensemble des 1 001 parents.
+- Si une question n'a été posée qu'aux parents qui ont cherché une crèche, le groupe est plus petit, donc la marge d'erreur est plus grande.
+- Ce sont des estimations d'enquête, pas un comptage officiel.
 
 ---
 

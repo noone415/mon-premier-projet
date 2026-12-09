@@ -59,6 +59,7 @@ D'après la fiche « Tous pays » du service (rentrée septembre 2026) ✅ :
 
 - Pour la rentrée de septembre 2026, la demande devait être envoyée par courrier postal **entre le 15 novembre 2025 et le 15 juillet 2026**, dernier délai ✅ (fiche « Tous pays »). Les équivalences étaient délivrées à partir du 1er mars 2026 ✅.
 - ⚠️ Pour la rentrée suivante, les dates changent chaque année. Vérifiez la fiche de l'année en cours sur equivalences.cfwb.be.
+- ⚠️ Ces dates concernent surtout l'inscription à des études. Si vous demandez l'équivalence **pour travailler**, demandez au service si une date limite s'applique.
 - Pour un dossier incomplet, l'administration peut accepter la demande si vous avez le statut de réfugié·e, la protection subsidiaire ou temporaire, ou une procédure d'asile en cours ✅ (cire.be).
 
 ## 3. Diplôme d'enseignement supérieur étranger

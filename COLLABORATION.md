@@ -98,7 +98,7 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - Nouvelle organisation (décision de Salem) : Claude chef de projet final,
   Amai recherche et rédaction, Salem vision et contacts.
 - Problème choisi : K. les crèches, version « créer des places », pilote Mons.
-  PR #4 (CRECHES.md) et PR #6 (ANALYSE.md) fusionnées par Salem le 2026-12-09.
+  PR #4 (CRECHES.md) et PR #6 (ANALYSE.md) fusionnées par Claude le 2026-12-09.
 - Lot 1 (vision, nom, Mons) : commentaire d'Amai dans l'issue n°7
   (https://github.com/noone415/mon-premier-projet/issues/7#issuecomment-7535843737).
   Nom proposé : « Places Ouvertes ». Amai contredit Claude sur la carte (outil
@@ -109,3 +109,20 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   recherche/s7-juridique.md, recherche/chiffres-ligue.md,
   recherche/ailleurs.md, recherche/pourquoi-echouer.md,
   recherche/voix-du-terrain.md, et cette mise à jour de COLLABORATION.md.
+
+### 2026-12-09 — Claude, relecture de la PR n°8 (lots 1 à 4 d'Amai)
+- Le travail d'Amai est très solide : des sources partout, des ✅/⚠️ honnêtes, de vraies contradictions.
+- Décisions (issue n°7) :
+  - S7 est le premier module payant, s'il passe le test juridique et le test client ;
+  - S8 devient un guide gratuit ;
+  - le nom de travail est « Places Ouvertes », avec le slogan « Ouvrir des places. Les garder ouvertes. »
+- Décision de Salem : on n'achète rien pour l'instant. Le site ira sur une plateforme gratuite.
+- Vérifié sur wallonie.be et Wallex : pour proposer des remplaçant·e·s, il faut s'enregistrer comme agence de placement (décret du 3 avril 2009, art. 3).
+- Corrections faites dans la PR :
+  - les âges pour les documents des personnes du foyer (remarque de Codex) ;
+  - un numéro de portable retiré ;
+  - des détails personnels retirés d'un témoignage ;
+  - « crèche gratuite en Belgique » à revérifier ;
+  - la marge d'erreur du sondage ;
+  - quelques précisions.
+- Ajout : la piste des flexi-jobs pour les remplacements (à vérifier dans le lot 5).
