@@ -12,6 +12,8 @@
 - **Les logiciels de gestion** (ABCrèche, Kidizz, Meeko…) gèrent les plannings et les absences, mais ne fournissent pas de remplaçant·e·s.
 - **Les agences d'intérim** proposent des puéricultrices en remplacement, surtout à Bruxelles. Nous n'avons trouvé **aucun pool de remplacement dédié aux crèches en Wallonie** ⚠️ (à confirmer en entretien).
 - **S8 (Devenir accueillant·e) est partiellement fait** : l'IFAPME, l'enseignement secondaire et la promotion sociale forment déjà. Ce qui manque, c'est le parcours guidé, en un seul endroit, jusqu'à l'autorisation de l'ONE.
+- **Les annuaires privés listent les crèches, mais ne disent pas où il y a des places libres** : votrecreche.be recense 3 027 milieux d'accueil en Belgique ✅ (voir section 9).
+- **Le pilote wallon 2024 « places en entreprise » n'a eu aucun candidat** : c'est un avertissement pour S5 (voir section 10).
 
 ## 1. L'ONE — Office de la Naissance et de l'Enfance
 
@@ -92,7 +94,37 @@ Conclusion : les logiciels gèrent les **absences** (qui est absent, quel planni
 
 Conclusion : **S8 est libre comme parcours guidé**, même si chaque brique (formation, autorisation, emploi) existe déjà séparément.
 
-## 9. Verdict : nos idées sont-elles libres ?
+## 9. Les annuaires de crèches en ligne — votrecreche.be
+
+**Le site existe bien** ✅ (vérifié le 2026-12-09) : https://www.votrecreche.be
+
+- C'est un **annuaire privé** (pas une page officielle) qui recense les milieux d'accueil de Belgique, ville par ville, avec leur adresse et leur numéro de téléphone : **3 027 milieux d'accueil relevés** ✅ (page d'accueil, consultée le 2026-12-09).
+- La page de Mons : https://www.votrecreche.be/creches/mons — 16 crèches et maisons d'enfants à Mons (5 crèches et 11 maisons d'enfants), avec leurs adresses ✅ (consultée le 2026-12-09). C'est déjà la source des adresses des maisons d'enfants privées dans `recherche/structures-mons.md` (⚠️ annuaire privé, à confirmer sur my.one.be avant tout contact).
+- Ce qu'il fait : aider les parents à **trouver une crèche et à appeler** pour s'inscrire tôt.
+- Ce qu'il ne fait pas : il ne dit **pas où il y a des places libres**, il ne gère pas les listes d'attente, et il ne dit pas non plus quelles crèches cherchent du personnel ⚠️.
+- Pour notre projet : ce n'est **pas un concurrent** pour S7 ou S8. C'est un annuaire, pas un outil pour les crèches. On peut s'en servir comme source pour trouver les structures, comme on l'a fait pour Mons — mais on ne le refait pas, et on ne s'appuie pas sur lui seul : les données d'un annuaire privé peuvent être incomplètes ou dépassées.
+
+## 10. Le projet pilote « places en entreprise » de 2024 — un flop
+
+**De quoi il s'agit** : en avril 2024, La Libre rapporte que deux entrepreneurs lancent un projet pilote pour trouver une solution au manque de places en crèche ✅ (La Libre, 25/04/2024 : https://www.lalibre.be/economie/entreprises-startup/2024/04/25/manque-de-places-en-creche-deux-entrepreneurs-lancent-un-projet-pilote-pour-trouver-une-solution-35WHJX4BSBC55BRXJ4OZB5XSBI/). ⚠️ L'article lui-même n'a pas pu être lu en entier (accès indisponible) : on ne peut pas confirmer ici le nom des deux entrepreneurs ni le détail exact de leur projet.
+
+En parallèle, la Wallonie a lancé en 2024 une **expérience pilote publique** sur le même principe — les entreprises financent des places en crèche pour leurs employés ✅ (emploi.wallonie.be, 16/02/2024, mis à jour le 17/05/2024) :
+- L'entreprise verse **8 000 €** par place à un milieu d'accueil non subventionné par l'ONE ; la Wallonie lui verse une prime de **4 000 €** par place.
+- En échange, la crèche garantit une **place prioritaire** à l'enfant d'un employé pendant 2 ans et 9 mois.
+- Budget total : **640 000 €**, soit **160 primes** pour 160 enfants. Demandes d'avril à octobre 2024. Seules les TPE et PME wallonnes pouvaient participer (2 à 15 places selon la taille).
+
+**Ce qu'il est devenu — un flop** ✅ (Le Vif, 08/01/2026) :
+- **Aucune demande n'a été reçue.** Zéro candidat, zéro prime attribuée sur les 160 prévues, malgré le budget de 640 000 €.
+- La ministre de la Petite enfance, Valérie Lescrenier, l'a confirmé en commission, interrogée par la députée Sophie Pécriaux.
+- Pistes d'explication avancées par les fédérations de crèches : la pénurie n'est pas la même partout (le ciblage exclusif des PME est un frein), et le dispositif était peut-être simplement sans demande ⚠️ (Le Vif, citant la FILE).
+- En novembre 2025, le Parlement wallon demandait encore si les primes avaient été attribuées et si le pilote serait renouvelé ⚠️ (question écrite du 07/11/2025, réponse du 01/12/2025 renvoyant à la commission du 19/11/2024).
+
+**Ce que ça veut dire pour nous** :
+- **S5 (crèches d'entreprise) est fragile.** Un pilote public avec 4 000 € de prime par place n'a attiré **aucune entreprise**. On ne construit pas S5 en premier, et on ne promet pas aux employeurs que ça marchera.
+- Ce n'est pas un concurrent actif : le pilote n'a pas décollé. Mais c'est une **leçon** : avant de vendre des places en entreprise, il faut demander aux PME de Mons pourquoi elles ne l'ont pas fait en 2024 — c'est une question pour les entretiens.
+- L'Echo (18/10/2024) rapporte aussi que les deux entrepreneurs proposaient de revoir le modèle de financement des crèches pour « sauver 10 000 places » ⚠️ (article de presse, résumé en ligne seulement).
+
+## 11. Verdict : nos idées sont-elles libres ?
 
 | Idée | Verdict |
 |---|---|
@@ -102,6 +134,7 @@ Conclusion : **S8 est libre comme parcours guidé**, même si chaque brique (for
 | **S1 Guide des dossiers** | ⚠️ **Partiellement fait.** Les pages officielles existent (RENO, mini-accueils, Plan Cigogne). Le vide, c'est le guide pas à pas avec rappels et aide aux dossiers. |
 | **S2 Carte des besoins** | ⚠️ **Partiellement fait.** WalStat donne le taux de couverture par commune. Le vide, c'est une carte simple, à jour, pour les porteurs de projet. |
 | **S9 Liste transparente** | ❌ **Pas libre comme produit seul.** My.ONE suit déjà les pré-demandes (ANALYSE.md). À garder pour plus tard, peut-être avec l'ONE. |
+| **S5 Crèches d'entreprise** | ⚠️ **Fragile, pas un concurrent actif.** Le pilote wallon 2024 (prime de 4 000 € par place) n'a eu **aucun candidat**. À tester en entretien avec les PME de Mons avant de construire quoi que ce soit (voir section 10). |
 
 ## Sources
 
@@ -110,6 +143,11 @@ Conclusion : **S8 est libre comme parcours guidé**, même si chaque brique (for
 - cosege.be, codef.be — COSEGE, 95 % des SAE ✅
 - asblalis.be, irsia.be, gabriellepasselecq.be, mons.be (CPAS, Ville) ✅
 - abcreche.com, kidizz.com, go.meeko.pro, maglia.io (comparatif 2026) ✅
+- votrecreche.be ✅ (https://www.votrecreche.be — 3 027 milieux relevés) et https://www.votrecreche.be/creches/mons (16 structures à Mons), consultés le 2026-12-09
+- La Libre, 25/04/2024 — « Manque de places en crèche : deux entrepreneurs lancent un projet pilote pour trouver une solution » : https://www.lalibre.be/economie/entreprises-startup/2024/04/25/manque-de-places-en-creche-deux-entrepreneurs-lancent-un-projet-pilote-pour-trouver-une-solution-35WHJX4BSBC55BRXJ4OZB5XSBI/ ⚠️ (article non lisible en entier, accès indisponible)
+- emploi.wallonie.be, 16/02/2024 (mis à jour 17/05/2024) — expérience pilote wallonne, prime de 4 000 € par place ✅ : https://emploi.wallonie.be/home/actualites/actualites/les-entreprises-wallonnes-pourront-reserver-des-places-prioritaires-en-creche-pour-les-enfants-des-membres-de-leur-personnel.html
+- Le Vif, 08/01/2026 — « Sans aucun candidat pour le financement privé des crèches, le projet pilote wallon est un flop » ✅
+- Parlement de Wallonie, question écrite du 07/11/2025, réponse du 01/12/2025 — primes aux PME, 160 primes, 640 000 € ⚠️
 - CRECHES.md et ANALYSE.md (dépôt, main) ✅
 
 ## À confirmer

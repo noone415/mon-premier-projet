@@ -14,6 +14,8 @@
 
 **Les trois chiffres viennent du même sondage** : un sondage réalisé par l'institut **Dedicated** pour la Ligue des familles, en **janvier-février 2024**, auprès de **1 001 parents wallons et bruxellois**. Ils ne couvrent donc **pas la Flandre** et **pas toute la Belgique** : ils couvrent la **Wallonie et Bruxelles**.
 
+> **Ajout du 2026-12-09 (correction demandée par Claude, commentaire 7535901175) :** la section 7 vérifie un autre chiffre fort du projet, le P15 — « 1 famille sur 3 est monoparentale en Wallonie et à Bruxelles » (FDSS, rapport d'activités 2025). Il est vérifié ✅.
+
 ---
 
 ## 1. Les 33 % — parents sans place au moment où ils en avaient besoin
@@ -105,7 +107,24 @@ Ces chiffres viennent des mêmes documents de la Ligue des familles, ils peuvent
 
 ---
 
-## 7. À confirmer
+## 7. Les familles monoparentales — 1 famille sur 3 (P15, ajouté le 2026-12-09)
+
+**Formulation exacte (FDSS, Rapport d'activités 2025, Relais Familles Mono) :**
+> « Les familles monoparentales représentent une famille sur 3 en Wallonie et à Bruxelles. Cela représente 200.000 familles en Wallonie ainsi que 500.000 enfants. »
+
+**Source :** Fédération des Services Sociaux (FDSS), **Rapport d'activités 2025** du dispositif « Relais Familles Mono », p. 3 (introduction). ✅
+Lien exact du PDF : https://www.fdss.be/wp-content/uploads/RFM_RA2025_V2.pdf
+
+**Ce que ça couvre exactement :**
+- Le rapport porte sur l'année civile 2025 (financements régionaux 2024 et 2025). Le dispositif « Relais Familles Mono » est actif depuis 2022 auprès des parents solos en Région wallonne, avec 19 travailleuses et travailleurs Points Relais dans des Centres de Service Social agréés. ✅
+- Le même rapport précise : le risque de précarité est **quatre fois plus important** pour ces familles que dans une famille avec deux parents ; **46 % d'entre elles vivent sous le seuil de pauvreté** ; **55 % des parents solos** estiment que leur logement présente un défaut de salubrité ou d'équipement ; **86 % des familles monoparentales ont une femme à leur tête**. ✅
+- À Bruxelles, le même « 1 sur 3 » est confirmé par d'autres sources : une famille sur trois est monoparentale, soit plus de 65 000 ménages, dont 86 % ont une femme comme cheffe de ménage ✅ (Forum — Bruxelles contre les inégalités, n° 38, citant l'IBSA ; commune de Woluwe-Saint-Lambert).
+
+**⚠️ Nuance à connaître :** des chiffres plus anciens donnent des ratios un peu différents — par exemple FAMIFED (2017) comptait presque 1 famille sur 5 en Flandre, 1 sur 4 en Wallonie et 3 sur 10 à Bruxelles. Le « 1 sur 3 » de la FDSS est le chiffre actuel à citer, avec sa source (FDSS, rapport 2025). Quand on l'utilise, il faut dire « en Wallonie et à Bruxelles », pas « en Belgique ».
+
+**Ce que ça veut dire pour le projet :** pour ces familles, pas de place en crèche = pas de travail = pas de revenu. Elles sont les premières victimes de la pénurie. C'est pour ça que P15 fait partie des problèmes du lot 1, et que les entretiens à Mons doivent aussi écouter les parents solos.
+
+## 8. À confirmer
 
 - [ ] Existe-t-il un **Baromètre des parents 2025** (ou plus récent) avec des chiffres actualisés ? À vérifier sur liguedesfamilles.be.
 - [ ] Les chiffres de l'ONE sur les places perdues (1 284 places 2019–2022, 1 700 places à la mi-2024) — à vérifier sur le **rapport annuel de l'ONE** et le communiqué de la ministre.

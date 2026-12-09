@@ -75,6 +75,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 - **Le coût.** Dans les commentaires de la même consultation, des parents demandent de « payer moins cher » la garde ⚠️ (même source).
 - **Les familles monoparentales** (1 famille sur 3 en Wallonie et à Bruxelles) cumulent isolement, précarité, surcharge mentale et accès restreint à l'emploi ⚠️ (source : FDSS, rapport d'activités 2025, Relais Familles Mono).
 - **Les parents bénévoles se relaient pour faire face à la pénurie de personnel dans la crèche du quartier** ⚠️ (source : Couples et Familles, 2023) — les parents ne sont pas seulement des clients, ils sont déjà en train de boucher les trous.
+- **Les parents ne connaissent pas les services de garde d'enfants malades à domicile (SAEMD).** Ces services existent — 16 agréés par l'ONE, plus 11 autres identifiés en Fédération Wallonie-Bruxelles — mais les parents sont en général très peu informés de leur existence, et entre un tiers et la moitié des demandes sont refusées faute de moyens ✅ (source : synthèse de recherche ESPRIst-ULiège, à la demande et sur financement de l'ONE, 2024). Quand l'enfant est malade, la plupart des parents le gardent eux-mêmes, parfois au détriment de leur travail — et les femmes sont particulièrement concernées. *(Correction du 2026-12-09, après la remarque de Claude, commentaire 7535901175 : la première version du lot 1 disait qu'il n'y avait « pas de solution du tout » — c'est corrigé : les services existent, ils sont peu connus et limités.)*
 
 ### Ce que ça veut dire pour nous
 - Les parents ne veulent pas d'une énième liste d'attente : ils veulent une réponse claire, un délai honnête, et une personne à appeler.
@@ -103,6 +104,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 - VTM Nieuws, 22/10/2026 — mère de Poperinge, places en 2028.
 - ONE, Instagram, octobre 2025 — consultation « Parlons enfance » à Mons.
 - FDSS, rapport d'activités 2025, Relais Familles Mono.
+- ESPRIst-ULiège, synthèse de recherche « État des lieux des services d'accueil d'enfants malades à domicile en Fédération Wallonie-Bruxelles », 2024, à la demande et sur financement de l'ONE — https://orbi.uliege.be/bitstream/2268/327773/2/Synth%c3%a8se%20SAEMD%20-%20FINAL.pdf
 - Carrières Petite Enfance, octobre 2026 — Québec, portail d'inscription.
 - Communiqué Lescrenier, 21/11/2026 (via `ANALYSE.md`) — fermetures, -43,3 % accueillant·e·s indépendant·e·s.
 - Forem, liste 2026 des métiers en pénurie — « Accueillant / Accueillante d'enfant ».
