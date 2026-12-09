@@ -36,6 +36,23 @@
 
 ---
 
+## Mini-accueils retenus pour 2027 — à suivre (pas encore ouverts)
+
+Source : communiqué officiel de la ministre Valérie Lescrenier, novembre 2026 (annexe Hainaut) — appel à projets pilote « mini-accueils », lancé le 11 juin 2026. Un mini-accueil = 8 places ETP, maximum 10 enfants présents en même temps, rattaché à un Service d'Accueil d'Enfants (SAE).
+
+Dans la région de Mons, la sélection 2026 ne contient aucun mini-accueil. La sélection 2027 (sous réserve du vote du budget par le Parlement et d'une décision concordante de l'ONE) en contient **4, soit 32 places** :
+
+| Localité | Projet | Places prévues |
+|---|---|---|
+| Havré (Mons) | Mini-accueil Irma Fiévez | 8 |
+| Havré (Mons) | Mini-accueil La Motte | 8 |
+| Hornu (Boussu) | École Le Jardin de Marion | 8 |
+| Boussu | École de l'Alliance | 8 |
+
+**Pas de coordonnées pour l'instant :** ces mini-accueils n'existent pas encore, et le communiqué n'indique pas leur porteur (localité + nom du projet seulement). **Action :** les contacter via leur SAE quand ils ouvriront — à Mons, les deux SAE sont ALIS (n° 14) et Bébé Bulle (n° 15). Ce sont des futurs clients possibles pour S7 (voir `idees/idees-claude.md`, idée 3) : une structure de 8 places avec une ou deux personnes n'a personne pour remplacer une absente. Ne pas compter sur elles pour le premier pilote.
+
+---
+
 ## 1. Intercommunale Gabrielle Passelecq — siège / Pôle Petite Enfance ✅
 
 - **Nom :** Intercommunale Gabrielle Passelecq
