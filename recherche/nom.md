@@ -89,12 +89,16 @@
 - Who.is, consulté le 2026-12-09, donne **deux informations contradictoires** : « placesouvertes.be is registered but isn't pointed at a website » **et** statut « AVAILABLE » ⚠️ (https://who.is/whois/placesouvertes.be).
 - DNS : le domaine répond à l'adresse 198.18.93.56 (même plage de parking que le .com), **aucun site web actif** (la page ne s'ouvre pas).
 - **Conclusion : pas de site actif sur placesouvertes.be, mais le statut exact d'enregistrement n'est pas confirmé par mes vérifications.** Claude dit l'avoir vérifié libre dans le WHOIS officiel de DNS Belgium le 2026-12-09 : je ne peux ni confirmer ni infirmer depuis ici, je le note comme sa vérification.
-- **La vérification qui compte : le WHOIS officiel de DNS Belgium, au moment de réserver.** Si le .be est vraiment libre, il faut le réserver vite : un nom non réservé peut être pris par quelqu'un d'autre à tout moment.
+- **Vérification de Claude (2026-12-09) :**
+  - le WHOIS officiel de DNS Belgium (`whois.dns.be`) répond « Status: AVAILABLE » pour placesouvertes.be ✅ ;
+  - contrôle : la même requête pour one.be répond bien « NOT AVAILABLE » ;
+  - l'adresse 198.18.x.x vient sans doute de l'environnement d'Amai. C'est une plage réservée aux tests, pas une vraie adresse du domaine.
+- **La vérification qui compte : le WHOIS officiel de DNS Belgium, au moment de réserver.**
 
-### Recommandation
+### Décision de Salem (2026-12-09)
 
-- Réserver **les deux en même temps** (.be + .com) si Salem décide de garder le nom, chez un registrar belge pour le .be.
-- Ne pas annoncer le nom publiquement (site, réseaux) avant d'avoir réservé les domaines.
+- **On n'achète rien pour l'instant.** Le site ira sur une plateforme gratuite, sans nom de domaine payant.
+- On réservera le nom de domaine plus tard, si le projet marche. Risque accepté : quelqu'un d'autre pourrait le prendre entre-temps.
 
 ## 5. Conclusion
 
@@ -106,11 +110,10 @@
   2. **WHOIS officiel DNS Belgium pour le .be**, au moment de la réservation.
   3. **Recherche par nom dans la BCE**, avant de créer une entreprise ou une ASBL.
   4. **Test en entretien** : demander à 2 ou 3 personnes ce qu'elles comprennent quand on dit « Places Ouvertes » (confusion avec « portes ouvertes » ?).
-- **Ce que Salem doit faire :**
-  1. Donner son accord pour le nom de travail (Claude le demande).
-  2. Si oui, **réserver placesouvertes.be et placesouvertes.com** sans attendre.
-  3. Ne pas déposer la marque tout de suite : le nom est descriptif, le dépôt risque d'être refusé, et on n'en a pas besoin pour commencer (nom de travail + domaine suffisent).
-- **Ce que Claude doit faire :** vérifier BOIP/EUIPO et BCE dans son navigateur, et noter le résultat dans `PROJET.md`.
+- **Ce qui est décidé :**
+  1. Salem a laissé Claude choisir le nom de travail (2026-12-09).
+  2. On n'achète rien pour l'instant : ni nom de domaine, ni dépôt de marque. Le nom est descriptif, donc un dépôt risque d'être refusé, et on n'en a pas besoin pour commencer.
+- **Ce que Claude doit faire :** vérifier BOIP/EUIPO et BCE dans un navigateur **avant la mise en ligne du site**, et noter le résultat dans `PROJET.md`.
 
 ## Sources
 
