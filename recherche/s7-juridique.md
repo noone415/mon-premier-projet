@@ -101,7 +101,7 @@ Un flexi-job est un emploi complémentaire, pour des personnes qui travaillent d
 - Les **crèches publiques** (CPAS, intercommunales) peuvent aussi en employer, en principe, pour leur personnel **contractuel**. ⚠️ À vérifier avec leur secrétariat social.
 - **Une puéricultrice pensionnée peut faire des remplacements en flexi-job** : les pensionné·e·s sont dispensé·e·s de la condition des 4/5. ✅
 - **Coût pour la crèche : environ 21 à 23 € par heure** (flexi-salaire + cotisation patronale spéciale de 28 %), soit moins cher que l'intérim (28 à 37 €/h). ⚠️ Calcul illustratif.
-- La crèche reste l'employeur ; elle fait la déclaration Dimona FLX. S7 aide à **trouver** la remplaçante, mais ne devient pas l'employeur.
+- La crèche reste l'employeur. Elle signe un **contrat-cadre écrit avant la première occupation** (sans lui, ce n'est pas un flexi-job), puis un contrat flexi-job pour chaque remplacement, et elle fait la déclaration Dimona FLX. ✅ (SPF Emploi) S7 aide à **trouver** la remplaçante, mais ne devient pas l'employeur.
 - **Le flexi-job ne remplace pas l'enregistrement comme agence de placement** (voir section 3) : si S7 sélectionne et propose des remplaçant·e·s, l'enregistrement reste nécessaire.
 
 **Détail complet :** voir `recherche/flexi-jobs.md` (lot 5).
@@ -273,9 +273,11 @@ Si la crèche embauche elle-même la remplaçante (contrat de remplacement, sect
 - SPF Emploi — Agrément des entreprises de travail intérimaire : autorités compétentes : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire/agrement-des-entreprises-de-travail-interimaire
 - SPF Emploi — Groupements d'employeurs : https://emploi.belgique.be/fr/themes/contrats-de-travail/groupements-demployeurs
 - Décret wallon du 3 avril 2009 relatif à l'enregistrement ou à l'agrément des agences de placement (Wallex) : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944
-- Décret-programme wallon du 26 mars 2026, art. 19 à 23 (Moniteur belge du 21/04/2026) — simplification du décret de 2009, en vigueur le 1er avril 2026 : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01
+- Décret-programme wallon du 26 mars 2026, art. 19 à 23 (date du Moniteur belge ⚠️ à confirmer) — simplification du décret de 2009, en vigueur le 1er avril 2026 : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01
 - SPW Emploi — Formulaire officiel de demande d'enregistrement comme agence de placement : https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
-- ONSS, Instructions administratives 2026/4, « Flexi-job » (CP 332 non exclue, fonctions de soins, pensionnés, Dimona FLX) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/2026-4/instructions/persons/employmentspecificcases/flexijob.html
+- ONSS, « Flexi-jobs » (secteurs privés et publics, cotisation de 28 %) : https://www.socialsecurity.be/site_fr/employer/infos/flexi-jobs.htm
+- ONSS, instructions administratives, « Flexi-travailleurs » (condition des 4/5, pensionnés) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/persons/specific/flexi_workers.html
+- SPF Emploi, « Contrat de travail flexi-job » (contrat-cadre écrit avant la première occupation) : https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-de-travail-flexi-job
 - `recherche/flexi-jobs.md` (lot 5) — détail complet sur les flexi-jobs dans les crèches.
 - Wallonie.be — Se faire enregistrer en tant qu'agence de placement : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement
 - SPW Emploi — Enregistrement d'une agence de placement : http://emploi.wallonie.be/home/emploi/agences-de-placement/enregistrement-dune-agence-de-placement.html
@@ -283,6 +285,7 @@ Si la crèche embauche elle-même la remplaçante (contrat de remplacement, sect
 - ONE — Offre d'emploi puéricultrice/puériculteur (diplômes, casier judiciaire modèle 2, barème 2 518,57 € brut/mois) : https://www.one.be/emplois/offres/detail/puericultriceeur-educatriceeur-a2-fhx
 
 **Secondaires (⚠️)**
+- L&E Global, « Flexi-jobs excluded in certain sectors » (25/09/2026) — la CP 332 n'apparaît pas dans les exclusions de l'arrêté royal du 30 août 2026 : https://leglobal.law/2026/09/25/flexi-jobs-excluded-in-certain-sectors/ (la page ONSS 2026/4 citée par Amai ne s'ouvre plus le 2026-12-09)
 - Guides commerciaux sur le coefficient de facturation intérimaire (Recruitit : 1,8 à 2,2 ; AnyShift : 1,5 à 2,5, 2026) — consultés en décembre 2026, sans tarif public spécifique aux crèches.
 - Centre de la petite enfance de Nivelles — barème CP 332, puéricultrice 2 746,36 € brut/mois à 0 année d'ancienneté : https://www.cpen.be/devenir-accueillante-a-domicile
 - Guides juridiques sur le contrat de remplacement (art. 11ter, loi du 3 juillet 1978) et sur la loi du 24 juillet 1987 (art. 31 et 32) — concordants, à confirmer par un·e avocat·e.

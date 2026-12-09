@@ -10,6 +10,7 @@
 > - Le revenu flexi n'est pas imposé jusqu'à **18 440 € par an** pour une personne non pensionnée. Pour une personne pensionnée, il n'y a pas de plafond (ONSS, remarque de Codex).
 > - Deux pages citées ne s'ouvrent plus : la page ONSS 2026/4 et la page Securex. Les faits qui ne reposent que sur des sources secondaires passent donc en ⚠️.
 > - La CP 302, c'est l'horeca : elle n'a rien à voir avec le travail du sexe. Le travail du sexe est exclu par la loi elle-même.
+> - Ajouté : un **contrat-cadre écrit est obligatoire avant la première occupation**, sinon ce n'est pas un flexi-job (SPF Emploi, remarque de Codex).
 
 ## En bref
 
@@ -44,6 +45,17 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
   Source : même page ONSS.
 - **L'employeur paie une cotisation patronale spéciale de 28 %** sur le flexi-salaire complet (pécule de vacances compris). Il n'y a **pas de cotisations ONSS ordinaires**. ✅
   Source : ONSS, instructions administratives — https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/calculationbase/flexi/flexi_and_overtime_horeca.html
+- **D'abord, un contrat-cadre écrit**, signé par la crèche et la flexi-travailleuse **avant le début de la première occupation**. ✅
+  - Il contient au moins :
+    - l'identité des deux parties ;
+    - comment et dans quel délai la crèche propose un contrat flexi-job ;
+    - une description courte des fonctions ;
+    - le salaire de base ;
+    - le texte de l'article 4, § 1er de la loi du 16 novembre 2015 (la condition des 4/5), sauf pour une personne pensionnée.
+  - **Sans ce contrat-cadre, le contrat n'est pas un contrat flexi-job.** Les règles flexi (cotisation de 28 %) ne s'appliquent alors pas, et l'estimation de 21 à 23 €/h plus bas non plus.
+  - Ensuite, **un contrat flexi-job pour chaque période de travail**, à durée déterminée ou pour un travail bien défini. Il peut être écrit ou oral.
+  - Pour une intérimaire, il n'y a pas de contrat-cadre : ces mentions sont dans son contrat de travail intérimaire.
+  Source : SPF Emploi, « Contrat de travail flexi-job » — https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-de-travail-flexi-job
 - **Déclaration Dimona de type FLX** pour chaque contrat de travail flexi-job, et **enregistrement des présences chaque jour**. L'ONSS vérifie les conditions dans sa réponse à la Dimona. ✅
   Source : ONSS (pages ci-dessus) ; Liantis, « Flexi-jobs : ce qui change pour vous en 2026 ».
 - **Attention :** si les conditions ne sont pas respectées, il y a des sanctions. Les instructions de l'ONSS parlent d'une **majoration de 125 % du flexi-salaire** pour une déclaration non conforme. ⚠️ Le cas exact visé est à vérifier.
@@ -174,10 +186,11 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 
 1. **Le flexi-job est très probablement une voie légale et bon marché pour les remplacements** dans les crèches de la CP 332 et dans les crèches publiques (personnel contractuel). Voir les ⚠️ plus haut : à confirmer avec un secrétariat social avant la première embauche.
 2. **Le vivier est limité** : personnes qui travaillent déjà au moins à 4/5 ailleurs, ou pensionnées. On ne peut pas « créer » des remplaçant·e·s avec le flexi-job : il faut aller les chercher là où elles sont déjà.
-3. **La crèche reste l'employeur** en flexi-job. S7 peut aider à **trouver** la remplaçante, mais c'est la crèche qui signe le contrat et qui fait la déclaration Dimona FLX. C'est la même logique que la voie A de `s7-juridique.md` (la crèche embauche elle-même).
-4. **S7 doit vérifier deux choses** avant de proposer une remplaçante en flexi-job :
+3. **La crèche reste l'employeur** en flexi-job. S7 peut aider à **trouver** la remplaçante, mais c'est la crèche qui signe le contrat-cadre, puis le contrat flexi-job de chaque remplacement, et qui fait la déclaration Dimona FLX. C'est la même logique que la voie A de `s7-juridique.md` (la crèche embauche elle-même).
+4. **S7 doit vérifier trois choses** avant de proposer une remplaçante en flexi-job :
    - (a) la personne remplit les conditions du flexi-job (4/5 ailleurs ou pensionnée). L'ONSS le vérifie via la Dimona, mais il faut le savoir avant ;
-   - (b) la personne a le diplôme ONE et le casier judiciaire modèle 2.
+   - (b) la personne a le diplôme ONE et le casier judiciaire modèle 2 ;
+   - (c) la crèche et la personne ont **déjà signé le contrat-cadre**. Pour un remplacement urgent (le matin même), il faut donc le signer **à l'avance** avec chaque personne du vivier.
 5. **Le flexi-job ne remplace pas l'enregistrement comme agence de placement.** Si S7 sélectionne et propose des remplaçant·e·s aux crèches, il faut quand même l'enregistrement (voir `s7-juridique.md`, section 3). C'est vrai que les remplaçant·e·s soient en flexi-job, en contrat de remplacement ou en intérim.
 6. **Attention au piège :** une crèche ne peut pas employer ses propres travailleuses à temps partiel en flexi-job. Si une crèche veut donner plus d'heures à sa propre employée, ce n'est pas un flexi-job : c'est un avenant à son contrat.
 
@@ -204,6 +217,7 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 - ONSS, instructions administratives, « Flexi-travailleurs » (condition des 4/5, pensionnés, fonctions artistiques) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/persons/specific/flexi_workers.html
 - ONSS, instructions administratives, cotisations « flexi » (28 % sur le salaire complet, pécule de vacances de 7,67 %) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/calculationbase/flexi/flexi_and_overtime_horeca.html
 - ONE, offre d'emploi « Puéricultrice·eur — Éducatrice·eur A2 » (barème 2 518,57 € brut/mois) : https://www.one.be/emplois/offres/detail/puericultriceeur-educatriceeur-a2-fhx
+- SPF Emploi, « Contrat de travail flexi-job » (contrat-cadre écrit avant la première occupation, puis un contrat par période) : https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-de-travail-flexi-job
 
 **Secondaires (⚠️)**
 - Loi du 28 juin 2026 (extension des flexi-jobs à partir du 1er juillet 2026) et arrêté royal du 30 août 2026 (secteurs exclus) : cités par Partena Professional, L&E Global et OECCBB. Les textes eux-mêmes restent à lire.

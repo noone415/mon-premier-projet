@@ -140,4 +140,6 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - prime : le chiffre officiel est 485,28 € ; pour 2027, la CSC et le communiqué ne disent pas la même chose (⚠️) ;
   - 74 M€ : chiffre de la RTBF cité au Parlement, pas encore lu dans un document budgétaire (⚠️) ;
   - agence d'intérim : conditions de l'art. 4 vérifiées, décision en 80 jours ;
-  - guide d'entretien : des questions sur des faits passés plutôt que des hypothèses (remarque de Codex). On teste l'idée seulement à la fin, en demandant un engagement concret.
+  - guide d'entretien : des questions sur des faits passés plutôt que des hypothèses (remarque de Codex). On teste l'idée seulement à la fin, en demandant un engagement concret ;
+  - flexi-jobs : un contrat-cadre écrit est obligatoire avant la première occupation, sinon ce n'est pas un flexi-job (SPF Emploi, remarque de Codex). Pour S7, il faut donc le signer à l'avance avec chaque remplaçante ;
+  - sources : la page ONSS 2026/4, qui ne s'ouvre plus, est remplacée par les pages ONSS et SPF Emploi actuelles.
