@@ -2,7 +2,7 @@
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons. Service S7 (« SOS Remplacement »).
 > **Question :** avant d'envoyer une remplaçante dans une crèche, quelles pièces S7 doit-il vérifier ? Pour chaque pièce : qui la délivre, combien elle coûte, combien de temps il faut pour l'obtenir ?
-> **Rédigé :** 9 décembre 2026 (lot 8, partie A, issue #7). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
+> **Rédigé :** 9 décembre 2026 (lot 8, partie A, issue #7). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle. Lot 9 (avocat du diable) : ⚠️ ajouté sur les bornes administratives de Mons (affirmation non sourcée dans le fichier).
 > **Règle :** aucune donnée personnelle dans ce fichier.
 
 ## En bref
@@ -20,10 +20,10 @@
 
 | Pièce | Qui la délivre | Coût | Délai | Validité / renouvellement |
 |---|---|---|---|---|
-| Diplôme (art. 25) | École / IFAPME / Haute École (déjà obtenu) ; équivalence FWB si diplôme étranger | 0 € si diplôme belge ; équivalence : 76 € (secondaire) / 174 € (supérieur) ⚠️ | Immédiat si diplôme belge ; équivalence : semaines à mois ⚠️ | À vie |
+| Diplôme (art. 25) | École / IFAPME / Haute École (déjà obtenu) ; équivalence FWB si diplôme étranger | 0 € si diplôme belge ; équivalence : 76 € (secondaire) ✅ / 150 à 200 € (supérieur) ✅ | Immédiat si diplôme belge ; équivalence : semaines à mois ⚠️ | À vie |
 | Extrait de casier judiciaire modèle 2 (art. 596 al. 2 CIC) | Commune de domicile (Mons : e-guichet ou guichet Population) | **Gratuit à Mons** ✅ ; 2 à 8 € ailleurs | ~3-4 jours (avis de la police locale) | Moins de 6 mois à l'entrée en fonction ; renouvelé tous les 5 ans ✅ |
 | Certificat médical physique + psychique (art. 17) | Médecin traitant ou médecin du travail (modèle ONE, annexe 8) | ⚠️ non vérifié (forfait médecine du travail ; consultation de médecine générale si traitant — qui paie ? à trancher) | Rendez-vous en quelques jours | Moins de 3 mois à l'entrée en fonction ; renouvelé chaque année ✅ |
-| Preuve d'immunité contre la rubéole (art. 18) | Médecin traitant (carnet vaccinal ou sérologie) | Carnet : 0 € ; sérologie : ⚠️ non vérifié ; vaccin RRO adulte : 6 € (3,50 € si BIM) | Immédiat si carnet ; quelques jours si prise de sang | À vie (2 doses) |
+| Preuve d'immunité contre la rubéole (art. 18) | Médecin traitant (carnet vaccinal ou sérologie) | Carnet : 0 € ; sérologie : ⚠️ non vérifié ; vaccin RRO adulte : 6 € (3,50 € si BIM) ✅ | Immédiat si carnet ; quelques jours si prise de sang | À vie (2 doses) |
 | Contrat-cadre flexi-job | Crèche + secrétariat social (modèles gratuits UCM / LECAP, pas de modèle officiel) | 0 € (modèles gratuits) ; secrétariat social selon contrat | À signer **avant** la 1re mission | Tant que les parties veulent l'utiliser |
 | Déclaration Dimona FLX | Crèche / secrétariat social | 0 € (déclaration) | **Avant** le début des prestations ; au plus tôt 1 mois avant le trimestre ; réponse « OK » obligatoire | Par trimestre |
 | Carte d'identité, n° de registre national, IBAN | La remplaçante elle-même / sa banque | 0 € | Immédiat | — |
@@ -65,7 +65,7 @@ Deux procédures différentes selon le niveau du diplôme — ⚠️ à bien dis
 - Site : http://www.equivalences.cfwb.be/
 
 **b) Diplôme d'enseignement supérieur étranger (par exemple bachelier AEJE étranger, diplôme d'éducateur supérieur) — Service de la Reconnaissance académique et professionnelle des diplômes étrangers (Direction générale de l'enseignement non obligatoire et de la Recherche scientifique, FWB) :**
-- Frais de procédure : **174 €** (source : Frontaliers Grand Est, citant le service FWB). ⚠️ (source secondaire citant le service — à confirmer auprès du service)
+- Frais de procédure : **150 à 200 € selon le pays d'origine du diplôme** ✅ (FedasilInfo, agence fédérale : « The procedure for equivalence for a diploma costs between 150 and 200 euros » — https://www.fedasilinfo.be/fr/faire-reconnaitre-mon-diplome-en-wallonie-ou-bruxelles). Le montant de 174 € cité avant le lot 9 (Frontaliers Grand Est, citant le service FWB ; guide CIRÉ 2012 : « 124 ou 174 € selon le pays ») est dépassé : la fiche CIRÉ actuelle donne 150 € (pays OCDE) / 200 € (autres pays) / 65 € pour certains certificats UE post-Bologne (source secondaire avec soutien FWB ⚠️ — https://www.cire.be/download/2871/fr/29278/fiche-7-enseignement-superieur-specifique-federation-wallonie-bruxelles-fwb.pdf).
 - Adresse : rue Adolphe Lavallée 1, 1080 Bruxelles ; equi.sup@cfwb.be.
 - Deux types de décision : arrêté d'équivalence (grade précis) ou arrêté d'équivalence de niveau d'études ; refus possible.
 - ⚠️ **Délai : non vérifié sur une source officielle dans cette recherche.** Les sources secondaires parlent de « plusieurs semaines à plusieurs mois ». À confirmer auprès du service. Pour S7, conséquence pratique : une remplaçante avec un diplôme étranger non encore reconnu **ne peut pas être envoyée en mission** tant que l'équivalence n'est pas obtenue — prévoir ce délai dans le recrutement.
@@ -81,11 +81,11 @@ Deux procédures différentes selon le niveau du diplôme — ⚠️ à bien dis
 - **Modèle 2 = art. 596 al. 2** : c'est le modèle pour les activités relevant de l'éducation, de la guidance psycho-médico-sociale, de l'aide à la jeunesse, de la protection enfantine, de l'animation ou de l'encadrement de mineurs. Il est soumis à un **contrôle par la police locale** — donc pas de délivrance immédiate.
 - **Coût — varie selon la commune :**
   - **Mons : gratuit** (sauf loisirs : 10 €). Source : https://www.mons.be/fr/vivre-a-mons/etat-civil-population-1/casier-judiciaire — « Tarif : Gratuit ; Pour loisirs (chasse, pêche, tir) : 10 euros ». ✅
-  - Ailleurs : Etterbeek gratuit ; Uccle 8 € ; Gesves 2 € (gratuit pour recherche d'emploi / dossier enseignant). ⚠️ Ces prix de communes n'ont pas de source citée — à vérifier sur le site de chaque commune. Le prix dépend donc de la commune de domicile de la remplaçante — pour Mons, c'est gratuit ✅.
+  - Ailleurs : Etterbeek gratuit ⚠️ (pas retrouvé sur le site de la commune) ; **Uccle 8 €** ✅ (https://www.uccle.be/en/node/104 — « Coût : 8 € » ; règlement-redevance 2026 — https://www.uccle.be/sites/default/files/filemanager/Reg-Charte/REGL_2026-01-01_Reglement-redevance-pour-services-administratifs_U1180_fr.pdf, 8 € dès 01/01/2026) ; **Gesves 2 €** (modèles 1 et 2 ; gratuit pour recherche d'emploi, dossier enseignant…) ✅ (http://www.gesves.be/wp-content/uploads/file/Casier judiciaire - bonne version.pdf). Le prix dépend donc de la commune de domicile de la remplaçante — pour Mons, c'est gratuit ✅.
 - **Délai :** police.be (site officiel de la police) : en règle générale immédiat, **sauf modèle 596 al. 2 : environ 3 jours**. Compter donc **3 à 4 jours ouvrés** pour le modèle 2 ; le délai peut s'allonger si la police locale est lente.
   Source : https://www.police.be/5327/questions/extrait-de-casier-judiciaire/comment-obtenir-un-extrait-du-casier-judiciaire
 - **En ligne — oui ✅ :**
-  - À Mons : via le **guichet électronique** de la Ville (gratuit, modèles 1 et 2 disponibles), avec carte d'identité électronique + code PIN ou itsme ; aussi via des bornes administratives en libre accès depuis juillet 2026 (14 documents dont l'extrait de casier judiciaire modèles 1 et 2).
+  - À Mons : via le **guichet électronique** de la Ville (gratuit, modèles 1 et 2 disponibles), avec carte d'identité électronique + code PIN ou itsme ; aussi via des bornes administratives en libre accès depuis juillet 2026 (14 documents dont l'extrait de casier judiciaire modèles 1 et 2) ⚠️ (les bornes : affirmation non sourcée dans ce fichier — à vérifier sur le site de la Ville de Mons).
   - Ailleurs : la plupart des communes ont un e-guichet ; à Bruxelles : IRISbox.
   - Au guichet : se présenter avec sa carte d'identité (ou procuration + copie de la carte d'identité pour un tiers — mais l'extrait n'est envoyé qu'au domicile du demandeur).
 - **Validité pratique :** le texte exige un extrait de **moins de 6 mois** à l'entrée en fonction ; certaines offres d'emploi demandent un extrait de **moins de 3 mois** (par exemple Ville de Saint-Hubert, offre puéricultrice). Pour S7 : exiger **moins de 3 mois** est plus sûr et courant, mais le minimum légal est 6 mois.
@@ -114,7 +114,7 @@ Deux procédures différentes selon le niveau du diplôme — ⚠️ à bien dis
 - **Comment l'obtenir :**
   - **Carnet de vaccination** : 2 doses de vaccin RRO (rougeole-rubéole-oreillons) documentées = preuve suffisante d'immunité.
   - **Sérologie (prise de sang)** : si le carnet est perdu ou incomplet, une prise de sang avec dosage des IgG anti-rubéole prouve l'immunité. Prescrite par le médecin traitant, réalisée en laboratoire d'analyses médicales. ⚠️ Le coût exact de cette sérologie n'a pas été trouvé sur une source officielle dans cette recherche — à vérifier auprès d'un laboratoire ou de l'INAMI (nomenclature).
-  - **Vaccination de rattrapage** : si non immunisée, vaccination RRO. Coût pour un adulte en Wallonie : **6 € (3,50 € si BIM)** selon la réponse du Parlement de Wallonie du 26/02/2026 (question sur la rougeole ; le vaccin RRO couvre rougeole + rubéole + oreillons). ⚠️ Le montant concerne le vaccin RRO adulte en général, pas spécifiquement « la preuve rubéole pour crèche ».
+  - **Vaccination de rattrapage** : si non immunisée, vaccination RRO. Coût pour un adulte en Wallonie : **6 € (3,50 € si BIM)** ✅ selon la réponse du Parlement de Wallonie du 26/02/2026 (ministre Coppieters Yves) : « Le coût actuel pour un adulte est de 6 euros (3,50 euros si BIM). » (rattrapage vaccinal adulte né après 1970, 2 doses RRO). Précision : le montant concerne le vaccin RRO adulte en général, pas spécifiquement « la preuve rubéole pour crèche » — https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=143019
     Source : https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=143019
 - **Qui la délivre :** le médecin traitant (attestation sur base du carnet ou de la sérologie) ou le médecin du travail dans le cadre de la surveillance de santé. Aucun formulaire ONE spécifique trouvé pour la rubéole — c'est une « preuve » (carnet, résultat de laboratoire, attestation médicale), pas un certificat type.
 - **Validité :** l'immunité contre la rubéole est **à vie** (2 doses) — pas de renouvellement prévu par l'art. 56 (qui ne cite le renouvellement que pour le casier et le certificat médical). ✅ par lecture du texte.
@@ -189,7 +189,7 @@ Le dossier de l'art. 56 ne contient **que** : extrait de casier judiciaire, cert
 - [ ] Coût de la consultation chez le médecin traitant pour le certificat médical + qui paie (la travailleuse ou l'employeur).
 - [ ] Coût de la sérologie rubéole (prise de sang) — à vérifier auprès d'un laboratoire ou de l'INAMI (nomenclature).
 - [ ] Délai exact de l'équivalence d'un diplôme étranger (FWB) — à confirmer auprès du service (equi.sup@cfwb.be pour le supérieur).
-- [ ] Frais de procédure d'équivalence pour le supérieur (174 € — source secondaire citant le service FWB, à confirmer auprès du service).
+- [x] Frais de procédure d'équivalence pour le supérieur — ✅ résolu au lot 9 (B10) : 150 à 200 € selon le pays d'origine (FedasilInfo) ; le 174 € est dépassé.
 - [ ] Le modèle de certificat médical de l'ONE (annexe 8 du guide ONE 2023) — à joindre au dossier de la remplaçante quand il sera récupéré.
 
 ---
@@ -216,5 +216,7 @@ Le dossier de l'art. 56 ne contient **que** : extrait de casier judiciaire, cert
 - LECAP, modèle contrat-cadre flexi-job : https://www.lecap.be/web/content/7586?unique=3934e5f8211cf536df067a6430637b30f3636766&download=true
 - Partena Professional, « Flexi-jobs possibles dans tous les secteurs à partir du 1er juillet » : https://www.partena-professional.be/fr/flexi-jobs-possibles-dans-tous-les-secteurs-partir-du-1er-juillet
 - Fedasil Info, « Faire reconnaître mon diplôme en Wallonie ou à Bruxelles » : https://www.fedasilinfo.be/fr/faire-reconnaitre-mon-diplome-en-wallonie-ou-bruxelles
-- Frontaliers Grand Est, « Attestations d'équivalence » (FWB, 174 €) : https://frontaliers-grandest.eu/accueil/etudiants/etudes-formation/equivalence-des-diplomes/en-belgique/diplomes-attestations-dequivalence/
+- Frontaliers Grand Est, « Attestations d'équivalence » (FWB, 174 € — montant dépassé, voir § 1b) : https://frontaliers-grandest.eu/accueil/etudiants/etudes-formation/equivalence-des-diplomes/en-belgique/diplomes-attestations-dequivalence/
+- Uccle, extrait de casier judiciaire (8 €) : https://www.uccle.be/en/node/104 ; règlement-redevance 2026 : https://www.uccle.be/sites/default/files/filemanager/Reg-Charte/REGL_2026-01-01_Reglement-redevance-pour-services-administratifs_U1180_fr.pdf
+- Gesves, extrait de casier judiciaire (2 €, modèles 1 et 2) : http://www.gesves.be/wp-content/uploads/file/Casier judiciaire - bonne version.pdf
 - ISBW, offre d'emploi puéricultrice (diplômes, casier, permis B) : https://isbw.be/emploi/offre-demploi-pour-une-puericulteurtrice/

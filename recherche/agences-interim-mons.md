@@ -2,7 +2,7 @@
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons. Service S7 (« SOS Remplacement »).
 > **Question :** si S7 ne devient pas l'employeur, peut-il travailler en partenariat avec une agence d'intérim déjà agréée ? Quelles agences sont présentes à Mons, proposent-elles déjà des puéricultrices, et que leur demander pour un devis ?
-> **Rédigé :** 9 décembre 2026 (lot 8, partie A, issue #7). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
+> **Rédigé :** 9 décembre 2026 (lot 8, partie A, issue #7). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle. Lot 9 (avocat du diable) : ⚠️ ajouté sur les dates de création de PEPS et X-Care (affirmations non sourcées dans le fichier).
 > **Règle :** adresses et contacts d'agences publics seulement. Aucune donnée personnelle.
 
 ## En bref
@@ -61,14 +61,14 @@ Seules **2 agences agréées ont leur siège à Mons (7000)** dans la liste SPW.
 
 - **Adresse :** Rue de Gages 2A, 7000 Mons — **Tél. :** 065 40 03 30 — **E-mail :** mons@pepsinterim.be — **Site :** https://www.pepsinterim.be/fr/plus-de-peps/nos-agences/mons/
 - **Agrément :** W.INT.274 depuis le 15/04/2007 ✅ (liste SPW)
-- **Profil :** agence indépendante créée en 2005, siège à Mons depuis le début ; agence généraliste (technique, production, logistique, administration, secteur associatif…). **Aucune mention trouvée d'un secteur santé / petite enfance / puéricultrices.** ⚠️ Il faut leur demander directement si elles placent des puéricultrices.
+- **Profil :** agence indépendante créée en 2005, siège à Mons depuis le début ⚠️ (affirmation non sourcée dans ce fichier — à vérifier sur le site de l'agence) ; agence généraliste (technique, production, logistique, administration, secteur associatif…). **Aucune mention trouvée d'un secteur santé / petite enfance / puéricultrices.** ⚠️ Il faut leur demander directement si elles placent des puéricultrices.
 - **Atout pour S7 :** agence locale, taille humaine, siège à Mons, agréée depuis 2007.
 
 ### 2.2. X-Care Wallonie (ex Nurse & Co) — siège à Mons ✅ — spécialisée santé
 
 - **Adresse :** Rue de Nimy 52, 7000 Mons — **Tél. :** 065 400 511 — **E-mail :** mons@x-care.be — **Site :** https://nurseandco.be/
 - **Agrément :** W.INT.796 depuis le 26/04/2014 ✅ (liste SPW)
-- **Profil :** agence d'intérim **médical et paramédical**, fondée à Mons en janvier 2012 sous le nom Nurse & Co, devenue X-Care en mai 2025 (groupe Planet Group). Elle se présente comme « incontournable en Hainaut et en Brabant Wallon » pour l'intérim médical. Pour les institutions, elle propose des candidats « 7 jours sur 7, de 7h à 22h », en cas de « surcharge de travail, absence inopinée d'un collaborateur, cadre en sous-effectif ».
+- **Profil :** agence d'intérim **médical et paramédical**, fondée à Mons en janvier 2012 sous le nom Nurse & Co, devenue X-Care en mai 2025 (groupe Planet Group) ⚠️ (affirmation non sourcée dans ce fichier — dates et groupe à vérifier sur le site de l'agence). Elle se présente comme « incontournable en Hainaut et en Brabant Wallon » pour l'intérim médical. Pour les institutions, elle propose des candidats « 7 jours sur 7, de 7h à 22h », en cas de « surcharge de travail, absence inopinée d'un collaborateur, cadre en sous-effectif ».
 - **Vérifications faites par l'agence (d'après son formulaire de candidature) :** diplôme, visa, certificat de bonne vie et mœurs, visite de médecine du travail. ✅
 - ⚠️ **Point à vérifier :** son formulaire de candidature liste comme profils « Infirmier(ère), Aide-soignant(e), Étudiant(e), Autres » — **la puéricultrice n'est pas citée explicitement**. Il faut lui demander si elle place des puéricultrices / accueillantes en crèche, ou si elle peut ouvrir ce profil.
 - **Atout pour S7 :** c'est la seule agence spécialisée santé basée à Mons même ; elle connaît déjà le fonctionnement des institutions de soins et l'urgence des remplacements.
@@ -124,7 +124,7 @@ Toutes les adresses ci-dessous sont des adresses **publiques d'agences** (sites 
 - **Agence à Mons :** Rue Rogier 3, 7000 Mons — agence ouverte le 02/10/2023 (confirmée par la page « Ouverture agences » d'Express Medical et l'inscription BCE « EXPRESS MEDICAL - MONS ») ✅ — c'est l'agence à contacter en premier pour Mons, pas celle de Charleroi.
 - **Autre agence proche :** Avenue Georges Lemaître 54, 6041 Gosselies (Charleroi) — tél. 071 53 52 86 — charleroi@expressmedical.be — https://www.expressmedical.be/fr/agences/agence/express-medical-charleroi ✅ (site officiel)
 - **Agrément :** W.INT.027 depuis le 01/06/2004 ✅ (liste SPW)
-- **Offres de puéricultrices en intérim confirmées :** « Express Medical est à la recherche de puéricultrices pour différentes crèches dans la région du Brabant Wallon » ; missions intérim dans de nombreuses crèches à Bruxelles. **Salaire affiché pour la travailleuse : 18,59 à 31,46 €/h** (offre Express Medical, crèche, Bruxelles). ⚠️ C'est le salaire de la travailleuse, **pas le prix facturé à la crèche**.
+- **Offres de puéricultrices en intérim confirmées :** « Express Medical est à la recherche de puéricultrices pour différentes crèches dans la région du Brabant Wallon » ; missions intérim dans de nombreuses crèches à Bruxelles. **Salaire affiché pour la travailleuse : 18,59 à 31,46 €/h** (offre Express Medical, crèche, Bruxelles) ✅ (offre publique). Attention : c'est le salaire de la travailleuse, **pas le prix facturé à la crèche**.
 - **Profil :** spécialiste du recrutement infirmier et (para)médical depuis 1988 ; agences à Anvers, Gand, Liège, Charleroi, Bruxelles, **Mons** et Bruges. **Pas de bureau en Brabant wallon** (correction de la vérification du lot 8 : la version précédente disait par erreur « pas d'agence à Mons, la plus proche est à Gosselies » et listait un bureau en Brabant wallon).
 - ⚠️ **À vérifier :** si l'agence de Mons place des puéricultrices en crèche à Mons (ses offres vues concernent le Brabant Wallon et Bruxelles), et à quel prix facturé.
 
@@ -154,7 +154,7 @@ Toutes les adresses ci-dessous sont des adresses **publiques d'agences** (sites 
 | Vivaldis Interim Charleroi | Rue Santos Dumont 3, 6041 Gosselies | 071 50 47 16 | ✅ Site officiel |
 | Abalone TT Charleroi | Bd Joseph Tirou 21, 6000 Charleroi | — | ✅ Agrément W.INT.1365 (liste SPW). Généraliste. |
 | Pack Interim | Rue Gustave Boël 69, 7100 La Louvière | — | ✅ Agrément W.INT.1142 (liste SPW). Généraliste. |
-| Synergie La Louvière | Avenue des Nouvelles Technologies 39, 7080 Frameries | 065 34 24 90 | ✅ Site officiel (code postal « 7080 Frameries » affiché sur le site — ⚠️ à vérifier, Frameries est bien 7080). |
+| Synergie La Louvière | Avenue des Nouvelles Technologies 39, 7080 Frameries | 065 34 24 90 | ✅ Site officiel (code postal « 7080 Frameries » affiché sur le site ; Frameries = 7080 confirmé au lot 9 — ex. Intermarché, Route Nationale 29, 7080 Frameries : https://www.intermarche.be/magasins/intermarche-frameries/). |
 
 ---
 
