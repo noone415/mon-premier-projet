@@ -13,7 +13,7 @@
 | 1 | **Intercommunale Gabrielle Passelecq — Pôle Petite Enfance** | Intercommunale, 7 à 8 crèches à Mons et Jemappes ✅ | Déjà contactée par Salem (e-mail en cours) ; plus de 280 places ; candidate RENO | https://www.gabriellepasselecq.be — info@gabriellepasselecq.be — 065/41.80.00 ✅ |
 | 2 | **ASBL ALIS** | Service d'accueillant·e·s (SAE), Grand-Mons ✅ | Recrute des accueillant·e·s salarié·e·s ; connaît les candidat·e·s et les freins | Avenue Victor Maistriau 58, 7000 Mons — https://asblalis.be ✅ |
 | 3 | **COSEGE** | Coordination des services d'accueil d'enfants de la FWB ✅ | Basée à Mons ; dit être en contact avec 95 % des SAE ; connaît presque tout le secteur | Avenue Victor Maistriau 58, 7000 Mons — https://www.cosege.be ✅ |
-| 4 | **IRSIA — Les Petits Pas** | Intercommunale du Borinage, crèches + service d'accueillant·e·s (15 accueillantes) ✅ | Voisine de Mons ; recrute des puéricultrices et des accueillant·e·s | Rue Voltaire 9, 7340 Colfontaine — 065/45.09.75 — https://www.irsia.be ✅ |
+| 4 | **IRSIA — Les Petits Pas** | Intercommunale du Borinage, crèches + service d'accueillant·e·s (15 accueillantes) ✅ | Voisine de Mons ; recrute des puéricultrices et des accueillant·e·s | Rue Voltaire 9, 7340 Colfontaine — 065/450.979 — https://www.irsia.be ✅ |
 
 ## Priorité 2 — institutions publiques de Mons
 
@@ -92,6 +92,7 @@ Total des 7 premières : 281 places ✅ (mons.be, rapport de gestion 2025).
 - votrecreche.be / Mons ✅ (annuaire privé — ⚠️)
 - my.one.be — moteur de recherche des milieux d'accueil ✅
 - asblalis.be, irsia.be, cosege.be, codef.be ✅
+- **Correction lot 6 (2026-12-09) :** le numéro 065/45.09.75 ne figure nulle part sur le site officiel irsia.be. Le service d'accueillant·e·s « Les Petits Pas » est joignable au **065/450.979** (accueillantes@irsia.be, page « Notre équipe petite enfance ») ; le siège de l'IRSIA est au **065/450.950** (page Contact, 9 rue Voltaire, 7340 Colfontaine). ✅ (irsia.be, pages lues le 2026-12-09)
 - CRECHES.md et ANALYSE.md (dépôt, main) ✅
 
 ## À confirmer

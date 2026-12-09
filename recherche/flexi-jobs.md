@@ -11,15 +11,21 @@
 > - Deux pages citées ne s'ouvrent plus : la page ONSS 2026/4 et la page Securex. Les faits qui ne reposent que sur des sources secondaires passent donc en ⚠️.
 > - La CP 302, c'est l'horeca : elle n'a rien à voir avec le travail du sexe. Le travail du sexe est exclu par la loi elle-même.
 > - Ajouté : un **contrat-cadre écrit est obligatoire avant la première occupation**, sinon ce n'est pas un flexi-job (SPF Emploi, remarque de Codex).
+> 
+> **Vérification du lot 6 (2026-12-09)**
+> - L'**arrêté royal du 30 août 2026** a été lu (texte consolidé, Moniteur belge du 9 septembre 2026) : la **CP 332 n'est ni exclue ni limitée**. La limite de 20 % ne concerne que l'accueil flamand (CP 331, NACE 88.91).
+> - L'**instruction de l'ONSS 2026/4** a été lue : les **fonctions de soins ne sont pas exclues** ; les seules exclusions liées à la fonction sont les fonctions artistiques et le travail du sexe.
+> - **Aucune CCT de la CP 332 sur les flexi-jobs n'a été trouvée** (base CCT du SPF Emploi, secrétariats sociaux, décembre 2026). ⚠️
+> - **Aucun modèle officiel de contrat-cadre** n'existe (SPF Emploi, ONSS). Des modèles de secrétariats sociaux existent (UCM, LeCAP), à faire valider avant usage. ⚠️
 
 ## En bref
 
 - **Très probablement oui : les crèches francophones (CP 332) peuvent employer des flexi-jobbers depuis le 1er juillet 2026.**
   - Les flexi-jobs sont permis dans la plupart des secteurs privés et publics. ✅ (ONSS)
-  - Les fonctions de soins ne sont plus exclues si la personne a les diplômes requis. ⚠️
-  - La CP 332 n'apparaît pas dans les listes d'exclusions publiées. ⚠️ (sources secondaires concordantes)
+  - Les fonctions de soins ne sont plus exclues si la personne a les diplômes requis. ✅ (ONSS 2026/4 : les fonctions de soins ne figurent pas dans les exclusions ; Acerta et UCM le disent explicitement)
+  - La CP 332 n'apparaît pas dans les exclusions de l'arrêté royal du 30 août 2026. ✅ (texte de l'arrêté lu, lot 6)
   - À confirmer avec un secrétariat social avant la première embauche.
-- **Aucune limite de volume n'a été trouvée pour la CP 332** (pas de plafond comme les 20 % en Flandre). ⚠️ À vérifier avant chaque embauche, car les exclusions peuvent changer chaque année.
+- **Aucune limite de volume n'a été trouvée pour la CP 332** (pas de plafond comme les 20 % en Flandre). ✅ (arrêté royal lu : la limite de 20 % ne concerne que la CP 331) — mais à revérifier en janvier 2027, car les exclusions et les limites peuvent changer chaque année.
 - **En Flandre, l'accueil d'enfants a une limite de 20 %** du volume total d'emploi de l'employeur. ⚠️ (sources secondaires : Partena, L&E Global)
 - **Les crèches publiques (CPAS, intercommunales) peuvent aussi en employer**, en principe, pour leur personnel **contractuel**. Les fonctions qui ne peuvent être occupées que par un agent statutaire restent exclues. ⚠️ À vérifier avec le secrétariat social de l'employeur public.
 - **Oui, une puéricultrice pensionnée peut faire des remplacements en flexi-job.** Les pensionné·e·s sont dispensé·e·s de la condition des 4/5. ✅
@@ -56,6 +62,7 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
   - Ensuite, **un contrat flexi-job pour chaque période de travail**, à durée déterminée ou pour un travail bien défini. Il peut être écrit ou oral.
   - Pour une intérimaire, il n'y a pas de contrat-cadre : ces mentions sont dans son contrat de travail intérimaire.
   Source : SPF Emploi, « Contrat de travail flexi-job » — https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-de-travail-flexi-job
+  - **Modèle de contrat-cadre : aucun modèle officiel n'existe** (ni SPF Emploi, ni ONSS, décembre 2026). ⚠️ Des modèles existent chez les secrétariats sociaux : UCM (« Convention-cadre en vue de l'occupation d'un flexi-travailleur », https://www.ucm.be/documents/gestion-du-personnel/modele-de-document-convention-cadre-flexi-job) et LeCAP. Mais le modèle UCM date de janvier 2024, avant la réforme du 1er juillet 2026 : il faut vérifier qu'une version à jour existe et le faire valider avant usage. Pour S7, c'est important : S7 pourrait aider les crèches à signer le contrat-cadre à l'avance avec chaque remplaçante du vivier.
 - **Déclaration Dimona de type FLX** pour chaque contrat de travail flexi-job, et **enregistrement des présences chaque jour**. L'ONSS vérifie les conditions dans sa réponse à la Dimona. ✅
   Source : ONSS (pages ci-dessus) ; Liantis, « Flexi-jobs : ce qui change pour vous en 2026 ».
 - **Attention :** si les conditions ne sont pas respectées, il y a des sanctions. Les instructions de l'ONSS parlent d'une **majoration de 125 % du flexi-salaire** pour une déclaration non conforme. ⚠️ Le cas exact visé est à vérifier.
@@ -73,37 +80,39 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 
 - Depuis le 1er juillet 2026, les flexi-jobs sont permis dans **la plupart des secteurs privés et publics**. ✅
   Source : ONSS, « Flexi-jobs » — https://www.socialsecurity.be/site_fr/employer/infos/flexi-jobs.htm
-- C'est la **loi du 28 juin 2026** (Moniteur belge du 2 juillet 2026) qui l'a prévu. Les secteurs exclus sont fixés par arrêté royal (opt-out). ⚠️ (sources secondaires : Partena Professional, Liantis, OECCBB)
-- **Arrêté royal du 30 août 2026** (Moniteur belge du 9 septembre 2026, avec effet au 1er juillet 2026) : il fixe les secteurs **exclus**. ⚠️ (source secondaire)
-  Il s'agit notamment :
-  - du personnel domestique (CP 323) ;
-  - des pompes funèbres (sauf certains travailleurs) ;
-  - de l'agriculture (CP 144) ;
-  - de l'horticulture (CP 145, avec des exceptions) ;
-  - de la pêche maritime (CP 143, sauf le personnel à terre).
-  Source : L&E Global, « Flexi-jobs excluded in certain sectors » (25/09/2026) — https://leglobal.law/2026/09/25/flexi-jobs-excluded-in-certain-sectors/
-- La loi exclut aussi le **travail du sexe**. ⚠️ (même source)
+- C'est la **loi du 28 juin 2026** (Moniteur belge du 2 juillet 2026) qui l'a prévu. Les secteurs exclus sont fixés par arrêté royal (opt-out). ✅ (ONSS)
+- **Arrêté royal du 30 août 2026** (Moniteur belge du 9 septembre 2026, avec effet au 1er juillet 2026) : il fixe les secteurs **exclus**. ✅ (texte lu, lot 6 : version consolidée sur refli.be, n° 2026006522, p. 49364)
+  - Secteur privé (art. 1er) :
+    - du personnel domestique (CP 323) ;
+    - des pompes funèbres (CP 320), sauf les travailleurs manuels exerçant des activités d'occasionnel ;
+    - de l'agriculture (CP 144) ;
+    - de l'horticulture (CP 145), sauf parcs et jardins ;
+    - de la pêche maritime (CP 143), sauf le personnel à terre et les entrepôts.
+  - Secteur public (art. 2) : la seule limite en pourcentage est pour la **CP 331** (secteur flamand de l'aide sociale et des soins de santé) dont l'activité principale est la garde d'enfants (NACE 88.91) : **20 % maximum** du volume total annuel d'emploi de l'employeur.
+  - **La CP 332 n'y figure pas : ni exclue, ni limitée.** ✅
+  - La loi exclut aussi le **travail du sexe**. ✅ (ONSS)
+  - L'arrêté a depuis été modifié par l'**arrêté royal du 29 novembre 2026** (Moniteur belge du 4 décembre 2026), qui ajoute le nettoyage (CP 121, pensionnés seulement à partir du 1er janvier 2027). La liste peut donc encore évoluer chaque 1er janvier : à revérifier avant chaque engagement.
 - Un flexi-travailleur ne peut pas exercer de **fonctions artistiques**. ✅ (ONSS, page « Flexi-travailleurs »)
-- **La CP 332 n'apparaît pas dans ces exclusions.** ⚠️ À confirmer dans le texte de l'arrêté royal.
-  Sources secondaires : L&E Global ; Securex selon Amai (page plus accessible le 2026-12-09).
-- **Les secteurs de la santé (CP 330, 331 et 332) peuvent limiter les flexi-jobs à une partie proportionnelle du volume total de travail** de l'employeur. C'est une possibilité prévue par la loi, pas une limite automatique. ⚠️ (sources secondaires concordantes : Liantis, OECCBB)
-- **Les exclusions peuvent changer chaque année :** une commission paritaire peut demander son exclusion au plus tard le **30 septembre**, pour un effet au **1er janvier** de l'année suivante. En 2026, il y avait une période de transition. ⚠️ (Partena Professional, Securex)
+- **Les secteurs de la santé (CP 330, 331 et 332) peuvent limiter les flexi-jobs à une partie proportionnelle du volume total de travail** de l'employeur. C'est une possibilité prévue par la loi, pas une limite automatique. ✅ (ONSS 2026/4 : « Il est dorénavant possible de limiter le volume de travail total autorisé aux emplois flexi à un pourcentage maximum du volume de travail total, mais uniquement dans les secteurs publics et privés de l'aide sociale et des soins de santé, en ce compris l'accueil des enfants » — l'ONSS cite explicitement la CP 332 parmi ces secteurs)
+- **Les exclusions peuvent changer chaque année :** une commission paritaire peut demander son exclusion au plus tard le **30 septembre**, pour un effet au **1er janvier** de l'année suivante. En 2026, il y avait une période de transition. ✅ (ONSS ; Partena Professional, Securex)
 
 **Pour S7 :** la liste des exclusions peut bouger. Avant chaque embauche en flexi-job, il faut vérifier la liste à jour (ONSS ou secrétariat social) et faire la déclaration Dimona FLX.
 
 ---
 
-## 3. Les crèches francophones (CP 332) : très probablement oui, sans limite trouvée
+## 3. Les crèches francophones (CP 332) : oui, sans limite fixée
 
-- La **CP 332** (commission paritaire du secteur francophone et germanophone de l'aide sociale et des soins de santé) **n'apparaît pas dans les exclusions** de l'arrêté royal du 30 août 2026. ⚠️ (sources secondaires, voir section 2)
-- **Aucune limite proportionnelle n'a été trouvée pour la CP 332** dans les sources consultées. ⚠️
-  - La loi permet aux CP 330, 331 et 332 de limiter les flexi-jobs à une partie du volume de travail.
-  - Mais aucune limite chiffrée pour la CP 332 n'a été publiée dans les sources consultées (ONSS, Partena, Securex, Liantis, décembre 2026).
-  - À vérifier auprès du secrétariat social ou de l'ONSS avant d'embaucher.
-- **Aucune CCT de la CP 332 sur les flexi-jobs n'a été trouvée** dans les sources consultées. ⚠️ À vérifier dans la base des CCT du SPF Emploi ou auprès du secrétariat social : une CCT sectorielle peut préciser les fonctions concernées ou les conditions.
-- **Les fonctions de soins ne sont plus exclues depuis le 1er juillet 2026**, à condition que le travailleur ait les **diplômes et qualifications requis** pour la fonction. ⚠️
-  - Plusieurs sources secondaires le disent (OECCBB, Securex).
-  - Amai cite une instruction de l'ONSS (2026/4), mais la page n'existe pas à l'adresse donnée : à retrouver.
+- La **CP 332** (commission paritaire du secteur francophone et germanophone de l'aide sociale et des soins de santé) **n'apparaît pas dans les exclusions** de l'arrêté royal du 30 août 2026. ✅ (texte de l'arrêté lu, lot 6)
+- **Aucune limite proportionnelle n'a été fixée pour la CP 332.** ✅ (arrêté royal lu : la limite de 20 % ne concerne que la CP 331)
+  - La loi permet aux CP 330, 331 et 332 de limiter les flexi-jobs à une partie du volume de travail, mais aucune limite chiffrée pour la CP 332 n'a été fixée.
+  - ⚠️ À revérifier début janvier 2027 : une demande d'exclusion ou de limite partie avant le 30 septembre 2026 pourrait entrer en vigueur au 1er janvier 2027.
+- **Aucune CCT de la CP 332 sur les flexi-jobs n'a été trouvée** (base CCT du SPF Emploi, Partena, Securex, Liantis, UCM, Acerta, décembre 2026). ⚠️ Une CCT sectorielle peut encore préciser les fonctions concernées ou les conditions : à vérifier auprès du secrétariat social ou de l'ONSS avant d'embaucher.
+  - Acerta (liste des secteurs, mise à jour 23/11/2026, situation au 01/10/2026) : la CP 332 figure dans les « Secteurs où les flexi-jobs sont autorisés », sans condition. (source secondaire)
+  - Securex (tableau au 01/12/2026) : la CP 332 n'apparaît pas parmi les CP à restrictions. (source secondaire)
+- **Les fonctions de soins ne sont plus exclues depuis le 1er juillet 2026**, à condition que le travailleur ait les **diplômes et qualifications requis** pour la fonction. ✅
+  - L'instruction de l'ONSS 2026/4 (page « Champ d'application ») ne liste comme exclusions liées à la fonction que les fonctions artistiques et le travail du sexe. Les fonctions de soins n'y figurent pas. Dans le secteur des soins de santé, le salaire flexi doit être au moins égal au salaire barémique de la fonction.
+    Source : ONSS, « Champ d'application » — https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/calculationbase/flexi/scope.html
+  - Nuance : la phrase exacte « les fonctions de soins sont autorisées si les diplômes sont respectés » n'est pas écrite telle quelle par l'ONSS. Elle vient de sources secondaires : Acerta (« Les flexi-jobs sont possibles pour les fonctions des soins de santé à partir du 1er juillet 2026 […] les conditions relatives au diplôme et aux qualifications doivent être remplies ») et UCM (« Les fonctions de soins […] sont autorisées pour autant que les qualifications et diplômes requis soient respectés »). Le fond est confirmé par l'ONSS (pas d'exclusion), la formulation exacte reste ⚠️.
 
 **Pour S7 :** une puéricultrice en flexi-job dans une crèche de la CP 332 doit avoir le **diplôme exigé par l'ONE** et un **extrait de casier judiciaire modèle 2** (voir `s7-juridique.md`, section 4). Le flexi-job ne change rien aux conditions de l'ONE.
 
@@ -198,14 +207,15 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 
 ## 9. À confirmer
 
-- [ ] Le **texte de l'arrêté royal du 30 août 2026** (Moniteur belge du 9 septembre 2026) : confirmer que la CP 332 n'est pas exclue.
-- [ ] L'**instruction de l'ONSS sur les fonctions de soins** (depuis le 1er juillet 2026) : la retrouver sur socialsecurity.be.
-- [ ] Y a-t-il une **CCT de la CP 332** sur les flexi-jobs (fonctions concernées, conditions) ? Vérifier dans la base des CCT du SPF Emploi ou auprès d'un secrétariat social.
-- [ ] Y a-t-il une **limite proportionnelle** fixée pour la CP 332 ? La loi le permet, mais aucune limite chiffrée n'a été trouvée. Vérifier auprès de l'ONSS ou du secrétariat social.
+- [x] Le **texte de l'arrêté royal du 30 août 2026** (Moniteur belge du 9 septembre 2026) : lu au lot 6 — la CP 332 n'est pas exclue, et la limite de 20 % ne concerne que la CP 331. ✅
+- [x] L'**instruction de l'ONSS sur les fonctions de soins** : lue au lot 6 (ONSS 2026/4, page « Champ d'application ») — les fonctions de soins ne sont pas exclues. ✅
+- [ ] Y a-t-il une **CCT de la CP 332** sur les flexi-jobs (fonctions concernées, conditions) ? Aucune trouvée au lot 6 (base CCT du SPF Emploi, secrétariats sociaux, décembre 2026). Vérifier auprès d'un secrétariat social.
+- [ ] Y a-t-il une **limite proportionnelle** fixée pour la CP 332 ? La loi le permet, mais aucune limite n'a été fixée. **Revérifier début janvier 2027** : une demande partie avant le 30 septembre 2026 pourrait entrer en vigueur au 1er janvier 2027.
 - [ ] La liste des **exclusions** peut changer chaque année (demande avant le 30 septembre, effet au 1er janvier suivant) : vérifier la liste à jour avant chaque embauche.
 - [ ] Pour les **crèches publiques** : quelles fonctions peuvent être occupées en flexi-job, et lesquelles sont réservées aux statutaires ? Vérifier avec le secrétariat social du CPAS ou de l'intercommunale.
 - [ ] Le **barème exact** d'une puéricultrice en CP 332 (2 746,36 €/mois, source secondaire) : à confirmer sur la CCT ou auprès d'un secrétariat social.
 - [ ] Le **plafond de 150 %** du salaire minimum : à quel montant exact pour une puéricultrice ? Le barème du secteur est bien en dessous, donc ce n'est pas un problème en pratique, mais le chiffre exact n'a pas été vérifié.
+- [ ] **Modèle de contrat-cadre à jour** : aucun modèle officiel trouvé au lot 6. Vérifier si l'UCM ou un autre secrétariat social a publié une version mise à jour après la réforme du 1er juillet 2026, et la faire valider.
 - [ ] Combien de **puéricultrices pensionnées** à Mons seraient prêtes à faire des remplacements ? À demander lors des entretiens (voir `entretiens/guide.md`).
 
 ---
@@ -213,6 +223,8 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 ## Sources
 
 **Officielles (✅)**
+- Arrêté royal du 30 août 2026 (Moniteur belge du 9 septembre 2026, n° 2026006522, p. 49364) : secteurs exclus des flexi-jobs, limite de 20 % pour la CP 331 seulement — https://refli.be/fr/lex/2026006522
+- ONSS, instructions administratives 2026/4, « Champ d'application » des flexi-jobs (exclusions liées à la fonction, limite en % possible pour les CP 330, 331 et 332) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/calculationbase/flexi/scope.html
 - ONSS, « Flexi-jobs » (secteurs privés et publics, salaire minimum et plafond de 150 %, cotisation de 28 %, plafond d'impôt de 18 440 €, présences) : https://www.socialsecurity.be/site_fr/employer/infos/flexi-jobs.htm
 - ONSS, instructions administratives, « Flexi-travailleurs » (condition des 4/5, pensionnés, fonctions artistiques) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/persons/specific/flexi_workers.html
 - ONSS, instructions administratives, cotisations « flexi » (28 % sur le salaire complet, pécule de vacances de 7,67 %) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/calculationbase/flexi/flexi_and_overtime_horeca.html
@@ -220,7 +232,10 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 - SPF Emploi, « Contrat de travail flexi-job » (contrat-cadre écrit avant la première occupation, puis un contrat par période) : https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-de-travail-flexi-job
 
 **Secondaires (⚠️)**
-- Loi du 28 juin 2026 (extension des flexi-jobs à partir du 1er juillet 2026) et arrêté royal du 30 août 2026 (secteurs exclus) : cités par Partena Professional, L&E Global et OECCBB. Les textes eux-mêmes restent à lire.
+- Acerta, « Secteurs flexi-jobs » (mise à jour 23/11/2026) : la CP 332 figure dans les secteurs où les flexi-jobs sont autorisés, sans condition — https://www.acerta.be/fr/employeurs/travailleurs-flexi/secteurs
+- UCM, « Convention-cadre en vue de l'occupation d'un flexi-travailleur » (modèle, janvier 2024, avant la réforme) : https://www.ucm.be/documents/gestion-du-personnel/modele-de-document-convention-cadre-flexi-job
+- LeCAP, « Contrat-cadre flexi-job » (modèle) : https://www.lecap.be/web/content/7586?unique=3934e5f8211cf536df067a6430637b30f3636766&download=true
+- Loi du 28 juin 2026 (extension des flexi-jobs à partir du 1er juillet 2026) : citée par Partena Professional, L&E Global et OECCBB.
 - L&E Global, « Flexi-jobs excluded in certain sectors » (25/09/2026) : https://leglobal.law/2026/09/25/flexi-jobs-excluded-in-certain-sectors/
 - OECCBB, « Extension des flexi-jobs au 1er juillet 2026 : les points d'attention » : https://blog.oeccbb.be/fr/article/extension-des-flexi-jobs-au-1er-juillet-2026-les-points-dattention/31647
 - Partena Professional, « Flexi-jobs : à partir du 1er juillet 2026, le système est ouvert à tous les secteurs » : https://www.partena-professional.be/fr/nos-connaissances/infoflashes/flexi-jobs-a-partir-du-1er-juillet-2026-le-systeme-est-ouvert-a-tous-les-secteurs
