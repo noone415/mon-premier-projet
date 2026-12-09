@@ -125,8 +125,12 @@ Partout, c'est la même histoire : on crée des places, mais il manque des gens 
 - Coût pour les familles : **0 à 4 000 $ par an**, contre 15 000 $ aux États-Unis ✅ (même source).
 - Classement UNICEF Innocenti (41 pays riches) : **Islande 2e, Suède 3e, Norvège 4e, Danemark 8e** pour l'ensemble congés + accès + qualité + coût ✅ (source : UNICEF Innocenti, « Where Do Rich Countries Stand on Childcare? »).
 - **Vérifié (lot 5) :** selon le rapport UNICEF Innocenti « Where Do Rich Countries Stand on Childcare? » (Gromada & Richardson, 2021), « Only Belgium, Denmark, Lithuania, Norway, and Slovenia provide free access for children under three » — la Belgique fait partie des 5 seuls pays qui offrent un accès gratuit pour les moins de 3 ans. ✅
-  - **Attention :** « accès gratuit » ne veut pas dire « crèche gratuite ». Dans le rapport, c'est un droit à une éducation préscolaire gratuite — en Belgique, c'est **l'école maternelle, gratuite dès 2 ans et demi**. En Belgique francophone, la **crèche (0-3 ans) n'est pas gratuite** : les parents paient selon leurs revenus. La phrase de l'UNICEF est donc vraie telle qu'elle est écrite, mais elle ne doit pas faire croire que les crèches belges sont gratuites.
-  - Le même rapport classe la Belgique **18e sur 41 pays riches** (congés 26e, accès 8e, qualité 21e, coût 23e). ✅
+  - **Attention :** « accès gratuit » ne veut pas dire « crèche gratuite ».
+    - Le rapport parle d'un droit (« entitlement ») à un accueil gratuit, mais il ne dit pas à partir de quel âge en Belgique.
+    - Notre lecture ⚠️ : c'est sans doute **l'école maternelle, gratuite dès 2 ans et demi**.
+    - En Belgique francophone, la **crèche (0-3 ans) n'est pas gratuite** : les parents paient selon leurs revenus.
+    - La phrase de l'UNICEF ne doit donc pas faire croire que les crèches belges sont gratuites.
+  - Le même rapport classe la Belgique **18e sur 41 pays riches** (congés 26e, accès 8e, qualité 21e, coût 23e). ✅ (citation et classement vérifiés par Claude le 2026-12-09)
   - ⚠️ Le rapport date de **2021** (données de 2019-2020) : les chiffres ont pu changer depuis.
 
 ### Leçon pour Mons

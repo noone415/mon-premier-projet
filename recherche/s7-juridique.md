@@ -51,7 +51,16 @@ C'est la voie classique du remplacement rapide.
   Source : même page SPF Emploi ; autorités compétentes : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire/agrement-des-entreprises-de-travail-interimaire
 - En **Wallonie**, l'agrément est délivré par le **SPW — Département de l'Emploi et de la Formation professionnelle, Direction de l'Emploi et des Permis de travail** (Boulevard Cauchy 43-45-47, 5000 Namur). ✅
   Source : SPF Emploi, page des autorités compétentes (voir lien ci-dessus).
-- Pour obtenir l'agrément en Wallonie, il faut notamment : être une personne morale de droit commercial, respecter les CCT de la commission paritaire de l'intérim, ne pas être en faillite, ne pas concentrer plus de 40 % de son activité sur un seul client, ne pas avoir d'arriérés fiscaux ou ONSS, et verser une **garantie au Fonds social pour les intérimaires** (attestation de paiement de la première tranche à joindre à la demande). ⚠️ (conditions : décret wallon du 3 avril 2009 et son arrêté d'exécution ; l'article exact est à vérifier, car l'art. 4 pose seulement l'obligation d'agrément. Garantie : FAQ du SPW Emploi — https://emploi.wallonie.be)
+- Pour obtenir l'agrément en Wallonie, il faut notamment (décret du 3 avril 2009, art. 4, vérifié par Claude sur Wallex le 2026-12-09) ✅ :
+  - être une personne physique, ou une personne morale régulièrement constituée. Le décret définit l'agence d'intérim comme « la personne physique ou la personne morale constituée sous une forme commerciale » (art. 1er, 3°) ;
+  - s'engager à respecter les CCT de la commission paritaire pour le travail intérimaire ;
+  - ne pas être en faillite ;
+  - n'avoir aucun dirigeant privé de ses droits civils et politiques, ni sanctionné dans les 5 ans avant la demande ;
+  - ne pas faire plus de 40 % de son activité avec un seul client (ou avec des clients qui ont les mêmes actionnaires) ;
+  - ne pas avoir d'arriérés d'impôts ni de cotisations sociales, et respecter les règles sociales, fiscales et commerciales.
+  - La décision tombe dans les **80 jours** après la réception du dossier complet. Sans réponse, l'agrément est réputé accordé (art. 8, § 4). ✅
+  - La **garantie au Fonds social pour les intérimaires** (attestation de paiement de la première tranche à joindre à la demande) n'est pas dans le décret : elle vient de la FAQ du SPW Emploi ⚠️ (https://emploi.wallonie.be).
+  Source : décret du 3 avril 2009, version à jour (Wallex) — https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01
 - **Motifs autorisés** pour l'intérim (SPF Emploi) : le **remplacement d'un travailleur permanent** (pendant la durée de la suspension, par exemple maladie ou congé) fait partie des 6 motifs autorisés ; aussi l'accroissement temporaire de travail. ✅
   Source : SPF Emploi, page « Travail intérimaire ».
 - **Égalité de rémunération** : la rémunération de l'intérimaire ne peut pas être inférieure à celle d'un travailleur permanent dans les mêmes conditions chez l'utilisateur. ✅
@@ -82,15 +91,16 @@ Plusieurs employeurs (par exemple plusieurs crèches d'une même ville) s'associ
 
 **Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres, une ASBL, une autorisation ministérielle, et une gestion sociale. Ce n'est pas une solution pour un premier test en 2 semaines.
 
-### D. Les flexi-jobs — confirmé, c'est possible (lot 5)
+### D. Les flexi-jobs — très probablement possible (lot 5)
 
 Un flexi-job est un emploi complémentaire, pour des personnes qui travaillent déjà au moins à 4/5 ailleurs, ou qui sont pensionnées. ✅
 
-- Depuis le **1er juillet 2026**, les flexi-jobs sont étendus à presque tous les secteurs privés et publics (loi du 28 juin 2026). La **CP 332 n'est pas exclue** (arrêté royal du 30 août 2026). ✅
+- Depuis le **1er juillet 2026**, les flexi-jobs sont permis dans la plupart des secteurs privés et publics (loi du 28 juin 2026). ✅ (ONSS)
+- La **CP 332 n'apparaît pas dans les exclusions** de l'arrêté royal du 30 août 2026. ⚠️ (sources secondaires concordantes, à confirmer dans le texte de l'arrêté)
 - **Aucune limite de volume n'a été trouvée pour la CP 332** (pas de plafond comme les 20 % en Flandre, CP 331). ⚠️ À vérifier avant chaque embauche.
 - Les **crèches publiques** (CPAS, intercommunales) peuvent aussi en employer, en principe, pour leur personnel **contractuel**. ⚠️ À vérifier avec leur secrétariat social.
 - **Une puéricultrice pensionnée peut faire des remplacements en flexi-job** : les pensionné·e·s sont dispensé·e·s de la condition des 4/5. ✅
-- **Coût pour la crèche : environ 20 à 22 € par heure** (flexi-salaire + cotisation spéciale de 25 %), soit moins cher que l'intérim (28 à 37 €/h). ⚠️ Calcul illustratif.
+- **Coût pour la crèche : environ 21 à 23 € par heure** (flexi-salaire + cotisation patronale spéciale de 28 %), soit moins cher que l'intérim (28 à 37 €/h). ⚠️ Calcul illustratif.
 - La crèche reste l'employeur ; elle fait la déclaration Dimona FLX. S7 aide à **trouver** la remplaçante, mais ne devient pas l'employeur.
 - **Le flexi-job ne remplace pas l'enregistrement comme agence de placement** (voir section 3) : si S7 sélectionne et propose des remplaçant·e·s, l'enregistrement reste nécessaire.
 
@@ -115,7 +125,9 @@ La question clé : si le service ne devient pas l'employeur, est-ce qu'il doit q
 >
 > **Vérifié par Amai le 2026-12-09 (lot 5)** sur le texte du décret-programme et sur wallonie.be : le décret-programme du 26 mars 2026 a **simplifié** le décret du 3 avril 2009. Il est entré en vigueur le **1er avril 2026**. ✅
 >
-> Ce qui a changé (décret-programme du 26 mars 2026, art. 19 à 23, Moniteur belge du 21/04/2026) :
+> **Revérifié par Claude sur Wallex le 2026-12-09** : les abrogations ci-dessous apparaissent bien dans la version à jour du décret. ✅ La date de publication au Moniteur belge n'y figure pas ⚠️.
+>
+> Ce qui a changé (décret-programme du 26 mars 2026, art. 19 à 23) :
 > - **Art. 19** : abrogation de l'art. 2, alinéa 3 du décret de 2009 — les organismes exclus du champ du décret (services d'insertion des CPAS, universités, missions régionales, entreprises d'insertion) n'ont plus à transmettre de **rapport d'activités simplifié** chaque année.
 > - **Art. 20** : abrogation de l'art. 10, §1, 5° et des §§3 à 12 — les **agences de placement enregistrées n'ont plus à transmettre de rapport d'activités annuel** (ni les attestations, ni les comptes, ni les statistiques qui allaient avec).
 > - **Art. 21** : abrogation de l'art. 11, §1, 8° et des §§2 à 5 — les **agences d'intérim agréées n'ont plus à transmettre de rapport annuel** non plus.
@@ -134,8 +146,8 @@ Source : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-
 
 **Qui peut demander l'enregistrement ? (vérifié, lot 5)** ✅
 
-- **N'importe qui, ou presque :** le demandeur peut être une **personne physique** ou une **personne morale** (décret du 3 avril 2009, art. 1, 2° : « agence de placement : toute personne physique ou morale »). ✅
-- **Pas besoin d'être une ASBL ou une société en particulier.** Une ASBL convient, une société (SRL, SA…) convient, une personne physique aussi. C'est différent de l'agrément intérim, qui exige une personne morale de droit commercial (voir section 2B). ✅
+- **N'importe qui, ou presque :** le demandeur peut être une **personne physique** ou une **personne morale**. Le décret du 3 avril 2009 (art. 1er, 2°) définit l'agence de placement comme « la personne physique ou la personne morale » qui fournit des services de placement. ✅
+- **Pas besoin d'être une ASBL ou une société en particulier.** Une ASBL convient, une société (SRL, SA…) convient, une personne physique aussi. ✅ C'est différent de l'agence d'intérim : si c'est une personne morale, elle doit avoir une forme commerciale (art. 1er, 3°, voir section 2B).
 - **Numéro d'entreprise (BCE) :** le formulaire officiel demande « Avez-vous un numéro d'entreprise ? Oui / Non » — donc on peut demander l'enregistrement **sans** numéro BCE (par exemple en tant que personne physique). En pratique, pour utiliser Mon Espace en tant qu'organisation, il faut un numéro BCE et un gestionnaire d'accès (GAP) qui invite la personne qui remplit le formulaire. ✅
   Source : formulaire officiel du SPW Emploi — https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
 - **Ce qu'il faut indiquer dans la demande** (art. 3 du décret) : le nom, l'adresse du siège et des unités d'établissement, la forme juridique, la date de création, les types de services fournis, les personnes qui peuvent engager légalement l'agence, et, le cas échéant, la preuve d'un enregistrement dans une autre région ou un autre pays, et une déclaration sur les travailleurs détachés. ✅
