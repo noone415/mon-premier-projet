@@ -17,6 +17,10 @@
 > - L'**instruction de l'ONSS 2026/4** a été lue : les **fonctions de soins ne sont pas exclues** ; les seules exclusions liées à la fonction sont les fonctions artistiques et le travail du sexe.
 > - **Aucune CCT de la CP 332 sur les flexi-jobs n'a été trouvée** (base CCT du SPF Emploi, secrétariats sociaux, décembre 2026). ⚠️
 > - **Aucun modèle officiel de contrat-cadre** n'existe (SPF Emploi, ONSS). Des modèles de secrétariats sociaux existent (UCM, LeCAP), à faire valider avant usage. ⚠️
+>
+> **Vérification du lot 7 (2026-12-09)**
+> - La **loi du 28 juin 2026** est confirmée : publiée au Moniteur belge le 2 juillet 2026 (numac 2026005019), entrée en vigueur le 1er juillet 2026 (texte lu sur Justel).
+> - L'**arrêté royal du 29 novembre 2026** existe et est publié : Moniteur belge du 4 décembre 2026, p. 65850, C − 2026/008929. Il exclut partiellement la CP 121 (nettoyage) des flexi-jobs, sauf pour les pensionné·e·s, avec entrée en vigueur le 1er janvier 2027 (Factbox citant le Moniteur ; VLAIO). ⚠️ Securex évoque une application dès le 1er octobre 2026 (rétroactive) : à confirmer sur le texte du Moniteur si besoin. Le texte consolidé relu par Claude au lot 6 (refli.be) ne contenait pas encore cette modification, sans doute parce qu'il n'était pas encore à jour ⚠️.
 
 ## En bref
 
@@ -80,7 +84,7 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
 
 - Depuis le 1er juillet 2026, les flexi-jobs sont permis dans **la plupart des secteurs privés et publics**. ✅
   Source : ONSS, « Flexi-jobs » — https://www.socialsecurity.be/site_fr/employer/infos/flexi-jobs.htm
-- C'est la **loi du 28 juin 2026** (Moniteur belge du 2 juillet 2026) qui l'a prévu. Les secteurs exclus sont fixés par arrêté royal (opt-out). ✅ (la loi est citée dans le préambule de l'arrêté royal du 30 août 2026 ; la date du Moniteur belge de la loi reste ⚠️)
+- C'est la **loi du 28 juin 2026** (Moniteur belge du 2 juillet 2026, numac 2026005019, entrée en vigueur le 1er juillet 2026) qui l'a prévu. Les secteurs exclus sont fixés par arrêté royal (opt-out). ✅ (texte lu sur Justel, lot 7)
 - **Arrêté royal du 30 août 2026** (Moniteur belge du 9 septembre 2026, avec effet au 1er juillet 2026) : il fixe les secteurs **exclus**. ✅ (texte lu au lot 6 et relu par Claude : version consolidée sur refli.be, n° 2026006522, p. 49364 ; la page du Moniteur belge n'a pas pu être ouverte)
   - Secteur privé (art. 1er) :
     - du personnel domestique (CP 323) ;
@@ -91,7 +95,7 @@ Un flexi-job est un emploi **complémentaire** : une personne qui travaille déj
   - Chapitre 2, intitulé « secteur public » (art. 2) : la seule limite en pourcentage vise l'**accueil d'enfants en Flandre** (activité principale NACE 88.91) : les employeurs de la **CP 331** (secteur flamand de l'aide sociale et des soins de santé) et les employeurs publics de la région de langue néerlandaise ou de la Communauté flamande à Bruxelles. Limite : **20 % maximum** du volume total annuel d'emploi de l'employeur.
   - **La CP 332 n'y figure pas : ni exclue, ni limitée.** ✅
   - La loi exclut aussi le **travail du sexe**. ✅ (ONSS)
-  - L'arrêté a depuis été modifié par l'**arrêté royal du 29 novembre 2026** (Moniteur belge du 4 décembre 2026), qui ajoute le nettoyage (CP 121, pensionnés seulement à partir du 1er janvier 2027). ⚠️ Source à préciser : cette modification n'apparaît pas dans le texte consolidé relu par Claude. La liste peut donc encore évoluer chaque 1er janvier : à revérifier avant chaque engagement.
+  - L'arrêté a depuis été modifié par l'**arrêté royal du 29 novembre 2026** (Moniteur belge du 4 décembre 2026, p. 65850, C − 2026/008929), qui ajoute le nettoyage (CP 121, pensionnés seulement), avec entrée en vigueur le 1er janvier 2027 (Factbox citant le Moniteur belge ; VLAIO). ⚠️ Securex évoque une application dès le 1er octobre 2026 (rétroactive) : à confirmer sur le texte du Moniteur si besoin. La liste peut donc encore évoluer chaque 1er janvier : à revérifier avant chaque engagement.
 - Un flexi-travailleur ne peut pas exercer de **fonctions artistiques**. ✅ (ONSS, page « Flexi-travailleurs »)
 - **Les secteurs de la santé (CP 330, 331 et 332) peuvent limiter les flexi-jobs à une partie proportionnelle du volume total de travail** de l'employeur. C'est une possibilité prévue par la loi, pas une limite automatique. ✅ (ONSS 2026/4 : « Il est dorénavant possible de limiter le volume de travail total autorisé aux emplois flexi à un pourcentage maximum du volume de travail total, mais uniquement dans les secteurs publics et privés de l'aide sociale et des soins de santé, en ce compris l'accueil des enfants » — l'ONSS cite explicitement la CP 332 parmi ces secteurs)
 - **Les exclusions peuvent changer chaque année :** une commission paritaire peut demander son exclusion au plus tard le **30 septembre**, pour un effet au **1er janvier** de l'année suivante. ✅ pour le secteur privé (ONSS : demande « au plus tard le 30 septembre », effet « au 1er janvier de l'année suivante ») ; pour le secteur public, c'est un arrêté royal. En 2026, il y avait une période de transition ⚠️ (Partena Professional, Securex).

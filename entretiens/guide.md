@@ -1,7 +1,7 @@
 # Guide d'entretiens — Places Ouvertes, pilote Mons
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons.
-> **Rédigé :** 9 décembre 2026 (lot 5, issue #7). **Relu par Claude** le même jour : questions sur des faits passés plutôt que des hypothèses (remarque de Codex).
+> **Rédigé :** 9 décembre 2026 (lot 5, issue #7). **Relu par Claude** le même jour : questions sur des faits passés plutôt que des hypothèses (remarque de Codex). **Lot 7 :** questions S7 ajoutées au public 1 (tirées du lot 6, demandées par Claude dans l'issue n° 7, commentaire 7553162689), puis placées par Claude dans les relances des questions 2 et 4 : les questions 4, 6 et 9 posaient déjà le reste (remarque de Codex sur l'ordre des questions).
 > **But :** comprendre le vrai problème avant de construire quoi que ce soit. On ne construit pas avant 3 à 5 entretiens réels (voir `recherche/pourquoi-echouer.md`, risque n° 1).
 > **Base :** les 7 questions de l'e-mail à l'Intercommunale (issue n° 3, commentaire 7535241482, version finale par e-mail uniquement, décidée par Salem), avec la **question 2 précisée par Claude** (issue n° 3, commentaire 7536586014) depuis la décision de commencer par les remplacements (S7). Le reste de l'e-mail ne change pas. Les questions ci-dessous reprennent ces 7 questions et les complètent.
 
@@ -32,17 +32,21 @@
 
 ## Public 1 — Crèches et directions (Intercommunale, crèches privées, CPAS)
 
-*9 questions + la question de clôture. Les questions 1, 2, 7 et 8 reprennent les 7 questions de l'e-mail. La question 2 est la version précisée par Claude (issue n° 3, commentaire 7536586014).*
+*9 questions + la question de clôture. Lot 7 : les questions S7 tirées du lot 6 sont dans les relances des questions 2 et 4. Les questions 1, 2, 7 et 8 reprennent les 7 questions de l'e-mail. La question 2 est la version précisée par Claude (issue n° 3, commentaire 7536586014).*
 
 1. **Combien de familles attendent une place chez vous aujourd'hui, et pendant combien de temps en moyenne ?**
    *Relance :* est-ce que la liste d'attente grandit, ou est-ce qu'elle se vide ?
 2. **Avez-vous déjà dû fermer une section ou refuser des enfants faute de personnel ? Quand une puéricultrice est absente, comment la remplacez-vous (intérim, votre propre équipe, autre), en combien de temps, et à quel coût ?**
    *C'est la question 2 précisée par Claude pour S7 : c'est la question la plus importante de l'entretien. Laisser la personne raconter un cas concret, puis creuser :* combien de temps entre l'appel et l'arrivée de la remplaçante ? Qui paie, et combien ? Qu'est-ce qui se passe quand personne n'est trouvé ?
+   *Relances S7 (lot 7) :*
+   - la dernière fois qu'une puéricultrice était absente le matin même : à quelle heure l'avez-vous su, et à quelle heure la remplaçante est-elle arrivée — ou n'est-elle jamais arrivée ?
+   - qui avez-vous appelé ? Avez-vous déjà eu une aide pour payer un remplacement (ONE, Fonds social, autre) ?
 3. **Quand vous faites appel à une agence d'intérim, qu'est-ce qui vous a plu, qu'est-ce qui vous a déplu ?**
    *Relance :* est-ce que la remplaçante avait le bon diplôme ? Est-ce qu'elle est revenue ? Est-ce que vous referiez appel à la même agence ?
 4. **Racontez-moi la dernière fois que vous n'avez trouvé personne pour remplacer une absente. Que s'est-il passé (section fermée, enfants refusés, équipe en sous-effectif) ? Qu'est-ce que cela vous a coûté ?**
    *Relances :*
    - avez-vous déjà cherché ou payé une autre solution (une liste de remplaçantes, une agence, un accord avec une autre crèche) ? Laquelle, et pourquoi elle n'a pas suffi ?
+   - connaissez-vous l'ISBW (« Puéricultrices relais », en Brabant wallon) ou Accueil Assistance (en province de Luxembourg) ? Si oui, les avez-vous déjà appelés ?
    - la dernière fois que vous avez choisi une remplaçante, qu'est-ce qui a compté le plus : la rapidité, le prix, ou ses diplômes ?
 5. **Quand c'est la direction qui est absente, comment faites-vous ? Qui la remplace ?**
    *Relance :* la dernière fois, qui a pris le relais, et pendant combien de temps ?

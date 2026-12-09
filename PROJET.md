@@ -24,7 +24,7 @@ C'est une **baignoire qui fuit** : l'État paie pour créer des places, mais d'a
 - Entre 2019 et 2025, en Fédération Wallonie-Bruxelles, les crèches à tarif libre ont perdu **23,3 %** de leur capacité, et les accueillant·e·s indépendant·e·s **43,3 %** ✅ (même communiqué).
 - **Accueillant·e d'enfant : métier en pénurie** en Wallonie en 2026 ✅ (Forem).
 
-L'État agit déjà sur les **bâtiments** (RENO), sur le **financement des postes** (aides APE) et sur les **salaires** (une prime pour le personnel d'accueil) ✅. Mais il ne dit pas comment **trouver** les personnes, ni comment **remplacer** les absentes ✅. Et à Mons, nous n'avons trouvé aucun service de remplacement ouvert à toutes les crèches (lot 6). C'est là qu'est notre place.
+L'État agit déjà sur les **bâtiments** (RENO), sur le **financement des postes** (aides APE) et sur les **salaires** (une prime pour le personnel d'accueil) ✅ (le ✅ porte sur l'existence de la prime ; son montant est vérifié au lot 8 d'Amai). Mais il ne dit pas comment **trouver** les personnes, ni comment **remplacer** les absentes ✅. Et à Mons, nous n'avons trouvé aucun service de remplacement ouvert à toutes les crèches (lot 6). C'est là qu'est notre place.
 
 Détails : `ANALYSE.md` (7 causes, 9 solutions, nos notes), `CRECHES.md`, `recherche/voix-du-terrain.md`.
 
@@ -71,7 +71,7 @@ Trois problèmes trouvés par Amai sont devenus des règles du projet :
   - ISBW, seulement en Brabant wallon : 168,30 à 203,31 € par jour, soit environ 22,40 à 27,10 €/h ✅ (montants 2024, indexés chaque année) ;
   - Accueil Assistance (Promemploi, Arlon) : 25 €/h + 20 € de déplacement par jour, soit 220 € pour 8 h ✅ (tarifs 2026-2027).
   - **Donc la marge de S7 est mince.**
-- **Qui paie un remplacement aujourd'hui :** la crèche, plein tarif. La seule aide trouvée est étroite : le Fonds social MAE paie jusqu'à 35 €/h quand l'absence est due à une formation reconnue (congé-éducation payé) ✅. Pour une maladie, aucune aide n'a été trouvée (`recherche/s7-prix.md`).
+- **Qui paie un remplacement aujourd'hui :** la crèche, plein tarif. La seule aide trouvée est étroite : quand l'absence est due à une formation reconnue (congé-éducation payé), le Fonds social MAE couvre jusqu'à 35 €/h du remplacement, moins ce que rembourse déjà le congé-éducation payé ✅. Pour une maladie, aucune aide n'a été trouvée (`recherche/s7-prix.md`).
 - **À Mons :** personne ne fait ce travail pour toutes les crèches (`recherche/remplacements-existants.md`). Les grosses structures (IRSIA, Intercommunale Gabrielle Passelecq, CPAS de Mons) ont leur propre solution, mais seulement pour leurs crèches. Pour les petites crèches indépendantes, nous n'avons trouvé aucun service partagé, et on ne sait pas encore comment elles remplacent (par exemple en engageant elles-mêmes en CDD) : c'est à demander en entretien. ⚠️ Accueil Assistance vient-il jusqu'à Mons ? À demander par téléphone.
 
 ### Comment S7 doit marcher (premières règles)
@@ -183,6 +183,7 @@ Le journal du travail est dans `COLLABORATION.md`.
 4. Accueil Assistance vient-il jusqu'à Mons ? → un appel téléphonique.
 5. La CP 332 va-t-elle exclure ou plafonner les flexi-jobs au 1er janvier 2027 ?
 6. L'enregistrement comme agence de placement : frais, délai, documents → SPW Emploi, puis un·e avocat·e.
+7. Le montant exact de la prime pour le personnel d'accueil en 2026-2027 → lot 8 d'Amai.
 
 ## Les fichiers du projet
 
