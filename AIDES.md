@@ -83,9 +83,19 @@ Pour les demandes du 01/01/2026 au 31/12/2026. Mêmes plafonds pour Mijn Verbouw
 |---|---|---|---|---|
 | Isolé | ≤ 24 750 € | > 24 750 € et ≤ 43 240 € | > 43 240 € et ≤ 55 020 € | > 55 020 € |
 | Isolé avec 1 personne à charge, ou couple | ≤ 37 110 € | > 37 110 € et ≤ 60 520 € | > 60 520 € et ≤ 78 610 € | > 78 610 € |
-| Par personne à charge en plus | + 4 420 € | | | |
+| Par personne à charge en plus | + 4 420 € | + 4 420 € | + 4 420 € | + 4 420 € |
 
 Les bornes suivent la page officielle : le plafond de chaque catégorie est compris (≤), le plancher ne l'est pas (>). Exemple : un isolé qui gagne exactement 24 750 € est en catégorie 4, et exactement 43 240 € en catégorie 3.
+
+Le supplément de 4 420 € par personne à charge en plus s'ajoute à **toutes** les bornes, dans les quatre catégories (la page officielle l'indique dans chaque colonne). Exemple : pour un couple avec 1 personne à charge, la catégorie 4 va jusqu'à 41 530 €, la catégorie 3 jusqu'à 64 940 €, la catégorie 2 jusqu'à 83 030 €, et la catégorie 1 commence au-delà de 83 030 €.
+
+**Demandes à partir du 01/01/2027 (prêt) ✅ :** la page officielle de Mijn VerbouwLening publie déjà les plafonds 2027 (vérifié le 2026-12-09). Pour la prime, ⚠️ à confirmer : sa page n'a pas été relue pour 2027.
+
+| Ménage (2027) | Cat. 4 | Cat. 3 | Cat. 2 | Cat. 1 |
+|---|---|---|---|---|
+| Isolé | ≤ 25 870 € | > 25 870 € et ≤ 45 200 € | > 45 200 € et ≤ 57 510 € | > 57 510 € |
+| Isolé avec 1 personne à charge, ou couple | ≤ 38 790 € | > 38 790 € et ≤ 63 260 € | > 63 260 € et ≤ 82 170 € | > 82 170 € |
+| Par personne à charge en plus | + 4 620 € | + 4 620 € | + 4 620 € | + 4 620 € |
 
 Ce que ça change selon la catégorie :
 - **Prêt** : la catégorie 1 est exclue.
