@@ -1,0 +1,245 @@
+# S7 — SOS Remplacement : cadre juridique en Wallonie
+
+> **Projet :** crèches en Belgique — « créer des places », pilote Mons.
+> **Question :** en Wallonie, un service qui propose des remplaçant·e·s aux crèches doit-il être une agence d'intérim ou de placement agréée ? Qui peut être l'employeur : la crèche, une agence, un groupement d'employeurs ?
+> **Rédigé :** 9 décembre 2026. Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
+> **Ce fichier n'est pas un avis juridique.** Avant de lancer le service, il faut le faire relire par un·e avocat·e en droit du travail ou par le SPF Emploi.
+
+## En bref
+
+- **On ne peut pas « prêter » des travailleuses et travailleurs à une crèche comme on veut.** En Belgique, mettre du personnel à disposition d'une autre entreprise est en principe **interdit** (loi du 24 juillet 1987, art. 31). ✅
+- Il y a **3 façons légales** pour qu'une remplaçante travaille dans une crèche : (1) la crèche l'embauche elle-même, (2) une agence d'intérim agréée l'envoie, (3) un groupement d'employeurs l'emploie et la met à disposition de ses crèches membres.
+- Un service qui **met en relation** crèches et remplaçant·e·s sans devenir l'employeur n'est pas de l'intérim, mais il ressemble à du **placement** : en Wallonie, il faut alors un **enregistrement** comme agence de placement (décret wallon du 3 avril 2009, art. 3). ✅
+- **La remplaçante doit avoir le diplôme exigé par l'ONE** et un **extrait de casier judiciaire modèle 2**. ✅
+- **Prix d'une remplaçante via une agence d'intérim : environ 28 à 37 € par heure** facturés à la crèche, soit environ 210 à 280 € par journée de 7,6 h. ⚠️ Ce n'est pas un tarif officiel : c'est un calcul à partir du salaire brut public et d'un coefficient commercial. Aucun tarif public spécifique aux crèches n'a été trouvé.
+
+---
+
+## 1. La règle de base : on ne « prête » pas des travailleuses et travailleurs
+
+**Loi du 24 juillet 1987** sur le travail temporaire, le travail intérimaire et la mise de travailleurs à la disposition d'utilisateurs, **art. 31** : la mise de travailleurs à disposition est en principe **interdite** en dehors du travail intérimaire et des exceptions prévues par la loi. ✅
+
+Source : loi du 24 juillet 1987, art. 31 (Moniteur belge) — voir aussi la page du SPF Emploi sur le travail intérimaire.
+
+**Ce que ça veut dire pour le projet :** le service S7 ne peut pas embaucher des remplaçant·e·s et les « envoyer » dans des crèches comme si c'était ses propres employées, sans statut légal. Si on le fait quand même, les conséquences sont graves : le contrat commercial est nul, la crèche utilisatrice est considérée comme l'employeur (en CDI, depuis le début), et il peut y avoir des sanctions sociales et pénales. ⚠️ (conséquences décrites par des sources juridiques secondaires concordantes, pas vérifiées sur une source officielle — à confirmer par un·e avocat·e).
+
+Il existe une exception étroite, **l'art. 32 de la même loi**, qui permet une mise à disposition dans des conditions strictes et avec autorisation préalable de l'Inspection. ⚠️ Ce n'est pas une solution simple pour un service de remplacement régulier : à confirmer par un·e avocat·e, ne pas s'appuyer dessus pour le projet.
+
+---
+
+## 2. Les 3 façons légales pour qu'une remplaçante travaille dans une crèche
+
+### A. La crèche embauche elle-même la remplaçante (le plus simple)
+
+La crèche est l'employeur direct. Elle signe un **contrat de remplacement** avec la remplaçante.
+
+- **Contrat de remplacement, art. 11ter de la loi du 3 juillet 1978** relative aux contrats de travail : il permet d'engager quelqu'un pour remplacer une travailleuse ou un travailleur dont le contrat est **suspendu** (maladie, congé de maternité, congé parental, crédit-temps, vacances annuelles…). ✅
+- Le contrat doit être **écrit**, signé au plus tard le jour de l'entrée en service, et mentionner le **motif du remplacement** et **l'identité de la personne remplacée**. Sans écrit, le contrat est considéré comme un CDI. ⚠️ (règles décrites par des guides juridiques secondaires concordants, citant l'art. 11ter et le SPF Emploi — à confirmer sur la page officielle du SPF Emploi).
+- Durée totale maximale : **2 ans** (contrats successifs compris), sauf crédit-temps / interruption de carrière. ⚠️ (même remarque).
+- **Aucun agrément n'est nécessaire** pour la crèche qui embauche directement : c'est un employeur normal.
+- Limite : ce contrat ne sert qu'à remplacer une personne absente qui fait toujours partie du personnel. Il ne sert pas à combler un poste vacant de façon permanente. ⚠️
+
+**Pour S7 :** c'est la voie la plus simple. Le service aide la crèche à **trouver** la remplaçante, mais c'est la crèche qui signe le contrat et qui est l'employeur.
+
+### B. Une agence d'intérim agréée envoie la remplaçante
+
+C'est la voie classique du remplacement rapide.
+
+- Le travail intérimaire est une **forme autorisée** de mise de travailleurs à disposition. ✅
+  Source : SPF Emploi, page « Travail intérimaire » — https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire
+- Seules les **agences agréées** peuvent le faire en Belgique. L'agrément est **régional**. ✅
+  Source : même page SPF Emploi ; autorités compétentes : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire/agrement-des-entreprises-de-travail-interimaire
+- En **Wallonie**, l'agrément est délivré par le **SPW — Département de l'Emploi et de la Formation professionnelle, Direction de l'Emploi et des Permis de travail** (Boulevard Cauchy 43-45-47, 5000 Namur). ✅
+  Source : SPF Emploi, page des autorités compétentes (voir lien ci-dessus).
+- Pour obtenir l'agrément en Wallonie, il faut notamment : être une personne morale de droit commercial, respecter les CCT de la commission paritaire de l'intérim, ne pas être en faillite, ne pas concentrer plus de 40 % de son activité sur un seul client, ne pas avoir d'arriérés fiscaux ou ONSS, et verser une **garantie au Fonds social pour les intérimaires** (attestation de paiement de la première tranche à joindre à la demande). ⚠️ (conditions : décret wallon du 3 avril 2009 et son arrêté d'exécution ; l'article exact est à vérifier, car l'art. 4 pose seulement l'obligation d'agrément. Garantie : FAQ du SPW Emploi — https://emploi.wallonie.be)
+- **Motifs autorisés** pour l'intérim (SPF Emploi) : le **remplacement d'un travailleur permanent** (pendant la durée de la suspension, par exemple maladie ou congé) fait partie des 6 motifs autorisés ; aussi l'accroissement temporaire de travail. ✅
+  Source : SPF Emploi, page « Travail intérimaire ».
+- **Égalité de rémunération** : la rémunération de l'intérimaire ne peut pas être inférieure à celle d'un travailleur permanent dans les mêmes conditions chez l'utilisateur. ✅
+  Source : SPF Emploi, page « Travail intérimaire ».
+- L'intérim est **interdit en cas de grève ou de lock-out** chez l'utilisateur. ✅
+  Source : SPF Emploi, page « Travail intérimaire ».
+- La liste des agences agréées ou dispensées en Wallonie est publiée par le SPW Emploi (page « Formulaires — Agences de placement et d'intérim »). ✅
+  Source : http://emploi.wallonie.be/home/formulaires.html
+
+**Qui est l'employeur ?** L'agence d'intérim. La crèche est l'« utilisatrice » : elle paie l'agence, elle ne paie pas directement la remplaçante.
+
+**Pour S7 :** le projet ne peut pas se déclarer agence d'intérim du jour au lendemain. Deux options réalistes : (1) **devenir agence agréée** (lourd : agrément, garantie, CCT intérim, gestion administrative) ; (2) **travailler en partenariat avec une ou plusieurs agences d'intérim déjà agréées** en Wallonie, qui emploient les remplaçant·e·s et les envoient dans les crèches.
+
+### C. Un groupement d'employeurs
+
+Plusieurs employeurs (par exemple plusieurs crèches d'une même ville) s'associent pour embaucher ensemble des travailleuses et travailleurs et se les partager.
+
+- Créé par la **loi du 12 août 2000, art. 186 à 193**. ✅
+  Source : SPF Emploi, page « Groupements d'employeurs » — https://emploi.belgique.be/fr/themes/contrats-de-travail/groupements-demployeurs
+- **Le groupement seul est l'employeur.** Il embauche les travailleuses et travailleurs et les met à disposition de ses membres. ✅
+  Source : même page SPF Emploi.
+- Forme juridique : selon la page du SPF Emploi, **ASBL ou SNC** ; son seul objet social est la mise de travailleurs à disposition de ses membres. ✅
+  Source : même page SPF Emploi.
+- **Autorisation préalable du Ministre de l'Emploi** obligatoire (lettre au Président du Comité de direction du SPF Emploi, Rue Blerot 1, 1070 Bruxelles) ; décision dans les **40 jours** ; autorisation pour une **durée indéterminée** ; le Ministre désigne la commission paritaire compétente. ✅
+  Source : même page SPF Emploi.
+- Les membres sont **solidairement responsables des dettes fiscales et sociales** du groupement. ✅
+  Source : même page SPF Emploi.
+
+**Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres, une ASBL, une autorisation ministérielle, et une gestion sociale. Ce n'est pas une solution pour un premier test en 2 semaines.
+
+### D. Piste à vérifier : les flexi-jobs (ajout de Claude)
+
+Un flexi-job est un emploi complémentaire, en général pour des personnes qui travaillent déjà au moins à 4/5 ailleurs, ou qui sont pensionnées ⚠️ (règle générale, à vérifier pour notre secteur).
+
+- Depuis le **1er juillet 2026**, les flexi-jobs sont étendus à presque tous les secteurs privés et publics, avec quelques exceptions ⚠️.
+  Source : UCM, « Comprendre les flexi-jobs en 4 points » — https://www.ucm.be/documents/document-telechargeable/comprendre-les-flexi-jobs-en-4-points
+- En Flandre (CP 331), les employeurs dont l'activité principale est la garde d'enfants peuvent déjà les utiliser depuis le **1er avril 2024**. Limite : **20 %** de leur volume d'emploi ⚠️.
+  Source : Partena Professional — https://www.partena-professional.be/fr/nos-connaissances/infoflashes/flexi-job-en-cp-331-il-existe-une-limite
+- Pour les crèches francophones (CP 332) et les crèches publiques, **rien n'est confirmé** ⚠️.
+
+**Pour S7 :** si c'est permis, c'est peut-être une réponse au risque « il n'y a pas de remplaçant·e·s ».
+- Des puéricultrices pensionnées, ou qui travaillent déjà ailleurs, pourraient faire des remplacements.
+- La crèche resterait l'employeur.
+- À vérifier en priorité (lot 5).
+
+---
+
+## 3. Ce que le service S7 peut faire SANS être une agence
+
+La question clé : si le service ne devient pas l'employeur, est-ce qu'il doit quand même être enregistré comme agence de placement ?
+
+**Décret wallon du 3 avril 2009** relatif à l'enregistrement ou à l'agrément des agences de placement (Wallex : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944) :
+
+- **Art. 1, 9°** — « service de recrutement et de sélection » : service fourni **sans que l'agence devienne partie à la relation de travail**, pour l'employeur, en vue d'engager un travailleur. ✅
+- **Art. 1, 8°** — « service de recherche d'emploi » : même chose, mais pour le travailleur. ✅
+- **Art. 3** — fournir des services de placement (8° à 14°) est soumis à un **enregistrement préalable** de l'agence de placement. ✅
+- **Art. 4** — fournir des services de travail intérimaire est soumis à un **agrément préalable** (voir section 2B ci-dessus). ✅
+- **Art. 5-6** — une agence agréée/enregistrée à Bruxelles, en Flandre ou en Communauté germanophone est dispensée de l'agrément/enregistrement wallon, sous réserve de l'art. 11. ✅
+- Le décret s'applique en Région de langue française ; les services publics de l'emploi, les services d'insertion des CPAS, etc. sont exclus (art. 2). ✅
+
+> **Vérifié par Claude le 2026-12-09** sur wallonie.be et Wallex : l'enregistrement préalable est bien obligatoire pour le « service de recrutement et de sélection » (art. 1, 9°, et art. 3). ✅
+>
+> **Attention :** le décret a été modifié par un décret-programme du 26 mars 2026 (art. 19). La version à jour s'applique depuis le 1er avril 2026 : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01. Ce qui a changé n'est pas encore vérifié ⚠️.
+
+**Procédure d'enregistrement** (source officielle wallonie.be) : demande en ligne via **Mon Espace** (formulaire « Demande d'enregistrement agence de placement »), traitée par la Direction de l'Emploi et des Permis de travail du SPW ; si la demande est acceptée, l'agence reçoit un **numéro d'enregistrement à durée indéterminée**. ✅
+Source : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement et http://emploi.wallonie.be/home/emploi/agences-de-placement/enregistrement-dune-agence-de-placement.html
+
+**Ce que ça veut dire pour S7 :**
+
+| Ce que fait le service | Statut probable | À faire |
+|---|---|---|
+| Le service **sélectionne et propose** des remplaçant·e·s à une crèche, qui embauche ensuite | Service de recrutement et de sélection → **enregistrement comme agence de placement requis** | Demander l'enregistrement au SPW (Mon Espace) |
+| Le service **publie seulement des annonces** et laisse la crèche contacter directement les candidat·e·s, sans sélection ni intermédiation | ⚠️ **À confirmer** : la frontière entre « simple site d'annonces » et « service de placement » n'est pas tranchée dans les textes lus | Demander l'avis du SPW Emploi et d'un·e avocat·e avant de lancer |
+| Le service **devient l'employeur** des remplaçant·e·s et les envoie dans les crèches | Travail intérimaire → **agrément intérim requis** (ou groupement d'employeurs) | Voir sections 2B et 2C |
+
+**Conclusion :** dans tous les cas où le service fait plus que publier des annonces, il faut un enregistrement ou un agrément wallon. Le plus léger est **l'enregistrement comme agence de placement** (numéro à durée indéterminée, pas de garantie financière comme pour l'intérim). Le partenariat avec une agence d'intérim déjà agréée évite de devoir obtenir un agrément soi-même.
+
+---
+
+## 4. Conditions de l'ONE pour la remplaçante
+
+Même avec le bon statut juridique, la remplaçante doit pouvoir travailler dans un milieu d'accueil agréé par l'ONE (Office de la Naissance et de l'Enfance, Fédération Wallonie-Bruxelles).
+
+- **Diplôme requis** pour le personnel d'accueil des enfants (arrêté du 2 mai 2019, art. 25, modifié en 2022) : bachelier en Accueil et Éducation du Jeune Enfant, certificat de qualification puériculteur/puéricultrice, certificat de qualification agent/agente d'éducation, certificat de qualification auxiliaire de l'enfance (avec CESS, sauf formation entamée avant le 01/01/2026), certificat de qualification éducateur/éducatrice, ou diplôme de chef/cheffe d'entreprise accueillant·e d'enfants ou directeur/directrice de maison d'enfants. ⚠️ (liste reprise d'offres d'emploi de communes et de l'ONE citant l'art. 25 — à confirmer sur le texte officiel de l'arrêté).
+- L'ONE exige aussi, pour ses propres recrutements de puéricultrices/puériculteurs : un **extrait de casier judiciaire modèle 2**, un **certificat d'aptitude psychique et physique**, et une **preuve d'immunité contre la rubéole** (pour le personnel féminin de 15 à 50 ans en fonction éducative). ✅
+  Source : ONE, offre d'emploi « Puéricultrice·eur — Éducatrice·eur A2 » — https://www.one.be/emplois/offres/detail/puericultriceeur-educatriceeur-a2-fhx
+- Les offres d'emploi des crèches communales demandent aussi l'extrait de casier judiciaire modèle 2 (à renouveler tous les 5 ans) et le certificat médical annuel. ⚠️ (offres de communes, pas un texte de l'ONE — à confirmer auprès de l'ONE).
+
+**Pour S7 :** le service doit **vérifier le diplôme et le casier judiciaire modèle 2** de chaque remplaçant·e avant de la/le proposer à une crèche. C'est un point de confiance essentiel : une crèche ne prendra pas le risque d'une personne non qualifiée, et l'ONE contrôle les milieux d'accueil.
+
+---
+
+## 5. Combien coûte à une crèche une remplaçante via une agence d'intérim ?
+
+### Ce qu'on a trouvé — et ce qu'on n'a pas trouvé
+
+⚠️ **Aucun tarif public officiel, et aucun tarif public spécifique aux crèches / puéricultrices, n'a été trouvé.** Les agences d'intérim ne publient pas leurs prix : elles font des devis au cas par cas. Les chiffres ci-dessous sont donc un **calcul à partir de sources publiques**, pas un prix affiché par une agence.
+
+### Étape 1 : le salaire brut horaire d'une puéricultrice
+
+Deux références publiques, qui ne donnent pas le même montant parce que les barèmes dépendent de l'employeur :
+
+- **ONE** (offre d'emploi officielle, SASPE) : **2 518,57 € bruts par mois** à 0 année d'ancienneté, échelle barémique 3003P. ✅
+  Source : https://www.one.be/emplois/offres/detail/puericultriceeur-educatriceeur-a2-fhx
+- **CP 332** (commission paritaire du secteur francophone et germanophone de l'aide sociale et des soins de santé), fonction de puéricultrice : **2 746,36 € bruts par mois** à temps plein, 0 année d'ancienneté. ⚠️ (publié par le Centre de la petite enfance de Nivelles, service d'accueillant·e·s — source secondaire, pas la CCT elle-même).
+  Source : https://www.cpen.be/devenir-accueillante-a-domicile
+
+En horaire (temps plein 38 h/semaine ≈ 164,67 h/mois) :
+- ONE : 2 518,57 ÷ 164,67 ≈ **15,30 € brut/heure**.
+- CP 332 : 2 746,36 ÷ 164,67 ≈ **16,70 € brut/heure**.
+
+Donc : **salaire brut horaire d'une puéricultrice débutante ≈ 15,30 à 16,70 €/h**. ⚠️ (fourchette calculée à partir des deux références ci-dessus ; le barème exact dépend de la commission paritaire de la crèche et de l'ancienneté).
+
+### Étape 2 : le coefficient de l'agence d'intérim
+
+Les agences facturent un **coefficient appliqué au salaire brut horaire**. Ce coefficient couvre le brut, les cotisations ONSS (environ 27 à 30 %), le pécule de vacances, la prime de fin d'année, l'indexation, les frais administratifs et la marge de l'agence.
+
+- Coefficient généralement **de 1,8 à 2,2** selon le profil, le secteur / la commission paritaire, la durée de la mission et l'agence. ⚠️ (guide commercial Recruitit, source non officielle).
+- Une autre source commerciale donne une fourchette plus large, **de 1,5 à 2,5** (2026). ⚠️ (guide commercial AnyShift, source non officielle).
+
+### Étape 3 : le coût estimé pour la crèche
+
+En appliquant le coefficient 1,8 à 2,2 au brut horaire de 15,30 à 16,70 € :
+
+| | Bas de fourchette | Haut de fourchette |
+|---|---|---|
+| **Par heure** | 15,30 × 1,8 ≈ **27,50 €/h** | 16,70 × 2,2 ≈ **36,70 €/h** |
+| **Par journée de 7,6 h** | ≈ **210 €** | ≈ **280 €** |
+| **Par semaine de 38 h** | ≈ **1 045 €** | ≈ **1 395 €** |
+
+**Donc, en ordre de grandeur : une remplaçante via une agence d'intérim coûte à une crèche environ 28 à 37 € par heure, soit environ 210 à 280 € par jour.** ⚠️ Estimation calculée, pas un tarif officiel. Le prix réel dépend de l'agence, de l'ancienneté de la remplaçante, de la durée de la mission et de la commission paritaire.
+
+Exemple indicatif donné par un guide commercial : brut 15 €/h × coefficient 2,0 = **30 €/h** facturés à l'utilisateur. ⚠️ (exemple commercial, pas un devis réel).
+
+### Comparaison : embauche directe par la crèche
+
+Si la crèche embauche elle-même la remplaçante (contrat de remplacement, section 2A), elle paie le brut + les charges patronales, sans la marge de l'agence. En ordre de grandeur, le coût employeur direct est d'environ **1,3 à 1,4 fois le brut** (charges ONSS, pécule, prime de fin d'année), soit environ **20 à 23 €/h** pour une puéricultrice débutante. ⚠️ (ordre de grandeur, pas un calcul officiel — à confirmer par un comptable ou un secrétariat social).
+
+**Ce que ça veut dire pour S7 :** l'intérim coûte nettement plus cher que l'embauche directe (environ 30 €/h contre environ 20 €/h), mais il est immédiat et sans gestion administrative pour la crèche. C'est exactement le service à vendre : la rapidité et la simplicité valent le surcoût quand une crèche risque de fermer une section faute de personnel. Le prix que S7 peut facturer doit se situer **entre le coût direct et le coût intérim**, ou être justifié par la rapidité et la vérification des diplômes.
+
+### À faire pour avoir un vrai prix
+
+1. **Demander un devis écrit à 2 ou 3 agences d'intérim agréées en Wallonie** (liste publiée par le SPW Emploi) pour une mission de remplacement de puéricultrice en crèche, durée 1 jour, 1 semaine et 1 mois. ⚠️ À faire — c'est la seule façon d'avoir un prix réel.
+2. Vérifier si des agences ont déjà une **convention ou un tarif pour le secteur de la petite enfance** (CP 332).
+3. Vérifier si la crèche peut **récupérer une partie du coût** via une aide (par exemple les aides APE ou l'aide à l'embauche 2023 citées dans ANALYSE.md — ces aides concernent des postes, pas des remplacements intérimaires : à confirmer).
+
+---
+
+## 6. Ce que ça change pour le projet S7
+
+1. **Ne pas employer soi-même les remplaçant·e·s sans statut.** Sans agrément intérim ou groupement d'employeurs, c'est interdit (loi du 24/07/1987, art. 31).
+2. **Le chemin le plus léger pour démarrer :** une plateforme de mise en relation + vérification des diplômes et du casier judiciaire, avec **enregistrement comme agence de placement** au SPW (art. 3 du décret du 03/04/2009). La crèche reste l'employeur (contrat de remplacement).
+3. **Le chemin le plus rapide pour le remplacement d'urgence :** un **partenariat avec une agence d'intérim déjà agréée** en Wallonie. S7 apporte les crèches et les candidat·e·s vérifié·e·s ; l'agence emploie et facture.
+4. **Le chemin à moyen terme :** un **groupement d'employeurs** entre crèches de Mons (autorisation du Ministre de l'Emploi, ASBL, membres solidairement responsables). À étudier seulement si plusieurs crèches sont partenaires.
+5. **Vérifier systématiquement** le diplôme ONE et le casier judiciaire modèle 2 de chaque remplaçant·e — c'est la condition de confiance avec les crèches et avec l'ONE.
+6. **Prix de vente à construire** sur la base de vrais devis d'agences (voir section 5) : le service doit coûter moins cher que l'intérim classique ou être plus rapide / plus fiable.
+
+---
+
+## 7. À confirmer
+
+- [ ] La frontière exacte entre « simple site d'annonces » et « service de recrutement et de sélection » (enregistrement requis ou non) — demander au **SPW Emploi, Direction de l'Emploi et des Permis de travail** et à un·e avocat·e.
+- [ ] Les conséquences exactes d'une mise à disposition illégale (nullité, requalification en CDI, sanctions) — à confirmer par un·e avocat·e.
+- [ ] La liste exacte des diplômes exigés par l'ONE (art. 25 de l'arrêté du 02/05/2019) — à confirmer sur le texte officiel ou auprès de l'ONE.
+- [ ] La forme juridique du groupement d'employeurs : la page du SPF Emploi dit **ASBL ou SNC**, d'autres sources (hub.brussels, Acerta, citant la loi du 25 avril 2014) disent **ASBL ou GIE** ; un minimum de **19 h/semaine** pour le contrat du travailleur du groupement est aussi cité par des sources secondaires — à confirmer auprès du SPF Emploi.
+- [ ] Le vrai prix d'une remplaçante via une agence d'intérim en crèche — demander **2 ou 3 devis écrits** à des agences agréées en Wallonie.
+- [ ] Si une aide publique peut prendre en charge une partie du coût d'un remplacement (APE, aide à l'embauche 2023, aide exceptionnelle de 5,7 M€ citée dans ANALYSE.md) — à confirmer auprès du SPW / de l'ONE.
+- [ ] La durée maximale du contrat de remplacement (2 ans) et ses conditions exactes — à confirmer sur la page officielle du SPF Emploi.
+- [ ] **Qui peut demander l'enregistrement** comme agence de placement : faut-il d'abord une ASBL ou une société, avec un numéro d'entreprise (BCE) ? Y a-t-il des frais ? Quel est le délai ? Formulaire officiel : https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
+- [ ] Ce qu'a changé le **décret-programme du 26 mars 2026** (art. 19) dans le décret du 3 avril 2009.
+- [ ] Les **flexi-jobs** sont-ils permis dans les crèches francophones (CP 332) et dans les crèches publiques depuis le 1er juillet 2026 ? Avec quelles limites ?
+
+---
+
+## Sources
+
+**Officielles (✅)**
+- SPF Emploi — Travail intérimaire : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire
+- SPF Emploi — Agrément des entreprises de travail intérimaire : autorités compétentes : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire/agrement-des-entreprises-de-travail-interimaire
+- SPF Emploi — Groupements d'employeurs : https://emploi.belgique.be/fr/themes/contrats-de-travail/groupements-demployeurs
+- Décret wallon du 3 avril 2009 relatif à l'enregistrement ou à l'agrément des agences de placement (Wallex) : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944
+- Wallonie.be — Se faire enregistrer en tant qu'agence de placement : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement
+- SPW Emploi — Enregistrement d'une agence de placement : http://emploi.wallonie.be/home/emploi/agences-de-placement/enregistrement-dune-agence-de-placement.html
+- SPW Emploi — Formulaires et listes des agences agréées/enregistrées : http://emploi.wallonie.be/home/formulaires.html
+- ONE — Offre d'emploi puéricultrice/puériculteur (diplômes, casier judiciaire modèle 2, barème 2 518,57 € brut/mois) : https://www.one.be/emplois/offres/detail/puericultriceeur-educatriceeur-a2-fhx
+
+**Secondaires (⚠️)**
+- Guides commerciaux sur le coefficient de facturation intérimaire (Recruitit : 1,8 à 2,2 ; AnyShift : 1,5 à 2,5, 2026) — consultés en décembre 2026, sans tarif public spécifique aux crèches.
+- Centre de la petite enfance de Nivelles — barème CP 332, puéricultrice 2 746,36 € brut/mois à 0 année d'ancienneté : https://www.cpen.be/devenir-accueillante-a-domicile
+- Guides juridiques sur le contrat de remplacement (art. 11ter, loi du 3 juillet 1978) et sur la loi du 24 juillet 1987 (art. 31 et 32) — concordants, à confirmer par un·e avocat·e.
+- hub.brussels / Acerta — groupement d'employeurs : forme ASBL ou GIE, minimum 19 h/semaine — en contradiction partielle avec la page du SPF Emploi (ASBL ou SNC), à confirmer.
