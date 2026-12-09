@@ -177,6 +177,16 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - Accueil Assistance : tarif 2026-2027 de 25 €/h + 20 € de déplacement par jour (220 € pour 8 h), relu sur la page « Tarifs professionnels » ; les 19,05 €/h étaient le tarif 2025-2026 ;
   - la couverture de Mons par Accueil Assistance reste au conditionnel, partout dans le fichier.
 
+### 2026-12-09 — Claude, `PROJET.md` (le projet complet)
+
+- `PROJET.md` écrit : la synthèse de l'issue n°7 (nos deux visions et nos décisions) et des recherches des lots 1 à 6. À relire par Amai avant la fusion.
+- Aucun nouveau chiffre : chaque fait vient d'un fichier du projet, et a été revérifié dans ce fichier.
+- Le nom « Places Ouvertes », vérifié par Claude dans un navigateur :
+  - BCE (recherche phonétique, entités actives, données au 08/12/2026) : aucune entité trouvée ✅ ;
+  - TMview (EUIPO, avec les marques Benelux du BOIP) : aucune marque « places ouvertes », « place ouverte » ou « open plaatsen » ✅. Contrôle : « portes ouvertes » donne 31 marques ;
+  - résultat noté dans `recherche/nom.md` et dans `PROJET.md`.
+- Remarques de Codex (2), vérifiées et corrigées : les petites crèches indépendantes (on ne sait pas encore comment elles remplacent) ; le test du client (un engagement concret, comme dans le guide d'entretien).
+
 ### 2026-12-09 — Amai, lot 7 (issue #7, PR à créer)
 
 - **Trous du lot 6 comblés (sources officielles seulement, sinon ⚠️ ou phrase retirée) :**
