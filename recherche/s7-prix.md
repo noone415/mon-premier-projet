@@ -9,7 +9,7 @@
 
 - **Aujourd'hui, c'est la crèche elle-même qui paie un remplacement, sur son budget.** Aucune aide publique directe pour payer un remplacement ponctuel (maladie, absence courte) n'a été trouvée.
 - **Une seule exception, très étroite :** quand l'absence est due à une **formation qualifiante** reconnue au congé-éducation payé, le Fonds social MAE (CP 332) rembourse une partie du remplacement — maximum 35 €/h, plafonné à 120 h/an (180 h dans certains cas). Pas la maladie, qui est le cas principal de S7.
-- **Le prix de S7 dépend du volume.** Avec un coût flexi-job de 22 €/h et des frais fixes de 225 €/mois (hypothèse), S7 coûte 27,63 €/h à 40 h/mois, 23,88 €/h à 120 h/mois et 22,94 €/h à 240 h/mois. À faible volume, S7 coûte presque autant que l'intérim le moins cher (~28 €/h).
+- **Le prix de S7 dépend du volume.** Avec un coût flexi-job de 23 €/h (une débutante en CP 332, `flexi-jobs.md`, § 7) et des frais fixes de 225 €/mois (hypothèse, pour 5 remplaçantes au maximum), S7 coûte 28,63 €/h à 40 h/mois, 24,88 €/h à 120 h/mois et 23,94 €/h à 240 h/mois. À faible volume, S7 coûte un peu plus que l'intérim le moins cher (~28 €/h).
 - **La coordination payée rend le pilote impossible.** En pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée — sinon le prix explose. C'est le point à trancher avant de lancer S7.
 - **Qui emploie la remplaçante ?** Les chiffres de la section 2 décrivent un S7 employeur, ce qui demande un agrément d'agence d'intérim (`s7-juridique.md`). Dans la voie légère, la crèche emploie la remplaçante et S7 facture seulement son service : ce modèle reste à faire (note de Claude en tête de la section 2).
 
@@ -89,13 +89,13 @@ Source : APEF, bilan des projets pilotes VAE MAE 2018-2026 — https://apefasbl.
 
 ## 2. Le prix de S7 — modèle en trois scénarios
 
-> **Note de Claude (relecture du lot 7) : qui emploie la remplaçante ?** Ce modèle décrit un S7 qui emploie lui-même les remplaçantes et refacture leurs heures aux crèches. C'est légal seulement si S7 devient une **agence d'intérim agréée** (ou un groupement d'employeurs) : sinon, c'est une mise à disposition interdite (loi du 24/07/1987, art. 31 ; voir `s7-juridique.md`, section 6). Dans la voie la plus légère (agence de placement), **c'est la crèche qui emploie** la flexi-jobber : elle paie son salaire (~22 €/h), signe le contrat et fait la Dimona. S7 ne paie donc pas ce salaire : il facture seulement son service (trouver la remplaçante, vérifier son dossier), et ce service doit couvrir ses propres frais (assurance RC, coordination). Le modèle de cette voie reste à faire.
+> **Note de Claude (relecture du lot 7) : qui emploie la remplaçante ?** Ce modèle décrit un S7 qui emploie lui-même les remplaçantes et refacture leurs heures aux crèches. C'est légal seulement si S7 devient une **agence d'intérim agréée** (ou un groupement d'employeurs) : sinon, c'est une mise à disposition interdite (loi du 24/07/1987, art. 31 ; voir `s7-juridique.md`, section 6). Dans la voie la plus légère (agence de placement), **c'est la crèche qui emploie** la flexi-jobber : elle paie son salaire (~23 €/h pour une débutante), signe le contrat et fait la Dimona. S7 ne paie donc pas ce salaire : il facture seulement son service (trouver la remplaçante, vérifier son dossier), et ce service doit couvrir ses propres frais (assurance RC, coordination). Le modèle de cette voie reste à faire.
 
 ### 2.1. Coût d'une heure de remplaçante
 
 | Statut de la remplaçante | Coût d'une heure pour l'employeur | Source |
 |---|---|---|
-| **Flexi-job** | **21 à 23 €/h** (base de calcul : 22 €/h) | Calcul illustratif du lot 5 ⚠️ ; la cotisation patronale de 28 % est vérifiée ✅ (ONSS) |
+| **Flexi-job** | **21 à 23 €/h** (base de calcul : 23 €/h, le coût d'une débutante en CP 332, `flexi-jobs.md`, § 7) | Calcul illustratif du lot 5 ⚠️ ; la cotisation patronale de 28 % est vérifiée ✅ (ONSS) |
 | **Salariée (CDD de remplacement)** | ⚠️ À chiffrer | Barème D2 : environ 2 657 € brut/mois (offre IRSIA, août 2026) à 2 820 € brut/mois (CPAS de Mons) — le coût horaire chargé (charges patronales en plus) n'a pas été calculé ici : à chiffrer avec un secrétariat social avant de l'utiliser. |
 | **Intérim** | **~28 à 37 €/h** (estimé) | Lot 5, à confirmer par devis. C'est le prix le plus cher — S7 doit rester en dessous. |
 
@@ -115,40 +115,40 @@ Aucun secrétariat social belge ne publie de grille tarifaire officielle complè
 
 | Poste | Hypothèse retenue | D'où vient le chiffre |
 |---|---|---|
-| Secrétariat social (1 à 5 travailleurs) | **100 à 200 €/mois** (milieu : 150 €/mois) | Comparateur (source secondaire ⚠️) : 23 à 39 € par employé et par mois + forfait 20 à 50 €/mois ; « Pour 1-5 employés : 100 € - 200 €/mois ». SD Worx est le seul grand secrétariat à afficher un prix en ligne (76,44 €/mois pour 1 employé, Pack Entrepreneur — non vérifié directement sur sdworx.be). |
+| Secrétariat social (1 à 5 travailleurs) | **100 à 200 €/mois** (milieu : 150 €/mois). Au-delà de 5 remplaçantes, il faut compter plus : 23 à 39 € par personne et par mois, plus le forfait (soit ~250 à 440 €/mois pour 10 personnes ⚠️) | Comparateur (source secondaire ⚠️) : 23 à 39 € par employé et par mois + forfait 20 à 50 €/mois ; « Pour 1-5 employés : 100 € - 200 €/mois ». SD Worx est le seul grand secrétariat à afficher un prix en ligne (76,44 €/mois pour 1 employé, Pack Entrepreneur — non vérifié directement sur sdworx.be). |
 | Assurance RC professionnelle | **500 à 1 500 €/an** (milieu : 900 €/an, soit 75 €/mois) | Comparateurs (⚠️ secondaires) : 100 à 800 €/an pour un indépendant à faible risque ; consultant IT dès 350 €/an. Aucun tarif public pour du placement en crèche 0-3 ans — le risque (enfants de 0 à 3 ans) est plus élevé qu'un « petit commerce ». |
-| **Total frais fixes** | **225 €/mois** (hypothèse) | 150 € (secrétariat social) + 75 € (RC pro). |
-| Coordination | **Hypothèse : 10 h/semaine** pour un pilote (5 à 10 remplaçantes, 5 à 10 crèches) — non convertie en euros | Aucune source ne donne ce temps. Justification : Accueil Assistance tient une permanence téléphonique de 7 h 30 à 12 h pour recevoir les demandes ; pour un pilote plus petit, il faut au minimum répondre aux appels du matin, appeler les remplaçantes, confirmer à la crèche, gérer les contrats et la facturation. |
+| **Total frais fixes** | **225 €/mois** (hypothèse, pour 5 remplaçantes au maximum) | 150 € (secrétariat social) + 75 € (RC pro). |
+| Coordination | **Hypothèse : 10 h/semaine** pour un pilote (5 remplaçantes au maximum, 5 à 10 crèches) — non convertie en euros | Aucune source ne donne ce temps. Justification : Accueil Assistance tient une permanence téléphonique de 7 h 30 à 12 h pour recevoir les demandes ; pour un pilote plus petit, il faut au minimum répondre aux appels du matin, appeler les remplaçantes, confirmer à la crèche, gérer les contrats et la facturation. |
 | Assurance accidents du travail | ⚠️ **Non chiffrée — devis à demander** | Obligatoire dès le premier jour de travail (loi du 10 avril 1971, Fedris — https://www.fedris.be/fr/themes/definition-et-assurance/qui-est-assure-contre-les-accidents-du-travail). Aucun taux public trouvé pour une puéricultrice : à ajouter dès qu'un devis existe. |
 
 Frais de déplacement : non inclus dans le prix horaire ci-dessous. À facturer en plus, comme Accueil Assistance (20 €/jour) — soit +2,50 €/h pour une journée de 8 h.
 
 ### 2.4. Trois scénarios (chiffres de travail)
 
-Base de calcul : coût flexi-job **22 €/h** (milieu de la fourchette sourcée 21-23 €/h). Frais fixes : **225 €/mois** (hypothèse, § 2.3), **hors coordination payée et hors assurance accidents du travail**.
+Base de calcul : coût flexi-job **23 €/h**, le coût d'une débutante en CP 332 (22,99 €/h : calcul illustratif à partir d'un barème de source secondaire ⚠️, `flexi-jobs.md`, § 7 ; l'ancienneté n'est pas comptée). Frais fixes : **225 €/mois** (hypothèse, § 2.3, pour 5 remplaçantes au maximum), **hors coordination payée et hors assurance accidents du travail**.
 
-| Scénario | Heures facturées / mois (hypothèse) | Frais fixes par heure | Coût total par heure (22 € + fixes) | Prix de vente suggéré* |
+| Scénario | Heures facturées / mois (hypothèse) | Frais fixes par heure | Coût total par heure (23 € + fixes) | Prix de vente suggéré* |
 |---|---|---|---|---|
-| **A — Pilote faible** | 40 h (ex. 5 jours de 8 h) | 225 / 40 = 5,63 € | **27,63 €/h** | ~28-30 €/h |
-| **B — Moyen** | 120 h (ex. 15 jours de 8 h) | 225 / 120 = 1,88 € | **23,88 €/h** | ~25-26 €/h |
-| **C — Bon volume** | 240 h (ex. 30 jours de 8 h) | 225 / 240 = 0,94 € | **22,94 €/h** | ~24-25 €/h |
+| **A — Pilote faible** | 40 h (ex. 5 jours de 8 h) | 225 / 40 = 5,63 € | **28,63 €/h** | ~30-31 €/h |
+| **B — Moyen** | 120 h (ex. 15 jours de 8 h) | 225 / 120 = 1,88 € | **24,88 €/h** | ~26-27 €/h |
+| **C — Bon volume** | 240 h (ex. 30 jours de 8 h) | 225 / 240 = 0,94 € | **23,94 €/h** | ~25-26 €/h |
 
 \* Prix de vente suggéré = coût total + petite marge (1 à 2 €/h) pour imprévus et trésorerie. Hypothèse, pas un tarif décidé.
 
 **Lecture des scénarios :**
-- **Le volume décide de tout.** À 40 h/mois, les frais fixes pèsent 5,63 €/h et S7 coûte presque autant que l'intérim le moins cher (27,63 €/h contre ~28 €/h ; ~28-30 €/h avec la marge). À 240 h/mois, S7 tombe à ~23-25 €/h, sous l'intérim et proche d'Accueil Assistance (~27,50 €/h tout compris en 2026-2027).
-- **La coordination payée change tout.** Exemple illustratif (hypothèse, non sourcé) : si le coordinateur est payé 25 €/h chargé, 10 h/semaine = ~43 h/mois = ~1 075 €/mois de plus. Au scénario A, ça ajoute ~27 €/h — le prix deviendrait impossible. Au scénario C, ça ajoute ~4,50 €/h — le coût passerait à ~27,40 €/h, et le prix à ~28,50-29,50 €/h avec la marge. **Conclusion : en pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée, sinon S7 ne tient pas. C'est le point à trancher avant de lancer.**
+- **Le volume décide de tout.** À 40 h/mois, les frais fixes pèsent 5,63 €/h et S7 coûte un peu plus que l'intérim le moins cher (28,63 €/h contre ~28 €/h ; ~30-31 €/h avec la marge). À 240 h/mois, S7 tombe à ~24-26 €/h, sous l'intérim et un peu sous Accueil Assistance (~27,50 €/h tout compris en 2026-2027).
+- **La coordination payée change tout.** Exemple illustratif (hypothèse, non sourcé) : si le coordinateur est payé 25 €/h chargé, 10 h/semaine = ~43 h/mois = ~1 075 €/mois de plus. Au scénario A, ça ajoute ~27 €/h — le prix deviendrait impossible. Au scénario C, ça ajoute ~4,50 €/h — le coût passerait à ~28,40 €/h, et le prix à ~29,50-30,50 €/h avec la marge. **Conclusion : en pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée, sinon S7 ne tient pas. C'est le point à trancher avant de lancer.**
 - **L'assurance accidents du travail n'est pas dans ces chiffres** (§ 2.3) : elle ajoutera un petit pourcentage de la masse salariale. À ajouter dès qu'un devis existe.
-- **Le seul cas où un tiers paie une partie :** un remplacement pour formation CEP, via la Bourse Embauche Compensatoire du Fonds MAE (max 35 €/h moins le CEP, 120-180 h/an — § 1.2 d). Dans ce cas précis, une crèche pourrait accepter un prix S7 de ~28-30 €/h puisque le Fonds en rembourse une partie. Pour une maladie, elle paie tout.
+- **Le seul cas où un tiers paie une partie :** un remplacement pour formation CEP, via la Bourse Embauche Compensatoire du Fonds MAE (max 35 €/h moins le CEP, 120-180 h/an — § 1.2 d). Dans ce cas précis, une crèche pourrait accepter un prix S7 de ~30 €/h puisque le Fonds en rembourse une partie. Pour une maladie, elle paie tout.
 
 ### 2.5. Combien d'heures par mois faut-il pour couvrir les frais ?
 
 Avec 225 €/mois de frais fixes (hypothèse) et une marge de 2 €/h sur le prix de vente :
 - 225 / 2 = **112,5 heures facturées par mois** pour couvrir les frais fixes — soit environ 14 jours de 8 h par mois.
 - En dessous, S7 perd de l'argent chaque mois (sans compter la coordination ni l'assurance accidents du travail).
-- ⚠️ Ce calcul suppose un prix de vente de 24 €/h (coût 22 €/h + marge 2 €/h) : si la crèche n'accepte pas ce prix, il faut plus d'heures, ou une subvention.
+- ⚠️ Ce calcul suppose un prix de vente de 25 €/h (coût 23 €/h + marge 2 €/h). À 24 €/h, la marge tombe à ~1 €/h, et il faudrait ~225 heures facturées par mois. Si la crèche n'accepte pas ce prix, il faut plus d'heures, ou une subvention.
 
-**En une phrase : S7 ne tient que si le volume dépasse ~110 h/mois et si la coordination n'est pas payée en pilote — sinon, il faut une subvention ou un autre modèle (par exemple, une cotisation des crèches, ou un financement communal).**
+**En une phrase : S7 ne tient que si le volume dépasse ~110 h/mois (avec 2 €/h de marge, donc un prix de ~25 €/h) et si la coordination n'est pas payée en pilote — sinon, il faut une subvention ou un autre modèle (par exemple, une cotisation des crèches, ou un financement communal).**
 
 ---
 

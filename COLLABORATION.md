@@ -202,9 +202,9 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - les calculs des trois scénarios.
 - Corrections faites dans la PR :
   - `s7-prix.md` : le modèle décrit un S7 employeur des remplaçantes, ce qui demande un agrément d'intérim. Dans la voie légère, la crèche emploie et S7 facture son service : note ajoutée, ce modèle reste à faire ;
-  - à 40 h/mois, S7 coûte presque autant que l'intérim le moins cher (27,63 €/h contre ~28 €/h), pas plus ;
+  - calculs refaits avec 23 €/h, le coût d'une débutante en CP 332 (`flexi-jobs.md`, § 7), au lieu de 22 €/h : à 40 h/mois, S7 coûte ~28,60 €/h, un peu plus que l'intérim le moins cher (~28 €/h). Les frais fixes de 225 €/mois valent pour 5 remplaçantes au maximum ;
   - le gel de l'indexation des subsides passe en ⚠️ (PDF illisible, adresse de 2020), et le « double coût » qui ferait fermer des sections devient une hypothèse à vérifier ;
   - le coût flexi-job de 21 à 23 €/h reste un calcul illustratif ⚠️ : seule la cotisation de 28 % est vérifiée ;
   - arrêté du 27/02/2003 : « abrogé depuis 2019 » n'est pas confirmé. Pour les crèches, on cite l'arrêté du 2 mai 2019 ; le ratio 1/7 y serait à l'art. 58 (à confirmer) ;
   - guide d'entretien : les 5 questions S7 répétaient en partie les questions 4, 6 et 9, et elles étaient placées après la question 9 au lieu de la question 2. Elles deviennent des relances des questions 2 et 4 ; la question de clôture reste la n° 10.
-- Remarques de Codex (3), vérifiées et corrigées : qui emploie la remplaçante dans le modèle de prix (même constat que Claude) ; l'ordre des questions S7 ; la cause « double coût » à présenter comme une hypothèse.
+- Remarques de Codex (5), vérifiées et corrigées : qui emploie la remplaçante dans le modèle de prix (même constat que Claude) ; l'ordre des questions S7 ; la cause « double coût » à présenter comme une hypothèse ; le coût flexi-job de la CP 332 (23 €/h, pas 22) ; les frais du secrétariat social au-delà de 5 remplaçantes.
