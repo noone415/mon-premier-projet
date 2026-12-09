@@ -19,7 +19,7 @@ Partage : Claude s'occupe de la Flandre, Amai de la Wallonie et de Bruxelles. Sa
 | Point | Règle | Source |
 |---|---|---|
 | Qui | Depuis le **1er janvier 2023** : nouveaux propriétaires d'un logement avec un **label EPC E ou F** acquis **à partir de 2023**, après : (1) une **vente, un échange, une donation ou un apport à une personne morale, en pleine propriété** ; (2) la **constitution d'un droit de superficie ou d'une emphytéose**, ou leur transfert à un tiers ; (3) l'apport ou le transfert d'une branche d'activité ou d'une universalité | [page officielle NL](https://www.vlaanderen.be/bouwen-wonen-en-energie/kopen-en-verkopen/een-huis-of-appartement-kopen/renovatieverplichting-voor-residentiele-gebouwen) |
-| Pas concernés | Un logement acquis **avant le 1er janvier 2023** ; une **succession** (héritage) ; l'usufruit seul ou la nue-propriété seule ; une fusion, une scission ou une vente d'actions (share deal) ; la prolongation d'un droit de superficie ou d'une emphytéose entre les mêmes parties ; pour un logement, un divorce, la fin d'une cohabitation ou une sortie d'indivision entre personnes physiques. Si une succession arrive pendant une obligation en cours, l'héritier doit respecter le délai qui reste | idem |
+| Pas concernés | Un logement acquis **avant le 1er janvier 2023** (attention : s'il est loué, la norme énergétique de 2030, plus bas, est une règle à part) ; une **succession** (héritage) ; l'usufruit seul ou la nue-propriété seule ; une fusion, une scission ou une vente d'actions (share deal) ; la prolongation d'un droit de superficie ou d'une emphytéose entre les mêmes parties ; pour un logement, un divorce, la fin d'une cohabitation ou une sortie d'indivision entre personnes physiques. Si une succession arrive pendant une obligation en cours, l'héritier doit respecter le délai qui reste | idem |
 | Objectif | Au moins le **label D** | idem |
 | Délai | **6 ans** à partir de la date de l'**acte authentique** (signé chez le notaire), pas du compromis, pour les transferts **en cours comme pour les nouveaux** (« voor zowel de lopende als de nieuwe overdrachten »). Mesure définitivement approuvée le 12/12/2025 | idem |
 | Amendes | Amende administrative. Pour un logement : **de 500 € à 5 000 €**. L'amende **ne supprime pas** l'obligation | idem |
@@ -33,6 +33,19 @@ Les pages officielles se contredisent :
 - La page néerlandaise dit que l'accord de gouvernement 2024-2029 **supprime** ce durcissement (« Het verdere verstrengingspad (dat gepland was vanaf 2028) wordt afgeschaft ») et garde le label D. Mais elle parle d'une mesure « annoncée », pas encore définitivement votée.
 
 Tant que ce n'est pas tranché, le questionnaire n'affiche que l'obligation actuelle (label D en 6 ans).
+
+### Norme énergétique minimale des logements, à partir du 1er janvier 2030
+
+C'est une règle **à part** de l'obligation de rénovation : elle ne dépend pas d'un achat. Elle fait partie des normes de qualité du logement. Vérifiée le 2026-12-09 sur la [page officielle NL « minimaal EPC-label vanaf 2030 »](https://www.vlaanderen.be/bouwen-wonen-en-energie/veilig-gezond-en-kwaliteitsvol-wonen/woningkwaliteitsnormen/minimaal-epc-label-vanaf-2030).
+
+| Point | Règle | Statut |
+|---|---|---|
+| Date | Entrée en vigueur le **1er janvier 2030** | ✅ |
+| Maison 3 ou 4 façades (halfopen, vrijstaand) | Label **E** ou mieux en 2030, **D** en 2035, **C** en 2040 | ✅ |
+| Maison mitoyenne et appartement | Label **D** ou mieux dès le 1er janvier 2030, **C** dès 2035 | ✅ |
+| Si le logement ne respecte pas la norme | Il peut être déclaré **inapte** (« ongeschikt ») : il ne peut **plus être loué**, et il ne peut plus recevoir d'attestation de conformité | ✅ |
+| Déjà en vigueur | Les normes minimales d'**isolation du toit** et de **double vitrage** font déjà partie des normes de qualité du logement. La page ne donne pas leur date | ✅ |
+| Ce que la page ne dit pas | Si la règle vise aussi les baux déjà en cours ; s'il y a des exceptions ; si le texte légal est définitif (la page dit seulement que le gouvernement flamand l'a approuvée le 8 décembre 2023) | ⚠️ à confirmer, ne pas afficher |
 
 ### Mijn VerbouwPremie (prime à la rénovation)
 
@@ -53,7 +66,7 @@ Tant que ce n'est pas tranché, le questionnaire n'affiche que l'obligation actu
 
 | Point | Info | Statut | Source |
 |---|---|---|---|
-| Montant | Jusqu'à **60 000 €**, remboursable en **25 ans** maximum. **Association de copropriétaires (ACP/VME) : 60 000 € + 25 000 € par logement de l'immeuble.** Une hausse à 40 000 € par appartement à partir de 2027 n'est pas encore définitivement approuvée ⚠️ | ✅ | [page officielle NL « bedrag en rentevoet »](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/bedrag-en-de-rentevoet-van-mijn-verbouwlening) |
+| Montant | De **4 000 €** minimum à **60 000 €** maximum, remboursable en **25 ans** maximum. **Association de copropriétaires (ACP/VME) : 60 000 € + 25 000 € par logement de l'immeuble.** Une hausse à 40 000 € par appartement à partir de 2027 n'est pas encore définitivement approuvée ⚠️ | ✅ | [page officielle NL « bedrag en rentevoet »](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/bedrag-en-de-rentevoet-van-mijn-verbouwlening) |
 | Pour qui (demandes en 2026) | 4 groupes seulement : (1) **propriétaires occupants des catégories de revenus 4, 3 et 2** (la catégorie 1, les revenus les plus hauts, est exclue) ; (2) bailleurs privés (avec conditions en plus) ; (3) organismes non commerciaux et coopératives (ASBL…) ; (4) associations de copropriétaires (ACP/VME). Les héritiers et donataires ne sont **pas** un groupe à part | ✅ | [page officielle NL « wie in aanmerking komt »](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/wie-in-aanmerking-komt-voor-mijn-verbouwlening) |
 | Propriétaire occupant | Être propriétaire, y être domicilié (ou s'y domicilier dans les 36 mois après l'accord), et ne pas avoir **un autre logement ou terrain à bâtir en pleine propriété complète** (une part d'un autre bien ne bloque plus). **Exclusion : un logement avec un label EPC E ou F acheté entre le 01/01/2023 et le 31/12/2024 ne peut pas recevoir Mijn VerbouwLening pendant 10 ans, même sans crédit hypothécaire.** Une modification de cette règle est attendue à partir de 2027 ⚠️ | ✅ | idem |
 | Avant les travaux | On demande le prêt **avant les travaux**, sur la base de **devis**. Au moment de la demande, les travaux ne peuvent pas encore être faits. Les factures datées d'avant la demande ne comptent **jamais**. On ne peut pas emprunter plus que le montant des devis | ✅ | [page officielle NL « bedrag en rentevoet »](https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/bedrag-en-de-rentevoet-van-mijn-verbouwlening) |
@@ -100,6 +113,7 @@ Sources : [conditions officielles NL](https://www.vlaanderen.be/bouwen-wonen-en-
 - [x] Trouver les amendes prévues par l'obligation de rénovation
 - [x] Clarifier le délai de 5 ou 6 ans selon la date de l'acte (6 ans, pour tous les actes)
 - [ ] Vérifier si la suppression du durcissement après 2028 est définitivement votée
+- [ ] Norme énergétique de 2030 : lire le texte légal (baux en cours, exceptions, texte définitif ou non)
 
 ---
 
