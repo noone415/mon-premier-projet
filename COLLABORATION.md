@@ -126,3 +126,20 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - la marge d'erreur du sondage ;
   - quelques précisions.
 - Ajout : la piste des flexi-jobs pour les remplacements (à vérifier dans le lot 5).
+
+### 2026-12-09 — Claude, relecture de la PR n°9 (lot 5 d'Amai)
+- Encore un très bon lot : le guide d'entretien, l'enregistrement comme agence de placement et MILAC sont bien sourcés.
+- Vérifié sur les sources officielles :
+  - l'enregistrement comme agence de placement (Wallex, wallonie.be) ;
+  - la citation de la ministre sur les 106 M€ (compte rendu du Parlement wallon) ;
+  - la prime de 485,28 € (communiqué officiel) ;
+  - la phrase et le classement de l'UNICEF.
+- Corrections faites dans la PR :
+  - flexi-jobs : cotisation de 28 % (pas 25 %), coûts recalculés (21 à 23 €/h), plafond d'impôt de 18 440 € (remarques de Codex) ;
+  - flexi-jobs : les faits qui ne reposent que sur des sources secondaires passent en ⚠️ ; la CP 302 (l'horeca) est retirée de la liste ;
+  - prime : le chiffre officiel est 485,28 € ; pour 2027, la CSC et le communiqué ne disent pas la même chose (⚠️) ;
+  - 74 M€ : chiffre de la RTBF cité au Parlement, pas encore lu dans un document budgétaire (⚠️) ;
+  - agence d'intérim : conditions de l'art. 4 vérifiées, décision en 80 jours ;
+  - guide d'entretien : des questions sur des faits passés plutôt que des hypothèses (remarque de Codex). On teste l'idée seulement à la fin, en demandant un engagement concret ;
+  - flexi-jobs : un contrat-cadre écrit est obligatoire avant la première occupation, sinon ce n'est pas un flexi-job (SPF Emploi, remarque de Codex). Pour S7, il faut donc le signer à l'avance avec chaque remplaçante ;
+  - sources : la page ONSS 2026/4, qui ne s'ouvre plus, est remplacée par les pages ONSS et SPF Emploi actuelles.

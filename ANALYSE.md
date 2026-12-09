@@ -36,7 +36,11 @@
 - le communiqué du 21/11/2026 **finance des postes** pour les nouvelles places (Wallonie) ✅ :
   - des aides APE pour le personnel salarié des mini-accueils, avec un financement de 1,5 ETP pour 7 enfants : besoins estimés à 9,72 millions d'euros cumulés entre 2027 et 2029 pour les 680 places ;
   - un soutien APE pour les 39 nouvelles places RENO, estimé à 266 000 € par an ;
-- il agit aussi sur les **salaires** (FWB) ✅ : prime de 485,28 € brut par ETP en 2026, puis chaque année dès 2027, et un projet pour aligner les barèmes des puéricultrices ;
+- il agit aussi sur les **salaires** (FWB) ✅ : une **prime exceptionnelle de 485,28 € brut par ETP en 2026** pour le personnel d'accueil de la CP 332, puis, **dès le 1er janvier 2027, une allocation annuelle du même montant**, versée chaque mois (communiqué du 21/11/2026), et un projet pour aligner les barèmes des puéricultrices ;
+  - ⚠️ *Note (lot 5, vérifiée par Claude le 2026-12-09) :* la CSC (16/10/2026, CCT du 29/09/2026 en CP 332) donne d'autres chiffres :
+    - **485,26 €** pour 2026, soit 0,02 € de moins que le communiqué ;
+    - **707,52 €/ETP** dès 2027.
+    Le communiqué officiel ne cite pas 707,52 € et parle du « même montant » dès 2027. Pour 2027, les deux sources ne disent donc pas la même chose. Il faut lire le texte de la CCT ou de l'arrêté : selon le communiqué, l'avant-projet d'arrêté doit encore passer les étapes réglementaires.
 - depuis 2023, une aide wallonne finance l'**embauche de demandeurs d'emploi** dans les nouvelles places du Plan Équilibre : 28 050,56 € par ETP (base 2022, indexée), au maximum 1,5 ETP pour 7 places ✅ (arrêté ministériel du 29/06/2023) ;
 - mais le communiqué ne dit pas comment **trouver** ces personnes (recrutement, formation), ni comment **remplacer** le personnel absent dans les structures existantes ✅. D'autres mesures existent peut-être ailleurs ⚠️.
 

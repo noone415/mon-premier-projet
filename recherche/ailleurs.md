@@ -124,9 +124,14 @@ Partout, c'est la même histoire : on crée des places, mais il manque des gens 
 - Financement public de la petite enfance (0-5 ans) : environ **1,3 % du PIB** (Danemark 1,2 %, Finlande 1,3 %, Norvège 1,2 %, Suède 1,5 %) ✅ (même source).
 - Coût pour les familles : **0 à 4 000 $ par an**, contre 15 000 $ aux États-Unis ✅ (même source).
 - Classement UNICEF Innocenti (41 pays riches) : **Islande 2e, Suède 3e, Norvège 4e, Danemark 8e** pour l'ensemble congés + accès + qualité + coût ✅ (source : UNICEF Innocenti, « Where Do Rich Countries Stand on Childcare? »).
-- Selon le même rapport UNICEF, la Belgique, le Danemark, la Lituanie, la Norvège et la Slovénie seraient les seuls pays à offrir un accès gratuit pour les moins de 3 ans ⚠️.
-  - C'est à revérifier : en Belgique francophone, la crèche n'est pas gratuite, car les parents paient selon leurs revenus.
-  - C'est l'école maternelle, dès 2 ans et demi, qui est gratuite.
+- **Vérifié (lot 5) :** selon le rapport UNICEF Innocenti « Where Do Rich Countries Stand on Childcare? » (Gromada & Richardson, 2021), « Only Belgium, Denmark, Lithuania, Norway, and Slovenia provide free access for children under three » — la Belgique fait partie des 5 seuls pays qui offrent un accès gratuit pour les moins de 3 ans. ✅
+  - **Attention :** « accès gratuit » ne veut pas dire « crèche gratuite ».
+    - Le rapport parle d'un droit (« entitlement ») à un accueil gratuit, mais il ne dit pas à partir de quel âge en Belgique.
+    - Notre lecture ⚠️ : c'est sans doute **l'école maternelle, gratuite dès 2 ans et demi**.
+    - En Belgique francophone, la **crèche (0-3 ans) n'est pas gratuite** : les parents paient selon leurs revenus.
+    - La phrase de l'UNICEF ne doit donc pas faire croire que les crèches belges sont gratuites.
+  - Le même rapport classe la Belgique **18e sur 41 pays riches** (congés 26e, accès 8e, qualité 21e, coût 23e). ✅ (citation et classement vérifiés par Claude le 2026-12-09)
+  - ⚠️ Le rapport date de **2021** (données de 2019-2020) : les chiffres ont pu changer depuis.
 
 ### Leçon pour Mons
 - **La vraie leçon : on paie le métier comme un métier.** Dans les pays nordiques, l'accueil est un service public, tenu par des employé·e·s public·que·s, payé·e·s correctement. Ce n'est pas une astuce, c'est un choix politique de plusieurs décennies (en Suède, 40 ans de mobilisation avant la loi de 1975).
