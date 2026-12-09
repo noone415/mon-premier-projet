@@ -91,13 +91,13 @@ Plusieurs employeurs (par exemple plusieurs crèches d'une même ville) s'associ
 
 **Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres, une ASBL, une autorisation ministérielle, et une gestion sociale. Ce n'est pas une solution pour un premier test en 2 semaines.
 
-### D. Les flexi-jobs — très probablement possible (lot 5)
+### D. Les flexi-jobs — possible (lots 5 et 6)
 
 Un flexi-job est un emploi complémentaire, pour des personnes qui travaillent déjà au moins à 4/5 ailleurs, ou qui sont pensionnées. ✅
 
 - Depuis le **1er juillet 2026**, les flexi-jobs sont permis dans la plupart des secteurs privés et publics (loi du 28 juin 2026). ✅ (ONSS)
-- La **CP 332 n'apparaît pas dans les exclusions** de l'arrêté royal du 30 août 2026. ⚠️ (sources secondaires concordantes, à confirmer dans le texte de l'arrêté)
-- **Aucune limite de volume n'a été trouvée pour la CP 332** (pas de plafond comme les 20 % en Flandre, CP 331). ⚠️ À vérifier avant chaque embauche.
+- La **CP 332 n'apparaît pas dans les exclusions** de l'arrêté royal du 30 août 2026. ✅ (texte de l'arrêté lu au lot 6)
+- **Aucune limite de volume n'est fixée pour la CP 332** : la limite de 20 % ne vise que l'accueil d'enfants en Flandre (CP 331). ✅ (arrêté royal, lot 6) À revérifier début janvier 2027.
 - Les **crèches publiques** (CPAS, intercommunales) peuvent aussi en employer, en principe, pour leur personnel **contractuel**. ⚠️ À vérifier avec leur secrétariat social.
 - **Une puéricultrice pensionnée peut faire des remplacements en flexi-job** : les pensionné·e·s sont dispensé·e·s de la condition des 4/5. ✅
 - **Coût pour la crèche : environ 21 à 23 € par heure** (flexi-salaire + cotisation patronale spéciale de 28 %), soit moins cher que l'intérim (28 à 37 €/h). ⚠️ Calcul illustratif.

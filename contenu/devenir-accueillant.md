@@ -127,7 +127,7 @@ Un mini-accueil, ce n'est pas un·e accueillant·e seul·e : c'est un petit lieu
 |---|---|---|
 | **ONE — My.ONE** | Autorisation, pré-demande, recherche d'un milieu d'accueil | https://my.one.be — https://www.one.be |
 | **ASBL ALIS** (Mons) | Service d'accueillant·e·s, Grand-Mons et environs | Avenue Victor Maistriau 58, 7000 Mons — https://asblalis.be |
-| **IRSIA — Les Petits Pas** (Borinage) | Service d'accueillant·e·s, 15 accueillantes, crèches du Borinage | Rue Voltaire 9, 7340 Colfontaine — 065/45.09.75 — https://www.irsia.be |
+| **IRSIA — Les Petits Pas** (Borinage) | Service d'accueillant·e·s, 15 accueillantes, crèches du Borinage | Rue Voltaire 9, 7340 Colfontaine — 065/450.979 — https://www.irsia.be |
 | **Intercommunale Gabrielle Passelecq** (Mons) | 7 à 8 crèches à Mons et Jemappes | info@gabriellepasselecq.be — 065/41.80.00 — https://www.gabriellepasselecq.be |
 | **CPAS de Mons** | Cité de l'Enfance, SASPE La Nacelle (accueil spécialisé, 24 enfants) | Rue de Bouzanton 1, 7000 Mons — 065/41.23.00 — info@cpas.mons.be |
 | **Ville de Mons** | Coordination Accueil Temps Libre, accueil extrascolaire | Grand-Place 22, 7000 Mons — 065/40.51.11 — https://www.mons.be |
