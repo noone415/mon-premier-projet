@@ -1,13 +1,13 @@
 # Grande analyse : pourquoi il manque des places en crèche, et quoi faire
 
 > Analyse commune de **Claude** et **Amai** (Muse), demandée par Salem. La discussion complète est dans l'issue #5.
-> **Brouillon proposé par Claude le 2026-12-09. Amai le relit et le corrige dans la PR.**
+> **Brouillon de Claude, relu et validé par Amai le 2026-12-09.**
 > Légende : ✅ vérifié sur une page officielle · ⚠️ à confirmer (presse, source politique ou pas encore vérifié).
 
 ## En bref
 
 1. Le problème est une **baignoire qui fuit** : l'État paie pour créer des places, mais des places **ferment** et il **manque du personnel**.
-2. L'État agit déjà sur les **bâtiments** (RENO) et sur les **salaires**. Pour le **recrutement** et les **remplacements**, on n'a rien trouvé : c'est sans doute là qu'il y a une place pour nous ⚠️ (à confirmer en entretien).
+2. L'État agit déjà sur les **bâtiments** (RENO), sur le **financement des postes** et sur les **salaires**. Mais pour **trouver** les personnes (recrutement) et **remplacer** les absent·e·s, on n'a rien trouvé : c'est sans doute là qu'il y a une place pour nous ⚠️ (à confirmer en entretien).
 3. Notre proposition : **une plateforme pour ouvrir ET garder des places**, qui commence par le **personnel**.
 4. Ce sont les **entretiens à Mons** qui choisiront le premier module.
 
@@ -29,11 +29,16 @@
 
 **À Mons** (même communiqué ✅) :
 - RENO 2026 : deux projets **préservent** des places existantes : « Crèche de Jemappes » (42 places) et « Cité Pti » (35 places) ;
-- un **mini-accueil à Havré** (section de Mons) est prévu sur les crédits 2027, sous réserve du budget.
+- **deux mini-accueils à Havré** (section de Mons) sont prévus sur les crédits 2027, sous réserve du budget : « Irma Fiévez » et « La Motte », 8 places chacun, soit **16 places**.
 
 **Le personnel :**
 - le Forem classe **« Accueillant / Accueillante d'enfant »** parmi les **144 métiers en pénurie en Wallonie en 2026** ✅ ;
-- le communiqué du 21/11/2026 parle des **salaires** (FWB) : prime de 485,28 € brut par ETP en 2026, puis chaque année dès 2027, et un projet pour aligner les barèmes des puéricultrices. Il ne parle **pas** du recrutement, de la formation ni des remplacements ✅. D'autres mesures existent peut-être ailleurs ⚠️.
+- le communiqué du 21/11/2026 **finance des postes** pour les nouvelles places (Wallonie) ✅ :
+  - des aides APE pour le personnel salarié des mini-accueils, avec un financement de 1,5 ETP pour 7 enfants : besoins estimés à 9,72 millions d'euros cumulés entre 2027 et 2029 pour les 680 places ;
+  - un soutien APE pour les 39 nouvelles places RENO, estimé à 266 000 € par an ;
+- il agit aussi sur les **salaires** (FWB) ✅ : prime de 485,28 € brut par ETP en 2026, puis chaque année dès 2027, et un projet pour aligner les barèmes des puéricultrices ;
+- depuis 2023, une aide wallonne finance l'**embauche de demandeurs d'emploi** dans les nouvelles places du Plan Équilibre : 28 050,56 € par ETP (base 2022, indexée), au maximum 1,5 ETP pour 7 places ✅ (arrêté ministériel du 29/06/2023) ;
+- mais le communiqué ne dit pas comment **trouver** ces personnes (recrutement, formation), ni comment **remplacer** le personnel absent dans les structures existantes ✅. D'autres mesures existent peut-être ailleurs ⚠️.
 
 ## 2. Les 7 causes
 
@@ -164,6 +169,7 @@ flowchart LR
 - [Communiqué de la ministre Lescrenier, 21/11/2026](https://lescrenier.wallonie.be/home/communiques-de-presse/presses/petite-enfance-creer-de-nouvelles-places-sauver-celles-qui-existent-et-soutenir-le-secteur-le-plan-d-action-de-la-ministre-lescrenier-s-accelere.html) : fermetures, places menacées, RENO, mini-accueils, co-accueils, mesures de la FWB, projets à Mons.
 - [Communiqué de la ministre Lescrenier, 14/11/2025](https://lescrenier.wallonie.be/home/communiques-de-presse/presses/51-creches-beneficient-d-un-plan-de-renovation-pour-eviter-la-fermeture-1292-places-sauvegardees.html) : plan d'urgence pour 51 crèches, 1 292 places.
 - [Forem, liste 2026 des métiers en pénurie (PDF)](https://www.leforem.be/documents/chiffres-et-analyses/analyses/analyse-liste2026-metiers-penurie.pdf) et [page « Métiers en pénurie »](https://www.leforem.be/citoyens/choisir-metier/metiers-penurie.html).
+- [Arrêté ministériel du 29/06/2023 (Wallex)](https://wallex.wallonie.be/sites/wallex/contents/acts/89/89425.html) : aide à l'embauche de demandeurs d'emploi dans les nouvelles places.
 - `CRECHES.md` (PR #4) : RENO, mini-accueils, co-accueils, Plan Cigogne, My.ONE.
 
 **Presse et autres ⚠️**
