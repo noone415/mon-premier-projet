@@ -69,7 +69,8 @@ On constitue ensemble un petit groupe de remplaçant·e·s pour votre crèche. V
 **2. Vous signez un contrat-cadre à l'avance.**
 Avant toute première mission, vous signez un contrat qui prévoit tout : qui appelle qui, dans quel délai, et à quelles conditions. Le jour où il faut remplacer, il n'y a plus rien à négocier.
 
-**3. Le matin de l'absence, vous appelez, la remplaçante vient.**
+**3. Le matin de l'absence, vous appelez, et nous cherchons une remplaçante de votre groupe qui est libre.**
+Si personne n'est disponible ce jour-là, nous vous le disons tout de suite, pour que vous puissiez vous organiser.
 Vous restez l'employeur de la remplaçante. C'est vous qui décidez, c'est vous qui accueillez. Nous, on s'occupe de la mise en relation et du suivi.
 
 ### Pourquoi vous pouvez nous faire confiance

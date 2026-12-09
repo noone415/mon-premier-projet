@@ -12,7 +12,7 @@
 
 ## 2. S7 est illégal, ou demande un agrément qu'on n'a pas
 
-**Le risque.** Proposer des remplaçant·e·s aux crèches, c'est mettre des personnes à disposition d'un employeur. En Wallonie, ça demande un **enregistrement comme agence de placement** (décret wallon du 03/04/2009) ✅ — tranché aux lots 3 et 5, voir `recherche/s7-juridique.md`, § 3. L'agrément d'intérim, lui, ne concerne que la voie où S7 emploie elle-même les remplaçantes. Si on lance S7 sans l'enregistrement, on peut se faire interdire — et perdre la confiance des crèches du jour au lendemain.
+**Le risque.** Proposer des remplaçant·e·s aux crèches, qui les embauchent elles-mêmes, c'est faire du **placement** (ce n'est pas une « mise à disposition », qui est interdite sans agrément d'intérim). En Wallonie, le placement demande un **enregistrement comme agence de placement** (décret wallon du 03/04/2009) ✅ — tranché aux lots 3 et 5, voir `recherche/s7-juridique.md`, § 3. L'agrément d'intérim, lui, ne concerne que la voie où S7 emploie elle-même les remplaçantes. Si on lance S7 sans l'enregistrement, on peut se faire interdire — et perdre la confiance des crèches du jour au lendemain.
 
 **Comment l'éviter.** C'est le lot 3 (`recherche/s7-juridique.md`) : vérifier **avant** de construire, sur wallonie.be, emploi.belgique.be et one.be, qui peut être l'employeur (la crèche, une agence, un groupement d'employeurs). Ne jamais mettre une personne dans une crèche sans savoir qui l'emploie, qui l'assure, et qui vérifie son diplôme et son extrait de casier. Signe d'alerte : si on ne sait pas répondre à « qui est l'employeur ? », on ne lance pas S7.
 

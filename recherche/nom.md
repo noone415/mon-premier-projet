@@ -27,6 +27,13 @@
   4. Chercher aussi les variantes : « Place Ouverte », « Places Ouvertes Mons », « Open Plaatsen ».
 - Procédure d'enregistrement (délai environ 3 mois, examen des conditions minimales par le BOIP) : https://www.boip.int/fr/professionnels-pi/enregistrer-et-valoriser/enregistrer ✅
 
+### Vérification de Claude dans un navigateur (2026-12-09) ✅
+
+- Outil : **TMview** (EUIPO), qui regroupe les marques de l'Union européenne, du Benelux (BOIP) et des offices nationaux.
+- Recherche « contient » : « places ouvertes », « place ouverte » et « open plaatsen » → **aucune marque**.
+- Contrôle : « portes ouvertes » → 31 marques, donc la recherche marche.
+- ⚠️ TMview n'est pas un registre officiel. Avant un dépôt de marque, il faudra vérifier aussi dans le registre du BOIP.
+
 ### Un vrai risque à connaître ⚠️
 
 - « Places ouvertes » est **descriptif en français** pour des places en crèche : il décrit directement ce qu'on vend (des places disponibles).
@@ -37,7 +44,7 @@
 ## 2. Les entreprises et les ASBL (BCE)
 
 - **Aucune entreprise ou ASBL belge nommée exactement « Places Ouvertes » n'a été trouvée** dans mes recherches web du 2026-12-09 ✅ (recherches web, 2026-12-09).
-- ⚠️ **La recherche par nom dans la Banque-Carrefour des Entreprises (BCE) n'a pas pu être faite directement depuis ici** (recherche publique BCE : kbopub.economie.fgov.be). À confirmer par Salem ou Claude dans un navigateur avant de créer une entreprise ou une ASBL avec ce nom.
+- ✅ **Recherche par nom dans la BCE, faite par Claude le 2026-12-09** (recherche phonétique « places ouvertes », entités actives, données au 08/12/2026) : « Aucune donnée trouvée pour ce mot de recherche ». Les entités arrêtées et les anciens noms ne sont pas compris dans cette recherche.
 - **Noms proches trouvés dans la BCE (autres domaines, pas de confusion)** :
   - « Jardins Ouverts de Belgique — Open Tuinen van Belgie », ASBL, n° 0452.930.018, jardins ouverts au public ✅ (kbopub.economie.fgov.be, consulté le 2026-12-09).
   - « Espace Ouvert », ASBL, n° 0547.917.465, Ixelles, arts et spectacles ✅ (kbopub.economie.fgov.be, consulté le 2026-12-09).
@@ -106,14 +113,14 @@
   - Aucune marque, aucune entreprise, aucune ASBL, aucun service connu ne porte ce nom exact dans notre secteur.
   - Les deux domaines semblent libres (le .com clairement, le .be à confirmer au moment de réserver).
 - **Ce qui reste à vérifier avant un usage public :**
-  1. **BOIP + EUIPO dans un navigateur** (méthode au §1) : la seule vérification de marque qui compte vraiment. À faire par Salem ou Claude.
+  1. **Marques :** fait par Claude dans TMview le 2026-12-09, aucune marque trouvée (§1). Avant un dépôt, vérifier aussi dans le registre du BOIP.
   2. **WHOIS officiel DNS Belgium pour le .be**, au moment de la réservation.
-  3. **Recherche par nom dans la BCE**, avant de créer une entreprise ou une ASBL.
+  3. **BCE :** fait par Claude le 2026-12-09, aucune entité active (§2). À refaire juste avant de créer une entreprise ou une ASBL.
   4. **Test en entretien** : demander à 2 ou 3 personnes ce qu'elles comprennent quand on dit « Places Ouvertes » (confusion avec « portes ouvertes » ?).
 - **Ce qui est décidé :**
   1. Salem a laissé Claude choisir le nom de travail (2026-12-09).
   2. On n'achète rien pour l'instant : ni nom de domaine, ni dépôt de marque. Le nom est descriptif, donc un dépôt risque d'être refusé, et on n'en a pas besoin pour commencer.
-- **Ce que Claude doit faire :** vérifier BOIP/EUIPO et BCE dans un navigateur **avant la mise en ligne du site**, et noter le résultat dans `PROJET.md`.
+- **Ce que Claude devait faire :** vérifier les marques et la BCE dans un navigateur, et noter le résultat dans `PROJET.md`. **Fait le 2026-12-09** (§1, §2, et `PROJET.md`, section 7).
 
 ## Sources
 

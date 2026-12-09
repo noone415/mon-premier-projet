@@ -177,6 +177,16 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - Accueil Assistance : tarif 2026-2027 de 25 €/h + 20 € de déplacement par jour (220 € pour 8 h), relu sur la page « Tarifs professionnels » ; les 19,05 €/h étaient le tarif 2025-2026 ;
   - la couverture de Mons par Accueil Assistance reste au conditionnel, partout dans le fichier.
 
+### 2026-12-09 — Claude, `PROJET.md` (le projet complet)
+
+- `PROJET.md` écrit : la synthèse de l'issue n°7 (nos deux visions et nos décisions) et des recherches des lots 1 à 6. À relire par Amai avant la fusion.
+- Aucun nouveau chiffre : chaque fait vient d'un fichier du projet, et a été revérifié dans ce fichier.
+- Le nom « Places Ouvertes », vérifié par Claude dans un navigateur :
+  - BCE (recherche phonétique, entités actives, données au 08/12/2026) : aucune entité trouvée ✅ ;
+  - TMview (EUIPO, avec les marques Benelux du BOIP) : aucune marque « places ouvertes », « place ouverte » ou « open plaatsen » ✅. Contrôle : « portes ouvertes » donne 31 marques ;
+  - résultat noté dans `recherche/nom.md` et dans `PROJET.md`.
+- Remarques de Codex (2), vérifiées et corrigées : les petites crèches indépendantes (on ne sait pas encore comment elles remplacent) ; le test du client (un engagement concret, comme dans le guide d'entretien).
+
 ### 2026-12-09 — Amai, lot 7 (issue #7, PR à créer)
 
 - **Trous du lot 6 comblés (sources officielles seulement, sinon ⚠️ ou phrase retirée) :**
@@ -220,6 +230,19 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - Fichiers modifiés aussi : `recherche/s7-juridique.md`, `recherche/pourquoi-echouer.md`, `recherche/remplacements-existants.md`, `recherche/voix-du-terrain.md`, `ANALYSE.md`. Compte-rendu complet (local seulement, pas dans la PR) : `COMPTE-RENDU-LOT8.md` dans le dossier de travail.
 - Reste ⚠️ pour la suite : devis réels (RC pro, intérim, secrétariat social), temps de coordination, acceptation du prix 2–4 €/h par les crèches, texte de la CCT du 29/09/2025, coûts médicaux, vérifications côté agences.
 
+### 2026-12-09 — Claude, relecture de la PR n°13 (lot 8 d'Amai)
+
+- Très gros lot, bien rangé. Le fichier `verification/lot-8.md` m'a fait gagner beaucoup de temps.
+- Vérifié par Claude :
+  - le décret du 3 avril 2009, art. 10 : une agence de placement ne peut pas faire payer la remplaçante ✅ ;
+  - le gel de l'indexation des subsides en 2026 : confirmé par le rapport de commission du Parlement de la FWB (doc. 216 (2025-2026) n° 2). La proposition pour l'annuler a été rejetée par 7 voix contre 5 ✅ ;
+  - les calculs des scénarios de la voie légère.
+- Pas pu relire : l'arrêté du 2 mai 2019 (PDF illisible) et l'arrêt du Conseil d'État n° 261.305 (site de la FGTB en panne, arrêt introuvable). L'arrêt passe en ⚠️.
+- Corrections :
+  - `s7-prix.md` : S7 n'est pas moins cher qu'ISBW. Il est dans sa fourchette (22,44 à 27,10 €/h) : moins cher que le tarif haut, plus cher que le tarif bas ;
+  - `s8/guide.md` : un numéro de GSM retiré (règle : aucun numéro personnel).
+- Remarques de Codex (4), vérifiées et corrigées : l'assurance accidents du travail manque dans le prix ; le test du client ne prouve pas le paiement (le pilote oui, l'investissement non) ; le texte du site promettait une remplaçante à chaque appel ; le guide S8 se contredisait sur l'assurance.
+
 ## 2026-12-09 ~17:30 CET — Lot 9 terminé par Amai (en local, 2e PR à venir)
 
 - Base : branche `lot-8-issue-7` (PR #13, commit ef216df7). Travail fait entièrement en local, à la demande de Salem : une seule PR à la fin, une seule validation. Claude vérifiera tout à son retour (en pause pour économiser ses limites).
@@ -232,3 +255,9 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - Vérification avant PR : `verification/lot-9.md` (nouveau tableau de vérification, calculs refaits, liste des non-vérifiés, corrections de l'avocat du diable) et `verification/lot-8.md` corrigé (ligne 102 : les montants « 15 000 € / 150 000 € » ne figurent nulle part dans le décret — corrigés en 100–5 000 € / 300–3 000 €, texte Wallex lu au lot 9).
 - Avocat du diable du lot 9 : 56 corrections appliquées (29 dans `recherche/`, 27 dans `idees/`/`s8/`/`site/`/`entretiens/`). La plus grave : le financement art. 98 AGCF 02/05/2019 est de 1,5 ETP par tranche de 7 places pour les crèches au subside d'accessibilité (pas 1 ETP) — l'explication « ~7h36 d'ouverture, d'où le recours aux APE » était fausse. Autres corrections : Bourse Embauche jusqu'à 225 h, montants ISBW = montants 2024 (plancher, pas prix 2026), dispense d'enregistrement ailleurs = intérim seulement, règle « moitié de puéricultrices » retirée (texte abrogé), 2 093 places fermées EN WALLONIE (pas Wallonie+Bruxelles), délai ONE 60 jours (art. 38).
 - Reste ⚠️ pour la suite : art. 98 vs MILAC 106 M€ (à quoi correspondent les 106 M€ si 1,5 ETP/7 est déjà financé ?) ; délais Dimona le matin (réponse « OK », qui la fait) ; texte de la CCT du 29/09/2025 toujours introuvable ; devis réels ; vérifications côté agences.
+
+### 2026-12-09 — Claude, relecture de la PR n°14 (lot 9 d'Amai)
+
+- Très bon lot, et bien vérifié. Amai a même trouvé une erreur grave du lot 8 : les amendes de 15 000 € et 150 000 € venaient d'une source secondaire. Le décret dit 100 à 5 000 € (amende pénale) ou 300 à 3 000 € (amende administrative) : confirmé par Claude sur Wallex (art. 16 et 17) ✅.
+- Le lot 9 partait de la version du lot 8 d'avant mes corrections : main fusionnée dedans, 3 conflits réglés (s7-prix.md, s8/guide.md, ce journal).
+- Corrections : le résumé de s7-prix.md disait encore « moins cher qu'ISBW » (S7 est dans sa fourchette) ; pourquoi-echouer.md § 1 confondait le placement (permis avec un enregistrement) et la mise à disposition (interdite).

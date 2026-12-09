@@ -49,6 +49,8 @@ Un seul de ces quatre suffit :
 3. **Elle donne le contact de la personne qui décide** (la direction, le conseil d'administration, la commune) et accepte qu'on la contacte.
 4. **Elle accepte un petit test** (par exemple : « la prochaine fois qu'une puéricultrice est absente, appelez-nous, on essaie »).
 
+> **Note de Claude (relecture du lot 8) :** ces engagements ouvrent seulement le **pilote** (un petit test, sans argent dépensé). Ils ne prouvent pas encore qu'une crèche paiera. Avant d'investir vraiment (temps payé, outils payants, enregistrement), il faut une preuve de paiement : **au moins une structure a payé le service pendant le test**, ou a signé un accord avec un prix. Remarque de Codex.
+
 ### Ce qui ne compte PAS comme un engagement concret
 
 - « Oui, ce serait super » / « Bonne idée » / « Ça nous aiderait bien ».

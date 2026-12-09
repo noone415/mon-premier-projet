@@ -155,7 +155,7 @@ L'ONE a publié une brochure spéciale « Infrastructure et équipements » pour
 
 ⚠️ Faut-il être propriétaire ? Non vérifié sur une page officielle. Si vous êtes locataire, demandez à l'ONE si votre bail pose un problème.
 
-✅ Assurance responsabilité civile professionnelle : l'art. 31 de l'arrêté du 02/05/2019 impose au pouvoir organisateur les assurances RC, professionnelle et dommages corporels — donc à l'indépendant·e elle-même ; pour une salariée, c'est le service qui assure. (Correction du lot 9 : ce paragraphe disait encore que le texte n'avait pas été trouvé, alors que la vérification du lot 8 l'avait trouvé — voir « Résolu » en bas du guide.)
+**Assurances :** l'arrêté du Gouvernement de la Communauté française du 02/05/2019, art. 31, impose au pouvoir organisateur les assurances responsabilité civile, professionnelle et dommages corporels (voir « Ce qui a été vérifié », plus bas). Si vous êtes indépendant·e, c'est vous le pouvoir organisateur : c'est donc à vous de vous assurer. Si vous êtes salarié·e d'un service, c'est le service qui assure. ⚠️ Demandez à l'ONE quelles garanties exactes il attend.
 
 ## Étape 5 — Le processus préparatoire et l'autorisation de l'ONE
 
@@ -246,7 +246,7 @@ Un mini-accueil, ce n'est **pas** un·e accueillant·e seul·e : c'est un petit 
 | **Intercommunale Gabrielle Passelecq** (Mons) | 7 à 8 crèches à Mons et Jemappes | info@gabriellepasselecq.be — 065/41.80.00 — https://www.gabriellepasselecq.be |
 | **CPAS de Mons** | Cité de l'Enfance, accueil spécialisé | Rue de Bouzanton 1, 7000 Mons — 065/41.23.00 — info@cpas.mons.be |
 | **Ville de Mons** | Coordination Accueil Temps Libre, accueil extrascolaire | Grand-Place 22, 7000 Mons — 065/40.51.11 — https://www.mons.be |
-| **COSEGE** (Mons) | Coordination des services d'accueil d'enfants de la FWB | Avenue Victor Maistriau 58, 7000 Mons — 0477/94.29.06 — https://www.cosege.be |
+| **COSEGE** (Mons) | Coordination des services d'accueil d'enfants de la FWB | Avenue Victor Maistriau 58, 7000 Mons — https://www.cosege.be |
 | **Le Forem — Mons** | Métiers en pénurie, formations, aides aux demandeurs d'emploi | https://www.leforem.be |
 | **IFAPME** | Formation Chef·fe d'entreprise « Accueillant·e d'enfants », 2 ans | https://www.ifapme.be |
 
