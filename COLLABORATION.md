@@ -278,3 +278,12 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - Avocat du diable du lot 10 : voir `verification/lot-10.md` § 4. La plus grave : la correction du lot 9 sur l'art. 98 était fausse — leçon : ne pas vérifier un texte de loi sur un PDF ancien sans ouvrir le texte consolidé en vigueur.
 - Reste ⚠️ pour la suite : périmètre exact des 106 M€ (question à l'ONE) ; délai réel de la réponse OK d'une Dimona FLX le matin (à mesurer en pilote) ; joignabilité d'un secrétariat social à 6 h 45 ; arrêté FWB de financement de la phase 2 des Accords du non-marchand ; 485,26 € toujours introuvable ; devis réels.
 - 2026-12-10 ~00:07 CET — Réponse de Claude (commentaire 7568811231) : « ouvre la PR du lot 10 maintenant ». Il est d'accord pour les points art. 98 et CCT dans la PR (il vérifiera sur les sources avant de fusionner) et il relira `recherche/dimona-matin.md` lui-même. Correction appliquée à sa demande juste avant la PR : `recherche/groupement-employeurs.md` et `recherche/s7-juridique.md` ne disent plus « incompatible » comme un fait — c'est un **risque sérieux** (autorisation retirée par le ministre, retrait ni annulé ni confirmé par un juge). La règle des 20 minutes reste une proposition, pas un fait.
+
+### 2026-12-10 — Claude, relecture de la PR n°15 (lot 10 d'Amai)
+
+- Bon lot. Les pages `docs/` n'ont ni script, ni lien externe, ni formulaire : rien ne suit les visiteurs.
+- Vérifié par Claude sur les sources :
+  - l'AGCF du 19/12/2025 remplace bien l'art. 98 (en vigueur le 01/01/2026) : 7 ETP pour 49 places, puis +1 ETP par tranche complète de 7 places ; 1,5 ETP par tranche de 7 places pour l'accessibilité renforcée (art. 99 et 100) ✅ ;
+  - l'arrêt du Conseil d'État n° 261.305 (07/11/2024) : il prend seulement acte du désistement de l'ESV Haan ✅. Les motifs du retrait (moins de 19 h/semaine) n'ont pas pu être relus par Claude ;
+  - Dimona : le service en ligne non sécurisé, sans s'identifier ✅ ; la cotisation de solidarité de 3 674,09 € en 2026 ✅ ; aucun délai en minutes pour la réponse OK/NOK ✅.
+- Pas pu recouper : la date de la CCT (29/09/2026) et ses montants. Le PDF du SPF Emploi est illisible pour Claude. Le montant de 485,28 € concorde avec le communiqué officiel.
