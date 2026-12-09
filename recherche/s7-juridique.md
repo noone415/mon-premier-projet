@@ -2,7 +2,7 @@
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons.
 > **Question :** en Wallonie, un service qui propose des remplaçant·e·s aux crèches doit-il être une agence d'intérim ou de placement agréée ? Qui peut être l'employeur : la crèche, une agence, un groupement d'employeurs ?
-> **Rédigé :** 9 décembre 2026. **Mis à jour :** 9 décembre 2026 (lot 5 : enregistrement comme agence de placement, décret-programme du 26 mars 2026, flexi-jobs). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
+> **Rédigé :** 9 décembre 2026. **Mis à jour :** 9 décembre 2026 (lot 5 : enregistrement comme agence de placement, décret-programme du 26 mars 2026, flexi-jobs ; lot 8 : forme du groupement tranchée ASBL ou SNC, 19 h/semaine confirmé, diplômes art. 25 confirmés sur le texte officiel — voir `recherche/groupement-employeurs.md` et `recherche/dossier-remplacante.md`). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
 > **Ce fichier n'est pas un avis juridique.** Avant de lancer le service, il faut le faire relire par un·e avocat·e en droit du travail ou par le SPF Emploi.
 
 ## En bref
@@ -83,13 +83,16 @@ Plusieurs employeurs (par exemple plusieurs crèches d'une même ville) s'associ
 - **Le groupement seul est l'employeur.** Il embauche les travailleuses et travailleurs et les met à disposition de ses membres. ✅
   Source : même page SPF Emploi.
 - Forme juridique : selon la page du SPF Emploi, **ASBL ou SNC** ; son seul objet social est la mise de travailleurs à disposition de ses membres. ✅
-  Source : même page SPF Emploi.
+  Source : même page SPF Emploi. **Tranché au lot 8 :** les sources qui disent encore « ASBL ou GIE » sont périmées (le GIE a été supprimé par le CSA de 2019 ; loi du 5 novembre 2023, M.B. 23/11/2023). Pour des crèches : **ASBL**. Détail dans `recherche/groupement-employeurs.md`, section 1.
 - **Autorisation préalable du Ministre de l'Emploi** obligatoire (lettre au Président du Comité de direction du SPF Emploi, Rue Blerot 1, 1070 Bruxelles) ; décision dans les **40 jours** ; autorisation pour une **durée indéterminée** ; le Ministre désigne la commission paritaire compétente. ✅
   Source : même page SPF Emploi.
 - Les membres sont **solidairement responsables des dettes fiscales et sociales** du groupement. ✅
   Source : même page SPF Emploi.
+- **Durée minimale du contrat : 19 heures par semaine** (contrat à temps partiel). Base légale : art. 188, alinéa 3, loi du 12 août 2000. ✅ (lot 8)
+- **Flexi-job + groupement = incompatible en pratique.** Un groupement a perdu son autorisation pour avoir occupé des flexi-jobbers à moins de 19 h/semaine (arrêt du Conseil d'État n° 261.305, 07/11/2024). Le plan C et le flexi-job sont deux voies séparées. ✅ (lot 8)
+- **Plafond : 50 travailleurs maximum** dans le groupement. ✅ (lot 8)
 
-**Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres, une ASBL, une autorisation ministérielle, et une gestion sociale. Ce n'est pas une solution pour un premier test en 2 semaines.
+**Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres (4 à 6 en pratique, ⚠️ estimation), une ASBL, une autorisation ministérielle, et une gestion sociale. Délai réaliste : 4 à 6 mois minimum, plutôt 6 à 12 mois (lot 8). Ce n'est pas une solution pour un premier test en 2 semaines. Détail complet dans `recherche/groupement-employeurs.md` (lot 8).
 
 ### D. Les flexi-jobs — possible (lots 5 et 6)
 
@@ -175,10 +178,12 @@ Source : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-
 
 Même avec le bon statut juridique, la remplaçante doit pouvoir travailler dans un milieu d'accueil agréé par l'ONE (Office de la Naissance et de l'Enfance, Fédération Wallonie-Bruxelles).
 
-- **Diplôme requis** pour le personnel d'accueil des enfants (arrêté du 2 mai 2019, art. 25, modifié en 2022) : bachelier en Accueil et Éducation du Jeune Enfant, certificat de qualification puériculteur/puéricultrice, certificat de qualification agent/agente d'éducation, certificat de qualification auxiliaire de l'enfance (avec CESS, sauf formation entamée avant le 01/01/2026), certificat de qualification éducateur/éducatrice, ou diplôme de chef/cheffe d'entreprise accueillant·e d'enfants ou directeur/directrice de maison d'enfants. ⚠️ (liste reprise d'offres d'emploi de communes et de l'ONE citant l'art. 25 — à confirmer sur le texte officiel de l'arrêté).
+- **Diplôme requis** pour le personnel d'accueil des enfants (arrêté du 2 mai 2019, art. 25, modifié en 2022 et 2023) : bachelier en Accueil et Éducation du Jeune Enfant, certificat de qualification puériculteur/puéricultrice, certificat de qualification agent/agente d'éducation (sans CESS obligatoire) ; avec CESS : certificat de qualification auxiliaire de l'enfance, certificat de qualification éducateur/éducatrice, ou diplôme de chef/cheffe d'entreprise accueillant·e d'enfants ou directeur/directrice de maison d'enfants (IFAPME). ✅ (lot 8 : liste exacte recopiée du texte officiel coordonné au 15/10/2024 — voir `recherche/dossier-remplacante.md`, section 1). Dérogations transitoires : auxiliaire/éducateur ayant commencé avant le 01/01/2026 et chef d'entreprise ayant commencé avant le 01/01/2020, sans CESS.
 - L'ONE exige aussi, pour ses propres recrutements de puéricultrices/puériculteurs : un **extrait de casier judiciaire modèle 2**, un **certificat d'aptitude psychique et physique**, et une **preuve d'immunité contre la rubéole** (pour le personnel féminin de 15 à 50 ans en fonction éducative). ✅
   Source : ONE, offre d'emploi « Puéricultrice·eur — Éducatrice·eur A2 » — https://www.one.be/emplois/offres/detail/puericultriceeur-educatriceeur-a2-fhx
-- Les offres d'emploi des crèches communales demandent aussi l'extrait de casier judiciaire modèle 2 (à renouveler tous les 5 ans) et le certificat médical annuel. ⚠️ (offres de communes, pas un texte de l'ONE — à confirmer auprès de l'ONE).
+- Les offres d'emploi des crèches communales demandent aussi l'extrait de casier judiciaire modèle 2 (à renouveler tous les 5 ans) et le certificat médical annuel. ✅ (texte officiel, confirmé à la vérification du lot 8 : AGCF du 02/05/2019, art. 16 — casier modèle 2 de moins de 6 mois avant l'entrée en fonction — et art. 56 — casier renouvelé tous les 5 ans, certificat médical renouvelé chaque année.)
+- **Ratio d'encadrement : 1 accueillant·e pour 7 enfants simultanément présents** (AGCF du 02/05/2019, art. 58, 2°). ✅ (lot 8) Le financement, lui, est de 1 ETP par tranche de 7 places (art. 98) — ce qui ne couvre qu'environ 7h36 d'ouverture par jour, d'où le recours aux APE. Le 1,5 ETP / 7 places n'existe que pour l'accessibilité renforcée (art. 99-100) et comme norme guide MILAC, non mise en œuvre en 2026.
+- **L'arrêté du 27/02/2003 est abrogé au 1er janvier 2020** (AGCF du 22/05/2019 fixant le régime transitoire, art. 13) ; une période transitoire a duré jusqu'au 01/01/2026, après quoi les art. 57 et 58 s'appliquent à toutes les crèches, subventionnées ou non. ✅ (lot 8) Ne plus le citer comme texte en vigueur — ni pour les diplômes (ancien art. 42), ni pour le ratio (ancien art. 34).
 
 **Pour S7 :** le service doit **vérifier le diplôme et le casier judiciaire modèle 2** de chaque remplaçant·e avant de la/le proposer à une crèche. C'est un point de confiance essentiel : une crèche ne prendra pas le risque d'une personne non qualifiée, et l'ONE contrôle les milieux d'accueil.
 
@@ -201,9 +206,9 @@ Deux références publiques, qui ne donnent pas le même montant parce que les b
 
 En horaire (temps plein 38 h/semaine ≈ 164,67 h/mois) :
 - ONE : 2 518,57 ÷ 164,67 ≈ **15,30 € brut/heure**.
-- CP 332 : 2 746,36 ÷ 164,67 ≈ **16,70 € brut/heure**.
+- CP 332 : 2 746,36 ÷ 164,67 ≈ **16,68 € brut/heure**.
 
-Donc : **salaire brut horaire d'une puéricultrice débutante ≈ 15,30 à 16,70 €/h**. ⚠️ (fourchette calculée à partir des deux références ci-dessus ; le barème exact dépend de la commission paritaire de la crèche et de l'ancienneté).
+Donc : **salaire brut horaire d'une puéricultrice débutante ≈ 15,30 à 16,68 €/h**. ⚠️ (fourchette calculée à partir des deux références ci-dessus ; le barème exact dépend de la commission paritaire de la crèche et de l'ancienneté).
 
 ### Étape 2 : le coefficient de l'agence d'intérim
 
@@ -214,11 +219,11 @@ Les agences facturent un **coefficient appliqué au salaire brut horaire**. Ce c
 
 ### Étape 3 : le coût estimé pour la crèche
 
-En appliquant le coefficient 1,8 à 2,2 au brut horaire de 15,30 à 16,70 € :
+En appliquant le coefficient 1,8 à 2,2 au brut horaire de 15,30 à 16,68 € :
 
 | | Bas de fourchette | Haut de fourchette |
 |---|---|---|
-| **Par heure** | 15,30 × 1,8 ≈ **27,50 €/h** | 16,70 × 2,2 ≈ **36,70 €/h** |
+| **Par heure** | 15,30 × 1,8 ≈ **27,54 €/h** | 16,68 × 2,2 ≈ **36,70 €/h** |
 | **Par journée de 7,6 h** | ≈ **210 €** | ≈ **280 €** |
 | **Par semaine de 38 h** | ≈ **1 045 €** | ≈ **1 395 €** |
 
@@ -253,15 +258,15 @@ Si la crèche embauche elle-même la remplaçante (contrat de remplacement, sect
 
 ## 7. À confirmer
 
-- [ ] La frontière exacte entre « simple site d'annonces » et « service de recrutement et de sélection » (enregistrement requis ou non) — demander au **SPW Emploi, Direction de l'Emploi et des Permis de travail** et à un·e avocat·e.
+- [ ] La frontière exacte entre « simple site d'annonces » et « service de recrutement et de sélection » (enregistrement requis ou non) — demander au **SPW Emploi, Direction de l'Emploi et des Permis de travail** et à un·e avocat·e. Questions prêtes dans `entretiens/questions-spw.md` (lot 8, questions 4 à 6).
 - [ ] Les conséquences exactes d'une mise à disposition illégale (nullité, requalification en CDI, sanctions) — à confirmer par un·e avocat·e.
-- [ ] La liste exacte des diplômes exigés par l'ONE (art. 25 de l'arrêté du 02/05/2019) — à confirmer sur le texte officiel ou auprès de l'ONE.
-- [ ] La forme juridique du groupement d'employeurs : la page du SPF Emploi dit **ASBL ou SNC**, d'autres sources (hub.brussels, Acerta, citant la loi du 25 avril 2014) disent **ASBL ou GIE** ; un minimum de **19 h/semaine** pour le contrat du travailleur du groupement est aussi cité par des sources secondaires — à confirmer auprès du SPF Emploi.
+- [x] ~~La liste exacte des diplômes exigés par l'ONE (art. 25 de l'arrêté du 02/05/2019) — à confirmer sur le texte officiel ou auprès de l'ONE.~~ **Résolu au lot 8** : liste exacte recopiée du texte officiel coordonné au 15/10/2024 — voir `recherche/dossier-remplacante.md`, section 1, et section 4 ci-dessus.
+- [x] ~~La forme juridique du groupement d'employeurs : la page du SPF Emploi dit **ASBL ou SNC**, d'autres sources (hub.brussels, Acerta, citant la loi du 25 avril 2014) disent **ASBL ou GIE** ; un minimum de **19 h/semaine** pour le contrat du travailleur du groupement est aussi cité par des sources secondaires — à confirmer auprès du SPF Emploi.~~ **Résolu au lot 8** : **ASBL ou SNC** (loi du 5 novembre 2023, M.B. 23/11/2023 — le GIE n'existe plus) ; **19 h/semaine minimum confirmé** (art. 188 al. 3, loi du 12/08/2000 ; SPF Emploi). Détail dans `recherche/groupement-employeurs.md`, sections 1 et 2.
 - [ ] Le vrai prix d'une remplaçante via une agence d'intérim en crèche — demander **2 ou 3 devis écrits** à des agences agréées en Wallonie.
 - [ ] Si une aide publique peut prendre en charge une partie du coût d'un remplacement (APE, aide à l'embauche 2023, aide exceptionnelle de 5,7 M€ citée dans ANALYSE.md) — à confirmer auprès du SPW / de l'ONE.
 - [ ] La durée maximale du contrat de remplacement (2 ans) et ses conditions exactes — à confirmer sur la page officielle du SPF Emploi.
-- [ ] **Frais et délai de l'enregistrement** comme agence de placement : aucun frais ni délai n'est mentionné dans les sources officielles consultées — demander au **SPW Emploi, Direction de l'Emploi et des Permis de travail** avant de déposer la demande.
-- [ ] La **liste exacte des pièces** à joindre à la demande d'enregistrement (le formulaire n'en liste aucune, mais cela peut dépendre du service demandé) — demander au SPW Emploi.
+- [ ] **Frais et délai de l'enregistrement** comme agence de placement : aucun frais ni délai n'est mentionné dans les sources officielles consultées — demander au **SPW Emploi, Direction de l'Emploi et des Permis de travail** avant de déposer la demande. Questions prêtes dans `entretiens/questions-spw.md` (lot 8, questions 7 et 8). Au lot 8, l'arrêté d'exécution du 10/12/2009 ne prévoit aucune redevance : l'enregistrement semble gratuit ⚠️, à confirmer.
+- [ ] La **liste exacte des pièces** à joindre à la demande d'enregistrement (le formulaire n'en liste aucune, mais cela peut dépendre du service demandé) — demander au SPW Emploi. Questions prêtes dans `entretiens/questions-spw.md` (lot 8, questions 10 à 14).
 - [ ] Les **flexi-jobs** : y a-t-il une CCT de la CP 332 ou une limite proportionnelle pour la CP 332 ? Voir `recherche/flexi-jobs.md`, section 9.
 
 ---
