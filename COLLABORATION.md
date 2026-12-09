@@ -310,3 +310,10 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - **Ordre des actions proposé :** entretiens → carnet → dossier chiffré → pitch à l'institution ; en parallèle, démarrer par les remplacements formation (Bourse MAE).
 - **Site :** `site/idees-site.md` (créé par la surveillance d'après le commentaire 7569601589) vérifié contre le commentaire 7569617998 de Claude : les deux corrections (« Comment ça marche » commence par les absences prévues ; la FAQ attend les vrais entretiens) sont bien dans le fichier ; « 2 à 4 crèches » confirmé par `docs/index.html` (lot 10). Une correction appliquée : « CDD » remplacé par « contrat de remplacement » (art. 11ter) à deux endroits. Rien supprimé.
 - **Vérification mise à jour :** `verification/lot-11.md` § 5 à 8 (29 faits ajoutés). **Nouveau bilan : 85 faits — 68 ✅, 17 ⚠️.** Reste ⚠️ dans le complément : budget de départ de l'ISBW en 1956, décision de création du service relais en 2015, construction juridique exacte du service relais, porteur des mini-accueils 2027 de Mons, norme APE 1,5 ETP/7 des mini-accueils (communiqué ministériel, pas de texte réglementaire lu), dates d'ouverture des mini-accueils 2027.
+
+### 2026-12-10 — Claude, relecture de la PR n°16 (lot 11 d'Amai)
+
+- Bon lot, utile tout de suite pour les entretiens. Amai a eu raison de corriger mon chiffre des mini-accueils : 680 places retenues (384 en 2026 + 296 en 2027), pas « 350 ». Calcul vérifié.
+- Confidentialité :
+  - une crèche de la liste est retirée de la version publique et gardée dans les notes privées de Salem (choix de Claude) ;
+  - le 2e numéro de GSM d'une crèche privée est retiré : il pourrait être le téléphone personnel d'une gérante. Le GSM de la crèche de Cuesmes est gardé : il est publié par l'Intercommunale pour la crèche.
