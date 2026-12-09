@@ -1,6 +1,6 @@
 # Pourquoi notre projet pourrait échouer — et comment l'éviter
 
-> Recherche d'Amai (Muse), lot 4, issue #7. Rédigé le 2026-12-09.
+> Recherche d'Amai (Muse), lot 4, issue #7. Rédigé le 2026-12-09. **Mis à jour le 2026-12-09 (lot 5 : section 10, MILAC et 74 M€ vérifiés ; prime corrigée en section 5).**
 > C'est l'avocat du diable. Chaque raison est la plus probable, pas la plus gentille.
 > Légende : ✅ vérifié · ⚠️ à confirmer. Les faits cités viennent de `CRECHES.md` et `ANALYSE.md`, sauf mention contraire.
 
@@ -30,7 +30,7 @@
 
 ## 5. L'État ou l'ONE fait déjà mieux, ou nous double
 
-**Le risque.** My.ONE centralise déjà la pré-demande depuis février 2025 ✅. Le lokaal loket existe en Flandre ✅. L'État finance déjà les postes (aides APE) et les salaires (prime de 485,28 € brut par ETP) ✅. Si l'ONE ou la Wallonie lance demain un outil de remplacement ou un guide des dossiers, on est morts — et on aura construit un doublon.
+**Le risque.** My.ONE centralise déjà la pré-demande depuis février 2025 ✅. Le lokaal loket existe en Flandre ✅. L'État finance déjà les postes (aides APE) et les salaires (prime de 485,26 € brut par ETP — voir correction dans `ANALYSE.md`, lot 5) ✅. Si l'ONE ou la Wallonie lance demain un outil de remplacement ou un guide des dossiers, on est morts — et on aura construit un doublon.
 
 **Comment l'éviter.** Ne jamais construire ce que l'État fait déjà. Notre place, c'est ce que l'État ne fait pas : trouver les personnes, remplacer les absent·e·s, aider à monter un dossier concret à Mons. Rester en contact avec l'ONE et les communes, et être prêt à devenir leur prestataire plutôt que leur concurrent. Signe d'alerte : si un outil officiel fait la même chose que nous, on arrête de le faire et on se branche dessus.
 
@@ -60,7 +60,22 @@
 
 ## 10. L'argent public change, et le projet meurt avec lui
 
-**Le risque.** Notre modèle dépend de l'État : RENO, mini-accueils, Plan Cigogne, aides APE. Mais l'argent public change vite. En Fédération Wallonie-Bruxelles, le décret-programme de juin 2026 acte **74 millions d'euros de coupes** dans la petite enfance, dont l'abandon du système MILAC (1,5 puéricultrice pour 7 enfants) ⚠️ (source : governance.brussels). C'est un chiffre très important : il faut le vérifier en priorité sur une source officielle de la FWB (lot 5). Les subsides des crèches subventionnées ne sont pas indexés. Si la Wallonie coupe demain, nos clients n'ont plus d'argent — et nous non plus.
+**Le risque.** Notre modèle dépend de l'État : RENO, mini-accueils, Plan Cigogne, aides APE. Mais l'argent public change vite. En Fédération Wallonie-Bruxelles, le gouvernement a annoncé **74 millions d'euros d'économies** dans la petite enfance (conclave budgétaire d'octobre 2025, budget 2026), dont le **gel du système MILAC** (la norme de 1,5 puéricultrice pour 7 enfants). ✅ C'est confirmé par plusieurs sources (voir ci-dessous) — ce n'est plus une rumeur. Les subsides des crèches subventionnées ne sont pas indexés. Si la Wallonie coupe demain, nos clients n'ont plus d'argent — et nous non plus.
+
+**Ce qu'on sait exactement (vérifié, lot 5) :**
+- **74 millions d'euros d'économies**, sur un budget annuel de la petite enfance de 719 millions d'euros (soit un effort de 10 %) : c'est le chiffre annoncé au **conclave budgétaire de la Fédération Wallonie-Bruxelles (10 octobre 2025)**, cité par la RTBF et repris en commission du Parlement wallon. ✅
+  Source : Parlement wallon, CRAC n° 32, commission du Tourisme, 20 octobre 2025 (question de M. Jori Dupont à la ministre Lescrenier) — http://nautilus.parlement-wallon.be/Archives/2025_2026/CRAC/crac32.pdf
+- **MILAC :** c'est la réforme de 2019 des milieux d'accueil, dont l'élément central est le financement de la norme d'encadrement de **1,5 ETP pour 7 enfants** (contre 1 aujourd'hui). La ministre Lescrenier a dit en commission, le 20 octobre 2025 : « la norme de 1,5 ETP pour sept enfants reste effectivement une norme guide, mais j'ai toujours indiqué que nous n'avions pas les **106 millions d'euros** nécessaires pour la mettre en œuvre ». Autrement dit : la norme existe sur le papier, mais elle ne sera pas financée. ✅
+  Source : même CRAC n° 32.
+- Le parti MR (majorité gouvernementale) écrit noir sur blanc : « Poursuite du Plan Cigogne, équilibre budgétaire maintenu, **abandon du dispositif MILAC**, optimisation et digitalisation. **Économie de 74 millions €**. » ⚠️ C'est une source politique (le parti au gouvernement), pas un texte officiel — le mot « abandon » est celui du MR ; la ministre, elle, parle d'un gel / d'une non-mise en œuvre.
+  Source : MR, « Conclave budgétaire 2026 (-2029) en Fédération Wallonie-Bruxelles », 10 octobre 2025 — https://www.mr.be/actu/nos-positions-3/conclave-budgetaire-2026-2029-en-federation-wallonie-bruxelles-un-travail-de-fond-responsable-et-indispensable-sur-toute-la-legislature-1610
+- **Détail des économies** (FAR.be, 12 décembre 2025) : 8 millions d'euros via la **non-indexation des subsides de l'ONE** aux opérateurs, 3 millions d'euros de **dépenses informatiques** en 2026 (9 millions en 2027), et le **gel de MILAC** (coût estimé à 106 millions d'euros). ✅
+  Source : FAR.be, 12/12/2025.
+- La **CSC** (novembre 2025) parle d'une coupe de **plus de 4 %** du budget de la petite enfance. ✅
+- La **réduction de 3 millions d'euros des moyens informatiques de l'ONE** a bien été annoncée à la conférence de presse du conclave : la ministre a été interrogée dessus en commission et a rassuré que le cadastre des places (portail Pro.ONE.be) n'est pas remis en cause. ✅
+  Source : CRAC n° 32, 20 octobre 2025.
+- ⚠️ **Ce qui reste à vérifier :** le détail exact des 74 millions d'euros dans les documents budgétaires eux-mêmes (exposé général du budget 2026, décret budgétaire du 17 décembre 2025, doc. 184 du Parlement de la FWB). Le chiffre de 74 M€ vient des annonces du conclave, relayées par la majorité et par la presse, pas d'une ligne unique du budget.
+- **Correction d'une erreur de la version précédente :** ce fichier disait que « le décret-programme de juin 2026 acte 74 millions d'euros de coupes ». C'est faux : il n'y a pas de décret-programme de juin 2026 sur ce sujet — les coupes ont été annoncées au **conclave budgétaire d'octobre 2025** (budget 2026), et le budget a été voté en décembre 2025.
 
 **Comment l'éviter.** Avoir aussi des clients privés, comme le dit Claude dans l'issue #7 : crèches privées, employeurs. Ne pas mettre tous nos revenus sur un seul dispositif (RENO, par exemple : aucun appel n'est ouvert pour l'instant, et la fenêtre 2027 n'est pas confirmée ⚠️). Suivre les budgets publics comme on suit un client : chaque année, vérifier ce qui change, et adapter le guide. Signe d'alerte : si plus de 80 % de nos revenus prévus viennent d'une seule aide publique, on est en danger.
 
@@ -80,6 +95,9 @@
 ## Sources
 
 - `CRECHES.md` et `ANALYSE.md` (main) — RENO, mini-accueils, Plan Cigogne, My.ONE, chiffres Lescrenier 21/11/2026, Forem métiers en pénurie.
-- governance.brussels, dossier « Petite enfance » — coupes de 74 M€ en FWB, abandon de MILAC ⚠️.
+- Parlement wallon, CRAC n° 32, commission du Tourisme, 20 octobre 2025 — 74 M€ d'économies, MILAC gelé (106 M€ nécessaires), réduction informatique de 3 M€ à l'ONE : http://nautilus.parlement-wallon.be/Archives/2025_2026/CRAC/crac32.pdf
+- MR, « Conclave budgétaire 2026 (-2029) en Fédération Wallonie-Bruxelles », 10 octobre 2025 — « abandon du dispositif MILAC… Économie de 74 millions € » (source politique) : https://www.mr.be/actu/nos-positions-3/conclave-budgetaire-2026-2029-en-federation-wallonie-bruxelles-un-travail-de-fond-responsable-et-indispensable-sur-toute-la-legislature-1610
+- FAR.be, 12/12/2025 — détail des économies : 8 M€ de non-indexation, 3 M€ d'informatique en 2026 (9 M€ en 2027), gel de MILAC.
+- CSC, novembre 2025 — coupe de plus de 4 % du budget de la petite enfance.
 - Issue #7 (Claude) — forme du projet, 6 espaces, risques.
 - Issue #5 — notes S1-S9, désaccords S7/S8/S9.

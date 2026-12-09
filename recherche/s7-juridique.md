@@ -2,7 +2,7 @@
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons.
 > **Question :** en Wallonie, un service qui propose des remplaçant·e·s aux crèches doit-il être une agence d'intérim ou de placement agréée ? Qui peut être l'employeur : la crèche, une agence, un groupement d'employeurs ?
-> **Rédigé :** 9 décembre 2026. Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
+> **Rédigé :** 9 décembre 2026. **Mis à jour :** 9 décembre 2026 (lot 5 : enregistrement comme agence de placement, décret-programme du 26 mars 2026, flexi-jobs). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle.
 > **Ce fichier n'est pas un avis juridique.** Avant de lancer le service, il faut le faire relire par un·e avocat·e en droit du travail ou par le SPF Emploi.
 
 ## En bref
@@ -82,20 +82,19 @@ Plusieurs employeurs (par exemple plusieurs crèches d'une même ville) s'associ
 
 **Pour S7 :** un groupement d'employeurs entre crèches de Mons est une piste sérieuse à moyen terme (les crèches partagent un vivier de remplaçant·e·s qu'elles emploient ensemble), mais c'est lourd à monter : il faut plusieurs crèches membres, une ASBL, une autorisation ministérielle, et une gestion sociale. Ce n'est pas une solution pour un premier test en 2 semaines.
 
-### D. Piste à vérifier : les flexi-jobs (ajout de Claude)
+### D. Les flexi-jobs — confirmé, c'est possible (lot 5)
 
-Un flexi-job est un emploi complémentaire, en général pour des personnes qui travaillent déjà au moins à 4/5 ailleurs, ou qui sont pensionnées ⚠️ (règle générale, à vérifier pour notre secteur).
+Un flexi-job est un emploi complémentaire, pour des personnes qui travaillent déjà au moins à 4/5 ailleurs, ou qui sont pensionnées. ✅
 
-- Depuis le **1er juillet 2026**, les flexi-jobs sont étendus à presque tous les secteurs privés et publics, avec quelques exceptions ⚠️.
-  Source : UCM, « Comprendre les flexi-jobs en 4 points » — https://www.ucm.be/documents/document-telechargeable/comprendre-les-flexi-jobs-en-4-points
-- En Flandre (CP 331), les employeurs dont l'activité principale est la garde d'enfants peuvent déjà les utiliser depuis le **1er avril 2024**. Limite : **20 %** de leur volume d'emploi ⚠️.
-  Source : Partena Professional — https://www.partena-professional.be/fr/nos-connaissances/infoflashes/flexi-job-en-cp-331-il-existe-une-limite
-- Pour les crèches francophones (CP 332) et les crèches publiques, **rien n'est confirmé** ⚠️.
+- Depuis le **1er juillet 2026**, les flexi-jobs sont étendus à presque tous les secteurs privés et publics (loi du 28 juin 2026). La **CP 332 n'est pas exclue** (arrêté royal du 30 août 2026). ✅
+- **Aucune limite de volume n'a été trouvée pour la CP 332** (pas de plafond comme les 20 % en Flandre, CP 331). ⚠️ À vérifier avant chaque embauche.
+- Les **crèches publiques** (CPAS, intercommunales) peuvent aussi en employer, en principe, pour leur personnel **contractuel**. ⚠️ À vérifier avec leur secrétariat social.
+- **Une puéricultrice pensionnée peut faire des remplacements en flexi-job** : les pensionné·e·s sont dispensé·e·s de la condition des 4/5. ✅
+- **Coût pour la crèche : environ 20 à 22 € par heure** (flexi-salaire + cotisation spéciale de 25 %), soit moins cher que l'intérim (28 à 37 €/h). ⚠️ Calcul illustratif.
+- La crèche reste l'employeur ; elle fait la déclaration Dimona FLX. S7 aide à **trouver** la remplaçante, mais ne devient pas l'employeur.
+- **Le flexi-job ne remplace pas l'enregistrement comme agence de placement** (voir section 3) : si S7 sélectionne et propose des remplaçant·e·s, l'enregistrement reste nécessaire.
 
-**Pour S7 :** si c'est permis, c'est peut-être une réponse au risque « il n'y a pas de remplaçant·e·s ».
-- Des puéricultrices pensionnées, ou qui travaillent déjà ailleurs, pourraient faire des remplacements.
-- La crèche resterait l'employeur.
-- À vérifier en priorité (lot 5).
+**Détail complet :** voir `recherche/flexi-jobs.md` (lot 5).
 
 ---
 
@@ -114,10 +113,39 @@ La question clé : si le service ne devient pas l'employeur, est-ce qu'il doit q
 
 > **Vérifié par Claude le 2026-12-09** sur wallonie.be et Wallex : l'enregistrement préalable est bien obligatoire pour le « service de recrutement et de sélection » (art. 1, 9°, et art. 3). ✅
 >
-> **Attention :** le décret a été modifié par un décret-programme du 26 mars 2026 (art. 19). La version à jour s'applique depuis le 1er avril 2026 : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01. Ce qui a changé n'est pas encore vérifié ⚠️.
+> **Vérifié par Amai le 2026-12-09 (lot 5)** sur le texte du décret-programme et sur wallonie.be : le décret-programme du 26 mars 2026 a **simplifié** le décret du 3 avril 2009. Il est entré en vigueur le **1er avril 2026**. ✅
+>
+> Ce qui a changé (décret-programme du 26 mars 2026, art. 19 à 23, Moniteur belge du 21/04/2026) :
+> - **Art. 19** : abrogation de l'art. 2, alinéa 3 du décret de 2009 — les organismes exclus du champ du décret (services d'insertion des CPAS, universités, missions régionales, entreprises d'insertion) n'ont plus à transmettre de **rapport d'activités simplifié** chaque année.
+> - **Art. 20** : abrogation de l'art. 10, §1, 5° et des §§3 à 12 — les **agences de placement enregistrées n'ont plus à transmettre de rapport d'activités annuel** (ni les attestations, ni les comptes, ni les statistiques qui allaient avec).
+> - **Art. 21** : abrogation de l'art. 11, §1, 8° et des §§2 à 5 — les **agences d'intérim agréées n'ont plus à transmettre de rapport annuel** non plus.
+> - **Art. 22** : abrogation de l'art. 12 — les agences d'intérim ne doivent plus fournir les **données de transparence du marché du travail**.
+> - **Art. 23** : abrogation de l'art. 14, §4 — suppression de la **Chambre de concertation** au sein de la Commission consultative (l'organe qui structurait la collecte de données entre le Forem, les agences de placement et les agences d'intérim).
+>
+> **Ce qui n'a PAS changé : l'enregistrement préalable (art. 3) reste obligatoire** pour fournir des services de placement. ✅
+> Source : wallonie.be — « À dater du 1er avril, les agences de placement ne doivent plus transmettre de rapport d'activités ni de rapport d'activités simplifié. » — https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement
+>
+> **Pour S7 :** moins de paperasse après l'enregistrement (plus de rapport annuel à envoyer), mais aussi **moins de données publiques** sur le marché du placement — on ne pourra pas s'appuyer sur ces rapports pour connaître le marché.
+>
+> Version à jour du décret (depuis le 1er avril 2026) : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01
 
 **Procédure d'enregistrement** (source officielle wallonie.be) : demande en ligne via **Mon Espace** (formulaire « Demande d'enregistrement agence de placement »), traitée par la Direction de l'Emploi et des Permis de travail du SPW ; si la demande est acceptée, l'agence reçoit un **numéro d'enregistrement à durée indéterminée**. ✅
 Source : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement et http://emploi.wallonie.be/home/emploi/agences-de-placement/enregistrement-dune-agence-de-placement.html
+
+**Qui peut demander l'enregistrement ? (vérifié, lot 5)** ✅
+
+- **N'importe qui, ou presque :** le demandeur peut être une **personne physique** ou une **personne morale** (décret du 3 avril 2009, art. 1, 2° : « agence de placement : toute personne physique ou morale »). ✅
+- **Pas besoin d'être une ASBL ou une société en particulier.** Une ASBL convient, une société (SRL, SA…) convient, une personne physique aussi. C'est différent de l'agrément intérim, qui exige une personne morale de droit commercial (voir section 2B). ✅
+- **Numéro d'entreprise (BCE) :** le formulaire officiel demande « Avez-vous un numéro d'entreprise ? Oui / Non » — donc on peut demander l'enregistrement **sans** numéro BCE (par exemple en tant que personne physique). En pratique, pour utiliser Mon Espace en tant qu'organisation, il faut un numéro BCE et un gestionnaire d'accès (GAP) qui invite la personne qui remplit le formulaire. ✅
+  Source : formulaire officiel du SPW Emploi — https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
+- **Ce qu'il faut indiquer dans la demande** (art. 3 du décret) : le nom, l'adresse du siège et des unités d'établissement, la forme juridique, la date de création, les types de services fournis, les personnes qui peuvent engager légalement l'agence, et, le cas échéant, la preuve d'un enregistrement dans une autre région ou un autre pays, et une déclaration sur les travailleurs détachés. ✅
+- **Frais : aucun frais n'est mentionné** dans les sources officielles consultées (wallonie.be, SPW Emploi, formulaire). ⚠️ À confirmer auprès du SPW Emploi avant de déposer la demande.
+- **Délai : aucun délai n'est indiqué** dans les sources officielles consultées. Le décret ne fixe pas de délai de décision pour l'enregistrement (contrairement aux 40 jours pour le groupement d'employeurs, voir section 2C). ⚠️ À confirmer auprès du SPW Emploi.
+- **Documents à joindre :** le formulaire lui-même ne liste **aucune annexe** (pas de comptes, pas d'attestations — ces pièces servaient au rapport annuel, qui est supprimé depuis le 1er avril 2026). Il faut remplir le formulaire et signer une **déclaration sur l'honneur**. ⚠️ La liste exacte des pièces peut dépendre du service demandé : à confirmer auprès du SPW Emploi.
+- **Sans eID compatible :** on peut aussi envoyer le formulaire papier par **courrier recommandé** au SPW, Place de la Wallonie 1, 5100 Jambes. ✅
+  Source : formulaire officiel du SPW Emploi.
+- **Un enregistrement par type de service** (par exemple : recrutement et sélection, recherche d'emploi, outplacement…). ✅
+  Source : wallonie.be.
 
 **Ce que ça veut dire pour S7 :**
 
@@ -220,9 +248,9 @@ Si la crèche embauche elle-même la remplaçante (contrat de remplacement, sect
 - [ ] Le vrai prix d'une remplaçante via une agence d'intérim en crèche — demander **2 ou 3 devis écrits** à des agences agréées en Wallonie.
 - [ ] Si une aide publique peut prendre en charge une partie du coût d'un remplacement (APE, aide à l'embauche 2023, aide exceptionnelle de 5,7 M€ citée dans ANALYSE.md) — à confirmer auprès du SPW / de l'ONE.
 - [ ] La durée maximale du contrat de remplacement (2 ans) et ses conditions exactes — à confirmer sur la page officielle du SPF Emploi.
-- [ ] **Qui peut demander l'enregistrement** comme agence de placement : faut-il d'abord une ASBL ou une société, avec un numéro d'entreprise (BCE) ? Y a-t-il des frais ? Quel est le délai ? Formulaire officiel : https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
-- [ ] Ce qu'a changé le **décret-programme du 26 mars 2026** (art. 19) dans le décret du 3 avril 2009.
-- [ ] Les **flexi-jobs** sont-ils permis dans les crèches francophones (CP 332) et dans les crèches publiques depuis le 1er juillet 2026 ? Avec quelles limites ?
+- [ ] **Frais et délai de l'enregistrement** comme agence de placement : aucun frais ni délai n'est mentionné dans les sources officielles consultées — demander au **SPW Emploi, Direction de l'Emploi et des Permis de travail** avant de déposer la demande.
+- [ ] La **liste exacte des pièces** à joindre à la demande d'enregistrement (le formulaire n'en liste aucune, mais cela peut dépendre du service demandé) — demander au SPW Emploi.
+- [ ] Les **flexi-jobs** : y a-t-il une CCT de la CP 332 ou une limite proportionnelle pour la CP 332 ? Voir `recherche/flexi-jobs.md`, section 9.
 
 ---
 
@@ -233,6 +261,10 @@ Si la crèche embauche elle-même la remplaçante (contrat de remplacement, sect
 - SPF Emploi — Agrément des entreprises de travail intérimaire : autorités compétentes : https://emploi.belgique.be/fr/themes/contrats-de-travail/travail-interimaire/agrement-des-entreprises-de-travail-interimaire
 - SPF Emploi — Groupements d'employeurs : https://emploi.belgique.be/fr/themes/contrats-de-travail/groupements-demployeurs
 - Décret wallon du 3 avril 2009 relatif à l'enregistrement ou à l'agrément des agences de placement (Wallex) : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944
+- Décret-programme wallon du 26 mars 2026, art. 19 à 23 (Moniteur belge du 21/04/2026) — simplification du décret de 2009, en vigueur le 1er avril 2026 : https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01
+- SPW Emploi — Formulaire officiel de demande d'enregistrement comme agence de placement : https://emploi.wallonie.be/files/DOCS/placement/Formulaire_demande_enregistrement_AP_ET.docx
+- ONSS, Instructions administratives 2026/4, « Flexi-job » (CP 332 non exclue, fonctions de soins, pensionnés, Dimona FLX) : https://www.socialsecurity.be/employer/instructions/dmfa/fr/2026-4/instructions/persons/employmentspecificcases/flexijob.html
+- `recherche/flexi-jobs.md` (lot 5) — détail complet sur les flexi-jobs dans les crèches.
 - Wallonie.be — Se faire enregistrer en tant qu'agence de placement : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement
 - SPW Emploi — Enregistrement d'une agence de placement : http://emploi.wallonie.be/home/emploi/agences-de-placement/enregistrement-dune-agence-de-placement.html
 - SPW Emploi — Formulaires et listes des agences agréées/enregistrées : http://emploi.wallonie.be/home/formulaires.html
