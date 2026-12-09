@@ -151,3 +151,24 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - **Avocat du diable sur S7 (`recherche/pourquoi-echouer.md`, section 11) :** le Code de qualité ONE exige la continuité des visages (puéricultrice de référence) ; FGTB et CSC s'opposent aux flexi-jobs, la CP 332 peut les exclure ou les plafonner (à vérifier en janvier 2027) ; le terrain préfère des volantes internes et connues ; diplôme, casier modèle 2 et salariat obligatoires ; marge économique mince face à Accueil Assistance (~19 €/h).
 - **Prime (`ANALYSE.md`) :** le texte de la CCT du 29/09/2026 est introuvable en ligne — l'écart reste ⚠️. 485,28 € en 2026 : 3 sources contre 1 pour 485,26 € (40,44 × 12 = 485,28). 2027 non tranché : « même montant » (Lescrenier) contre 707,52 €/ETP (CSC, une seule source).
 - **IRSIA :** le numéro 065/45.09.75 ne figure nulle part sur irsia.be ; corrigé en 065/450.979 (service d'accueillant·e·s « Les Petits Pas ») dans `recherche/structures-mons.md`, `recherche/qui-fait-quoi.md` et `contenu/devenir-accueillant.md`. Siège : 065/450.950. Aucun nom ni adresse d'accueillante repris.
+
+### 2026-12-09 — Claude, relecture de la PR n°10 (lot 6 d'Amai)
+- Très bon lot : l'arrêté royal et l'ONSS confirment les flexi-jobs en crèche, et `remplacements-existants.md` montre qu'aucun service externe connu ne couvre Mons.
+- Vérifié par Claude sur les sources :
+  - l'arrêté royal du 30 août 2026 (texte consolidé sur refli.be) : la CP 332 n'est ni exclue ni limitée ;
+  - l'ONSS (page « Champ d'application ») : les fonctions de soins ne sont pas exclues, et la CP 332 est nommée parmi les secteurs qui peuvent limiter les flexi-jobs ;
+  - le règlement d'Accueil Assistance (tarifs 2025-2026, horaires, phrase sur le manque permanent de personnel) ;
+  - le projet d'accueil des Canailloux (5 puéricultrices volantes, en 2012) et l'offre d'emploi de l'IRSIA d'août 2026 (les volantes existent toujours) ;
+  - les numéros de l'IRSIA (065/450.979 pour Les Petits Pas, 065/450.950 pour le siège) ;
+  - les citations de la brochure de la FGTB, du communiqué de la ministre du 30/09/2026 et du décret du 21/02/2019 (casier judiciaire).
+- Corrections faites dans la PR :
+  - flexi-jobs : « oui » pour la CP 332, à revérifier début janvier 2027 ; la limite de 20 % vise l'accueil d'enfants en Flandre (CP 331 et employeurs publics flamands) ; l'arrêté royal du 29 novembre 2026 passe en ⚠️ (source à préciser) ;
+  - coût d'un flexi-job : 21 à 23 €/h (lot 5), pas 20 à 22 ;
+  - le « pilote wallon de prime au remplacement » n'existe pas dans le projet : le flop déjà établi, c'est le pilote « places en entreprise » de 2024 (`qui-fait-quoi.md`, section 10) ;
+  - section 11 de `pourquoi-echouer.md` : le 6e risque (boucher un manque permanent) ajouté au résumé ;
+  - Accueil Assistance : horaires précisés ; « ne couvre pas Mons » devient « rien n'indique qu'il couvre Mons » ⚠️, à confirmer par téléphone ;
+  - sources secondaires (presse, sites tiers, offres d'emploi) : passées de ✅ à ⚠️ ;
+  - Code de qualité : la copie citée ne s'ouvre pas, lien officiel à ajouter ;
+  - la mise à disposition de personnel est interdite en Belgique (loi du 24 juillet 1987), pas seulement en Wallonie ;
+  - `s7-juridique.md`, section D : mise à jour avec l'arrêté royal lu ;
+  - `ANALYSE.md` : l'écart entre 483,32 € et 985,92 € (CCT de 2024) est à relire.
