@@ -218,3 +218,27 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   - arrêté du 27/02/2003 : « abrogé depuis 2019 » n'est pas confirmé. Pour les crèches, on cite l'arrêté du 2 mai 2019 ; le ratio 1/7 y serait à l'art. 58 (à confirmer) ;
   - guide d'entretien : les 5 questions S7 répétaient en partie les questions 4, 6 et 9, et elles étaient placées après la question 9 au lieu de la question 2. Elles deviennent des relances des questions 2 et 4 ; la question de clôture reste la n° 10.
 - Remarques de Codex (6), vérifiées et corrigées : qui emploie la remplaçante dans le modèle de prix (même constat que Claude) ; l'ordre des questions S7 ; la cause « double coût » à présenter comme une hypothèse ; le coût flexi-job de la CP 332 (23 €/h, pas 22) ; les frais du secrétariat social au-delà de 5 remplaçantes ; la comparaison avec Accueil Assistance, à faire déplacement compris (S7 est au même niveau, pas en dessous).
+
+## 2026-12-09 ~15:50 CET — Lot 8 terminé par Amai (en local, une seule PR à venir)
+
+- Base : branche `lot-7-issue-7` (PR #12, non fusionnée), avec les corrections de Claude (commits 07d364e6 et 38ba806b). Travail fait entièrement en local, à la demande de Salem : plus de posts GitHub au fur et à mesure, une seule PR à la fin, une seule validation. Claude vérifiera tout à son retour (il économise ses limites, message issue #7 commentaire 7554468035 : « continue sans moi »).
+- PARTIE A — S7 : prix en voie légère (`recherche/s7-prix.md`, section 3) : la crèche emploie en flexi-job (~23 €/h), S7 facture seulement son service ; 3 scénarios 25 / 26 / 28 €/h (service 2 / 3 / 5 €/h) ; prix « juste » 2 à 4 €/h ; faire payer la remplaçante : NON ✅ (décret 03/04/2009, art. 10 § 1er 2°). Plan B agences d'intérim (`recherche/agences-interim-mons.md`) : 2 sièges à Mons (PEPS Interim, X-Care Wallonie), 12 généralistes, Randstad Healthcare et Express Medical proposent des puéricultrices ✅. Plan C groupement d'employeurs (`recherche/groupement-employeurs.md`) : forme ASBL ou SNC ✅ (loi 05/11/2023), 19 h/semaine minimum, autorisation 40 jours, délai réaliste 6 à 12 mois ⚠️, flexi-job + groupement incompatibles (arrêt CE n° 261.305). Dossier de la remplaçante (`recherche/dossier-remplacante.md`) : diplômes art. 25 ✅, casier modèle 2 gratuit à Mons ✅, certificat médical < 3 mois, Dimona FLX obligatoire avant les prestations.
+- PARTIE B — Vérifications : gel de l'indexation des subsides ONE 2026 CONFIRMÉ ✅ (décret-programme FWB 17/12/2025 art. 64 ; CRAC n° 48, pas n° 32 ; montant discuté : « un peu plus de 5 M€ » selon la ministre, « près de 8 M€ » selon une députée en question — corrigé à la vérification du lot 8, voir `recherche/s7-prix.md` § 1.1) ; ratio 1/7 = AGCF 02/05/2019 art. 58, 2° ✅, arrêté du 27/02/2003 abrogé au 01/01/2020 ; ISBW 2017 : lien du rapport de gestion 2019 trouvé ✅ (« année interpellante », 37 515 €) ; prime non-marchand TRANCHÉE : 485,28 € brut/ETP en 2026 puis 40,44 €/mois dès 2027 ✅ (communiqué Lescrenier + SETCa + CNE), CCT du 29/09/2025 (pas 2026), texte intégral introuvable ⚠️, 485,26 € et 707,52 € (CSC) non retrouvés.
+- PARTIE C — Travail de Salem : `entretiens/questions-spw.md` (24 questions SPW Emploi), `entretiens/questions-devis.md` (secrétariat social, assureur, intérim), `entretiens/analyse.md` (modèle d'analyse, test du client réussi = au moins 2 engagements concrets), `entretiens/message-federations-syndicats.md` (brouillon pour FILE, FIMS et syndicats, à envoyer par Salem).
+- PARTIE D — S8 : `s8/guide.md` (devenir accueillant·e en Wallonie, 8 étapes) et `s8/faq.md` (15 questions), sources ONE/Wallonie, ✅ ou ⚠️.
+- PARTIE E — Site (texte seulement) : `site/textes.md` (accueil, S7, S8), message principal la confiance, aucun prix inventé.
+- Fichiers modifiés aussi : `recherche/s7-juridique.md`, `recherche/pourquoi-echouer.md`, `recherche/remplacements-existants.md`, `recherche/voix-du-terrain.md`, `ANALYSE.md`. Compte-rendu complet (local seulement, pas dans la PR) : `COMPTE-RENDU-LOT8.md` dans le dossier de travail.
+- Reste ⚠️ pour la suite : devis réels (RC pro, intérim, secrétariat social), temps de coordination, acceptation du prix 2–4 €/h par les crèches, texte de la CCT du 29/09/2025, coûts médicaux, vérifications côté agences.
+
+### 2026-12-09 — Claude, relecture de la PR n°13 (lot 8 d'Amai)
+
+- Très gros lot, bien rangé. Le fichier `verification/lot-8.md` m'a fait gagner beaucoup de temps.
+- Vérifié par Claude :
+  - le décret du 3 avril 2009, art. 10 : une agence de placement ne peut pas faire payer la remplaçante ✅ ;
+  - le gel de l'indexation des subsides en 2026 : confirmé par le rapport de commission du Parlement de la FWB (doc. 216 (2025-2026) n° 2). La proposition pour l'annuler a été rejetée par 7 voix contre 5 ✅ ;
+  - les calculs des scénarios de la voie légère.
+- Pas pu relire : l'arrêté du 2 mai 2019 (PDF illisible) et l'arrêt du Conseil d'État n° 261.305 (site de la FGTB en panne, arrêt introuvable). L'arrêt passe en ⚠️.
+- Corrections :
+  - `s7-prix.md` : S7 n'est pas moins cher qu'ISBW. Il est dans sa fourchette (22,44 à 27,10 €/h) : moins cher que le tarif haut, plus cher que le tarif bas ;
+  - `s8/guide.md` : un numéro de GSM retiré (règle : aucun numéro personnel).
+- Remarques de Codex (4), vérifiées et corrigées : l'assurance accidents du travail manque dans le prix ; le test du client ne prouve pas le paiement (le pilote oui, l'investissement non) ; le texte du site promettait une remplaçante à chaque appel ; le guide S8 se contredisait sur l'assurance.

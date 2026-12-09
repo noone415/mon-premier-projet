@@ -1,6 +1,6 @@
 # La voix du terrain : ce que disent puéricultrices, accueillant·e·s, directions et parents
 
-> Recherche d'Amai (Muse), lot 4, issue #7. Rédigé le 2026-12-09.
+> Recherche d'Amai (Muse), lot 4, issue #7. Rédigé le 2026-12-09. **Mis à jour le 2026-12-09 (lot 8 : ratio précisé — AGCF du 02/05/2019, art. 58, 2°).**
 > **Aucun nom, aucune donnée personnelle.** Seulement des résumés de ce qui est dit publiquement (articles, témoignages, réseaux sociaux), avec la source.
 > Légende : ✅ source officielle ou fiable · ⚠️ presse, source secondaire, témoignage isolé — à ne pas généraliser.
 > Les citations entre guillemets sont des résumés fidèles, pas des citations mot à mot, sauf quand la source est citée.
@@ -18,7 +18,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 ## 1. Les puéricultrices : « à bout de souffle »
 
 ### Ce qu'elles disent
-- **Le ratio n'est pas toujours respecté.** Des parents ont rapporté des situations où le ratio légal de 7 enfants pour 1 puéricultrice n'est pas respecté. Conséquence : une prise en charge moins sûre, une qualité qui se dégrade, des équipes à bout de souffle ⚠️ (source : interpellation au conseil communal d'Ixelles, 2025, citant des parents et des travailleuses).
+- **Le ratio n'est pas toujours respecté.** Des parents ont rapporté des situations où le ratio légal de 7 enfants pour 1 puéricultrice n'est pas respecté (AGCF du 02/05/2019, art. 58, 2° : « Un(e) accueillant(e) pour 7 enfants simultanément présents » ✅ — lot 8). Conséquence : une prise en charge moins sûre, une qualité qui se dégrade, des équipes à bout de souffle ⚠️ (source : interpellation au conseil communal d'Ixelles, 2025, citant des parents et des travailleuses).
 - **Impossible de prendre des congés, faute de remplaçant·e·s.** Des travailleuses disent être épuisées, dans l'impossibilité de prendre des congés, faute de remplaçant·e·s disponibles. D'autres disent que, malgré un congé posé, elles sont recontactées par leur direction, pressées de revenir, car il n'y a pas assez de personnel pour assurer l'accueil le lendemain ⚠️ (même source).
 - **La spirale : surcharge, burn-out, absentéisme, encore moins de personnel, plus de surcharge.** C'est le mot du secteur, pas le nôtre ⚠️ (même source).
 - **Charge physique et nerveuse.** Porter les enfants, se baisser constamment, bruit et agitation, horaires décalés tôt le matin et tard le soir, responsabilité très élevée pour la sécurité des enfants ⚠️ (source : Trajektoire.be, guide du métier de puéricultrice, consulté le 2026-12-09).
@@ -69,7 +69,7 @@ Quatre voix, une même phrase : « on est à bout, et personne ne nous aide vrai
 ### Ce qu'ils disent
 - **20 à 25 listes d'attente.** Une mère dit être sur les listes d'attente de 20 à 25 crèches ⚠️ (source : vidéo Facebook, Les Engagés, janvier 2025 — post politique).
 - **Des places en 2028 seulement.** En Flandre, une famille raconte à la télévision qu'elle a cherché très tôt. Les premières places libres qu'on lui propose sont en 2028. En attendant, elle devra alterner entre 4 crèches différentes pendant 7 mois ⚠️ (source : VTM Nieuws, 22/10/2026 ; détails personnels retirés).
-- **33 % des parents n'ont pas trouvé de place** quand ils en avaient besoin ; **61 %** disent que c'est difficile ou très difficile ; **23 %** ont dû prendre un congé parental, réduire ou arrêter leur activité faute de place ⚠️ (source : Ligue des familles, juin 2025 — étude d'une association, pas une statistique officielle).
+- **33 % des parents n'ont pas trouvé de place** quand ils en avaient besoin ; **61 %** disent que c'est difficile ou très difficile ; **23 %** ont dû prendre un congé parental, réduire ou arrêter leur activité faute de place ⚠️ (source : Ligue des familles, étude de juin 2025 — sondage Dedicated 2024 auprès de 1 001 parents wallons et bruxellois ; étude d'une association, pas une statistique officielle, et uniquement la Wallonie et Bruxelles, pas toute la Belgique).
 - **« Certains parents feraient n'importe quoi pour obtenir une place »** — pleurer, menacer, offrir un pot-de-vin — c'est l'image que donne une analyse de Couples et Familles (2023) de la détresse des parents ⚠️ (source : Couples et Familles, « Crèches à la dérive et parents dissidents », 2023).
 - **Sans place, pas de travail.** À Mons, lors d'une consultation de l'ONE, un habitant a dit qu'il faut des places en crèche pour que les parents puissent travailler ⚠️ (source : ONE, Instagram, octobre 2025, vidéo « Parlons enfance » à Mons).
 - **Le coût.** Dans les commentaires de la même consultation, des parents demandent de « payer moins cher » la garde ⚠️ (même source).

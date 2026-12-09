@@ -2,7 +2,7 @@
 
 > **Projet :** crèches en Belgique — « créer des places », pilote Mons.
 > **Question :** avant de lancer S7 (« SOS Remplacement »), qui paie un remplacement aujourd'hui — et à quel prix S7 peut-il le vendre sans perdre d'argent ?
-> **Rédigé :** 9 décembre 2026 (lot 7, issue #7). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle. Chaque estimation est marquée « hypothèse ».
+> **Rédigé :** 9 décembre 2026 (lot 7, issue #7). **Mis à jour :** 9 décembre 2026 (lot 8 : nouvelle section 3, le prix de S7 dans la voie légère — la crèche emploie, S7 facture seulement son service). Français simple. Chaque fait a sa source officielle (✅) ou est marqué ⚠️ quand il n'est pas vérifié sur une source officielle. Chaque estimation est marquée « hypothèse ».
 > **Règle :** aucune donnée personnelle dans ce fichier.
 
 ## En bref
@@ -11,7 +11,7 @@
 - **Une seule exception, très étroite :** quand l'absence est due à une **formation qualifiante** reconnue au congé-éducation payé, le Fonds social MAE (CP 332) rembourse une partie du remplacement — maximum 35 €/h, plafonné à 120 h/an (180 h dans certains cas). Pas la maladie, qui est le cas principal de S7.
 - **Le prix de S7 dépend du volume.** Avec un coût flexi-job de 23 €/h (une débutante en CP 332, `flexi-jobs.md`, § 7) et des frais fixes de 225 €/mois (hypothèse, pour 5 remplaçantes au maximum), S7 coûte 28,63 €/h à 40 h/mois, 24,88 €/h à 120 h/mois et 23,94 €/h à 240 h/mois. À faible volume, S7 coûte un peu plus que l'intérim le moins cher (~28 €/h).
 - **La coordination payée rend le pilote impossible.** En pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée — sinon le prix explose. C'est le point à trancher avant de lancer S7.
-- **Qui emploie la remplaçante ?** Les chiffres de la section 2 décrivent un S7 employeur, ce qui demande un agrément d'agence d'intérim (`s7-juridique.md`). Dans la voie légère, la crèche emploie la remplaçante et S7 facture seulement son service : ce modèle reste à faire (note de Claude en tête de la section 2).
+- **Qui emploie la remplaçante ?** Les chiffres de la section 2 décrivent un S7 employeur, ce qui demande un agrément d'agence d'intérim (`s7-juridique.md`). Dans la voie légère, la crèche emploie la remplaçante et S7 facture seulement son service : ce modèle est fait au lot 8, section 3 ci-dessous. À 2 €/h de service, la crèche paie 25 €/h tout compris ; à 3 €/h, 26 €/h — moins cher qu'ISBW (~27,10 €/h) et qu'Accueil Assistance (~27,50 €/h). À 5 €/h, S7 perd son avantage prix.
 
 ---
 
@@ -23,9 +23,8 @@ Aucune aide publique trouvée qui paie directement la facture d'un remplacement 
 
 ⚠️ Aucune source officielle trouvée qui chiffre ce « double coût », ni qui dise quelle part des crèches remplace et quelle part ferme. À demander aux crèches en entretien, pas à inventer.
 
-Contexte ⚠️ (à confirmer) : les subsides de l'ONE seraient gelés en indexation en 2026 (le gouvernement de la FWB a décidé fin 2025 de geler l'indexation des subsides, alors que les rémunérations, elles, sont indexées — soit environ 2 % de perte pour les pouvoirs organisateurs). Les crèches subventionnées ont donc déjà un budget sous tension en 2026.
-Source : COSEGE, vademecum, fiche « Le subventionnement » — https://www.cosege.be/wp-content/uploads/2020/09/3.2-Le-subventionnement.pdf
-⚠️ Claude n'a pas pu lire ce PDF au lot 7, et son adresse date de 2020 : il faut une source officielle (budget de la FWB, ONE) avant de citer ce gel.
+Contexte ✅ (confirmé au lot 8 par des textes officiels) : **en 2026, les subsides de l'ONE ne sont pas indexés** — le décret-programme de la FWB du 17/12/2025, art. 64, prévoit que, pour l'année 2026, ne seront pas indexées les subventions prévues par ou en vertu de certaines dispositions, dont celles des crèches (AGCF du 02/05/2019, art. 97 § 3, 101, 104 § 2 et 113) ; l'AGCF du 17/07/2026 met le gel en œuvre (M.B. 12/08/2026, effet au 01/01/2026, art. 1er). Les rémunérations, elles, sont indexées — la ministre chiffre la non-indexation à **1,2 % des montants octroyés** (CRAC n° 48, p. 15) ; une députée en commission parlait d'un impact « de l'ordre de 2 % » des montants concernés (Parlement FWB, doc. 185 (2025-2026) n° 4). Les crèches subventionnées ont donc déjà un budget sous tension en 2026. **Le montant du gel est discuté :** la ministre Lescrenier le chiffre à « **un peu plus de 5 millions d'euros** » pour le secteur de l'accueil (CRAC n° 48, p. 15) ; « **près de 8 millions d'euros** » est le chiffre cité en question par une députée (CRAC n° 48, p. 10), repris par la presse syndicale (FAR.be, 12/12/2025 — source secondaire). Les 74 M€ d'économies annoncées pour la petite enfance viennent des annonces du conclave budgétaire d'octobre 2025 (MR, RTBF, FAR.be — sources secondaires ⚠️). Les 11 M€, qui couvriraient tout l'art. 64 (ATL, extrascolaire, écoles de devoirs…), n'ont été retrouvés dans **aucune source** ⚠️. Le gel ne vise formellement que 2026, sans garantie pour 2027. (Correction de la vérification du lot 8 : la version précédente donnait « environ 8 M€ » comme un fait — c'était le chiffre de la députée, pas celui de la ministre. Le CRAC n° 48 est un « compte rendu avancé », donc provisoire : il n'engage ni le Parlement ni les orateurs.)
+Sources : décret-programme de la FWB du 17/12/2025, art. 64 (Parlement de la FWB, doc. 216 (2025-2026) n° 2) — https://archive.pfwb.be/1000000020de0f0 ; AGCF du 17/07/2026 (M.B. 12/08/2026) — https://refli.be/fr/lex/2026006045 ; FAR.be, 12/12/2025 (reprend le chiffre de 8 M€ cité en question par une députée — source syndicale) — http://www.far.be/far/Publications2025/20251212.pdf ; Parlement wallon, CRAC n° 48, 18/11/2025 (question sur la non-indexation, « près de 8 millions d'euros » p. 10 ; réponse de la ministre, « un peu plus de 5 millions d'euros », 1,2 %, p. 15 — compte rendu avancé, provisoire) — http://nautilus.parlement-wallon.be/Archives/2025_2026/CRAC/crac48.pdf ; Parlement de la FWB, doc. 185 (2025-2026) n° 4 (rapport de la commission de l'Enfance, 02/12/2025 — « de l'ordre de 2 % ») — https://archive.pfwb.be/1000000020de020. (La source COSEGE citée au lot 7, un PDF de 2020, est remplacée par ces textes officiels. Le CRAC n° 32, cité par erreur pour la non-indexation, ne parle pas du gel — c'est le CRAC n° 48 qui l'évoque.)
 
 ### 1.2. Les pistes vérifiées — une par une
 
@@ -103,7 +102,7 @@ Source : APEF, bilan des projets pilotes VAE MAE 2018-2026 — https://apefasbl.
 
 | Service | Prix facturé à la crèche (public) |
 |---|---|
-| ISBW — Puéricultrices relais (Brabant wallon) | 168,30 à 203,31 €/jour (journée de 7 h 30), soit **~22,40 à 27,10 €/h** ✅ (Cadre général 2025) |
+| ISBW — Puéricultrices relais (Brabant wallon) | 168,30 à 203,31 €/jour (journée de 7 h 30), soit **~22,44 à 27,10 €/h** ✅ (Cadre général 2025) |
 | Accueil Assistance (Promemploi, Luxembourg) | **25 €/h + 20 € de déplacement par jour**, soit 220 € pour 8 h (~27,50 €/h tout compris), tarifs 2026-2027 ✅ (page « Tarifs professionnels », relue par Claude). Avant (2025-2026) : 19,05 €/h + 20 €/jour, soit ~21,55 €/h effectif (règlement de février 2025). |
 | Intérim généraliste | ~28 à 37 €/h (estimé, lot 5) |
 
@@ -116,7 +115,7 @@ Aucun secrétariat social belge ne publie de grille tarifaire officielle complè
 | Poste | Hypothèse retenue | D'où vient le chiffre |
 |---|---|---|
 | Secrétariat social (1 à 5 travailleurs) | **100 à 200 €/mois** (milieu : 150 €/mois). Au-delà de 5 remplaçantes, il faut compter plus : 23 à 39 € par personne et par mois, plus le forfait (soit ~250 à 440 €/mois pour 10 personnes ⚠️) | Comparateur (source secondaire ⚠️) : 23 à 39 € par employé et par mois + forfait 20 à 50 €/mois ; « Pour 1-5 employés : 100 € - 200 €/mois ». SD Worx est le seul grand secrétariat à afficher un prix en ligne (76,44 €/mois pour 1 employé, Pack Entrepreneur — non vérifié directement sur sdworx.be). |
-| Assurance RC professionnelle | **500 à 1 500 €/an** (milieu : 900 €/an, soit 75 €/mois) | Comparateurs (⚠️ secondaires) : 100 à 800 €/an pour un indépendant à faible risque ; consultant IT dès 350 €/an. Aucun tarif public pour du placement en crèche 0-3 ans — le risque (enfants de 0 à 3 ans) est plus élevé qu'un « petit commerce ». |
+| Assurance RC professionnelle | **500 à 1 500 €/an** (milieu : 900 €/an, soit 75 €/mois) | Comparateurs (⚠️ secondaires) : 100 à 800 €/an pour un indépendant à faible risque ; consultant IT dès 350 €/an. Aucun tarif public pour du placement en crèche 0-3 ans — le risque (enfants de 0 à 3 ans) est plus élevé qu'un « petit commerce ». **Cette fourchette vaut pour la voie « S7 emploie » (avec des salariées, risque plus élevé) ; en voie légère, sans salariée, la fourchette prudente est de 350 à 900 €/an (voir § 3.1).** |
 | **Total frais fixes** | **225 €/mois** (hypothèse, pour 5 remplaçantes au maximum) | 150 € (secrétariat social) + 75 € (RC pro). |
 | Coordination | **Hypothèse : 10 h/semaine** pour un pilote (5 remplaçantes au maximum, 5 à 10 crèches) — non convertie en euros | Aucune source ne donne ce temps. Justification : Accueil Assistance tient une permanence téléphonique de 7 h 30 à 12 h pour recevoir les demandes ; pour un pilote plus petit, il faut au minimum répondre aux appels du matin, appeler les remplaçantes, confirmer à la crèche, gérer les contrats et la facturation. |
 | Assurance accidents du travail | ⚠️ **Non chiffrée — devis à demander** | Obligatoire dès le premier jour de travail (loi du 10 avril 1971, Fedris — https://www.fedris.be/fr/themes/definition-et-assurance/qui-est-assure-contre-les-accidents-du-travail). Aucun taux public trouvé pour une puéricultrice : à ajouter dès qu'un devis existe. |
@@ -152,7 +151,105 @@ Avec 225 €/mois de frais fixes (hypothèse) et une marge de 2 €/h sur le pri
 
 ---
 
-## 3. Ce qu'il reste à vérifier (pour Claude / suite du lot 7)
+## 3. Le prix de S7 dans la voie légère — la crèche emploie, S7 facture son service
+
+> **Rédigé au lot 8 (9 décembre 2026).** Dans cette voie, c'est **la crèche qui emploie** la remplaçante (flexi-job CP 332, environ 23 €/h tout compris pour l'employeur — salaire + cotisation ONSS de 28 %). S7 n'emploie personne : il facture **seulement son service de mise en relation** (trouver la remplaçante, vérifier son dossier). Pour le cadre juridique de cette voie (enregistrement comme agence de placement, décret du 3 avril 2009), voir `s7-juridique.md`, sections 3 et 6.
+
+### 3.1. Quels sont les frais de S7 dans cette voie ?
+
+Beaucoup plus légers que dans la voie « S7 emploie » (section 2) : **pas de secrétariat social** (S7 n'a pas de salariée), **pas d'assurance accidents du travail** (pas de salariée non plus). Restent trois postes : l'assurance RC professionnelle, la coordination, et l'enregistrement comme agence de placement.
+
+| Poste | Coût | Source |
+|---|---|---|
+| **Assurance RC professionnelle** | ⚠️ **350 à 900 €/an** (soit ~30 à 75 €/mois) — fourchette prudente, par analogie | Aucun assureur belge ne publie de tarif pour une agence de placement ou un service de mise en relation. Comparateurs belges (profils de services comparables) : 250 à 900 €/an pour un consultant (meilleurcourtier.be, 17/02/2026) ; 100 à 800 €/an en moyenne pour un indépendant (callmepower.be) ; à partir de ~350 €/an (yago.be). **Devis réel à demander à un courtier** — le prix dépend du chiffre d'affaires, du plafond et de la franchise. La RC pro n'est pas légalement obligatoire pour une agence de placement, mais elle est fortement conseillée quand on met en relation des personnes qui travaillent avec des enfants de 0 à 3 ans. **Cette fourchette vaut pour la voie légère (sans salariée) ; en voie « S7 emploie », avec des salariées, la fourchette est de 500 à 1 500 €/an (voir § 2.3).** |
+| **Coordination** | ⚠️ **Non chiffrée en euros — hypothèse du lot 7 : 10 h/semaine, non vérifiée** | Aucun service existant ne publie son temps de coordination (donnée interne). Seul repère public : Accueil Assistance tient une permanence téléphonique **du lundi au vendredi de 7 h 30 à 12 h** (et le soir, 17 h à 19 h du dimanche au jeudi) — mais pour l'ensemble de ses services, pas pour le remplacement seul. Le temps réel de coordination est la donnée la plus incertaine du modèle : il faut la mesurer pendant le pilote (appels des crèches le matin, appels aux remplaçantes, confirmation). En pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée — comme dans la voie « S7 emploie » (section 2.4). |
+| **Enregistrement comme agence de placement (SPW Emploi)** | ⚠️ **Aucun frais mentionné — semble gratuit, à confirmer** | Aucun frais dans le décret du 3 avril 2009, dans l'arrêté d'exécution du 10 décembre 2009, ni sur les pages officielles (SPW Emploi, wallonie.be). Aucune page ne dit explicitement « gratuit », et le délai de traitement n'est pas publié. **À confirmer auprès du SPW Emploi** (voir `entretiens/questions-spw.md`, questions 7 et 8). Depuis le 1er avril 2026, les agences ne doivent plus transmettre de rapport annuel d'activités (décret-programme du 26 mars 2026) — une charge en moins. |
+| **Téléphone, internet, outil (site, logiciel)** | ⚠️ Non chiffrés | À ajouter au budget du pilote quand les devis existent. |
+
+**En résumé :** en voie légère, les frais fixes de S7 se réduisent à la RC pro (~30 à 75 €/mois, hypothèse) + téléphone/internet + coordination (bénévole en pilote). C'est très loin des 225 €/mois de la voie « S7 emploie » (§ 2.3). Le prix du service doit donc surtout couvrir la coordination — et c'est pour ça qu'il faut la mesurer pendant le pilote.
+
+### 3.2. Comment les services de mise en relation font-ils payer ?
+
+Les plateformes de mise en relation ne facturent **pas à l'heure de prestation** comme un intérim. Elles facturent un **abonnement**, payé par celui qui cherche (l'employeur), et le travailleur ne paie rien ou presque. Exemples publics :
+
+| Service | Qui paie ? | Combien ? | Source |
+|---|---|---|---|
+| **Babysits** (Belgique, Pays-Bas, France) | Les familles paient un abonnement Premium ; **gratuit pour les baby-sitters, aucune commission** | Premium familles : **24,99 €/mois** (49,98 €/3 mois, 99,96 €/an) | ✅ App Store / Google Play (Babysits B.V.) |
+| **Sitly** (Belgique, présent à Mons) | Les parents paient Premium ; les baby-sitters paient un Premium moins cher | Parents : **17,99 €/mois** (38,97 €/3 mois, 53,94 €/6 mois). Baby-sitters : **9,99 €/mois** | ✅ sitly.be |
+| **Yoopies** (France, leader européen) | Les parents paient un abonnement + une commission sur les réservations en ligne | Abonnement ~25 €/mois ; commission **1 €/h** (0,50 €/h au-delà de 30 h/semaine) | ⚠️ Sources secondaires (pas la page tarifs de Yoopies elle-même) |
+| **Nounou-top** (France) | Le parent employeur paie | Employeur : **3,99 à 16,99 €/mois** selon la formule | ⚠️ Sources secondaires (novembre 2026) |
+| **CoNounou** (France) | Les parents paient ; **gratuit pour la nounou, aucune commission** | Premium : **9,90 € TTC/mois** (engagement 12 mois) | ✅ CGU officielles (conounou.fr) |
+| **Carezy** (France, remplacement d'aide à domicile en urgence — le modèle le plus proche de S7) | Tarif horaire tout compris, **sans abonnement** | **35 €/h TTC** en urgence (33 €/h en standard) — mais Carezy organise la prestation, ce n'est pas une simple mise en relation | ✅ carezydom.com |
+| **Agences de recrutement classiques (Belgique)** | L'employeur paie au succès | **15 à 25 % du salaire annuel brut** (8 000 à 25 000 €+ en pratique) | ✅ joobs.be, skillandwill.be — cité pour comparaison seulement : ce modèle n'a aucun sens pour un remplacement de quelques heures |
+
+**Leçons pour S7 :**
+1. Le modèle dominant est **l'abonnement mensuel (~10 à 25 €/mois) payé par l'employeur**, pas un prix à l'heure.
+2. La seule **commission horaire publique** trouvée est celle de Yoopies : **1 €/h** — très inférieure aux 2 à 5 €/h envisagés par S7.
+3. **Aucun exemple public d'un service qui facture 2 à 5 €/h uniquement pour de la mise en relation.** Les 2 à 5 €/h de S7 sont donc au-dessus de tout ce que les plateformes facturent — mais S7 est plus « humain » qu'une plateforme (appel le matin, vérification du dossier, urgence). C'est un prix **à tester auprès des crèches en entretien**, pas un prix de marché établi.
+4. Une autre piste à tester : **l'abonnement mensuel par crèche** (par exemple 20 à 50 €/mois par crèche, remplacements en plus ou inclus) — à proposer aux crèches en entretien, voir `entretiens/guide.md`.
+
+### 3.3. Une agence de placement peut-elle faire payer la remplaçante ? Non.
+
+**Décret wallon du 3 avril 2009, art. 10, § 1er, 2°** (texte lu sur WALLEX, 9 décembre 2026) : l'agence de placement enregistrée est tenue de « **ne pas accepter ou demander une quelconque indemnité de la part du travailleur, ni poser au travailleur comme condition à la fourniture de services de placement l'obligation d'effectuer des dépenses de toute nature** ». ✅
+
+Il n'y a que **deux dérogations** (art. 10, § 2), qui ne concernent pas S7 : le service de **recherche d'emploi** (indemnité possible si elle est fixée dans une convention écrite avec le travailleur) et les agences d'**artistes de spectacle ou de sportifs rémunérés**. S7 répond au besoin d'une crèche (recrutement et sélection pour l'employeur), pas à une recherche d'emploi pour la remplaçante — et les remplaçantes ne sont ni artistes ni sportives. ✅
+
+**Sanctions (art. 16 du décret)** ⚠️ : d'après Securex, faire payer le travailleur est puni d'un emprisonnement de 8 jours à 1 an et d'une amende pénale de 6 000 à 70 000 €, ou d'une amende administrative de 3 000 à 35 000 €. (Montants repris de Securex, non relus article par article dans le décret.)
+
+**Ce que ça veut dire pour S7 : la crèche paie, la remplaçante ne paie rien.** Ni commission, ni cotisation, ni droit d'inscription, ni frais de dossier. C'est à la fois légalement obligatoire et conforme aux usages du marché (Babysits et CoNounou sont gratuites pour les travailleuses).
+
+### 3.4. Trois scénarios : combien la crèche paie en tout par heure ?
+
+> ⚠️ **Note de Claude (relecture du lot 8) :** les ~23 €/h comptent le salaire et la cotisation de 28 %, mais pas l'**assurance accidents du travail**. La crèche doit y inclure la remplaçante, car c'est elle l'employeur (Fedris : https://www.fedris.be/fr/themes/definition-et-assurance/qui-est-assure-contre-les-accidents-du-travail). La plupart des crèches ont déjà une police, mais le coût en plus n'est pas connu : à demander à un assureur. Les totaux ci-dessous sont donc un minimum. Remarque de Codex.
+
+**Base :** coût flexi-job CP 332 pour la crèche ≈ **23 €/h tout compris** (salaire + cotisation ONSS de 28 %), voir § 2.1. S7 ajoute son prix de service par heure de remplacement.
+
+| Prix du service S7 | Coût total pour la crèche (23 € flexi + service) | Contre ISBW (22,44 à 27,10 €/h) | Contre Accueil Assistance ~27,50 €/h (journée de 8 h) | Contre intérim ~28-37 €/h |
+|---|---|---|---|---|
+| **2 €/h** | **25,00 €/h** | ≈ dans la fourchette : moins cher que le tarif haut, plus cher que le tarif bas | ✅ 2,50 € moins cher | ✅ 3 à 12 € moins cher |
+| **3 €/h** | **26,00 €/h** | ≈ dans la fourchette : moins cher que le tarif haut, plus cher que le tarif bas | ✅ 1,50 € moins cher | ✅ 2 à 11 € moins cher |
+| **5 €/h** | **28,00 €/h** | ❌ plus cher que toute la fourchette | ❌ 0,50 € plus cher (journée de 8 h) | ≈ égal au bas de la fourchette (28 €/h) |
+
+**Seuils : à partir de quel prix de service S7 devient-il plus cher que les références ?**
+- Plus cher que le tarif le plus haut d'**ISBW** dès que le service dépasse **27,10 − 23 = 4,10 €/h**. Face à son tarif le plus bas (22,44 €/h), S7 est toujours plus cher, puisque la remplaçante seule coûte déjà ~23 €/h.
+- Plus cher qu'**Accueil Assistance** (journée de 8 h) dès que le service dépasse **27,50 − 23 = 4,50 €/h**. Pour une journée courte, le seuil monte (journée de 4 h : 30 €/h tout compris chez Accueil Assistance, soit un seuil de 7,00 €/h ; journée de 6 h : ~28,33 €/h, soit un seuil d'environ 5,33 €/h).
+- Plus cher que l'**intérim** dès que le service dépasse **28 − 23 = 5,00 €/h** (bas de fourchette).
+
+**Exemple concret — une journée de remplacement de 8 h :**
+
+| | Coût pour la crèche (8 h) |
+|---|---|
+| Flexi seul (23 €/h) | 184 € |
+| S7 à 2 €/h | 184 + 16 = **200 €** |
+| S7 à 3 €/h | 184 + 24 = **208 €** |
+| S7 à 5 €/h | 184 + 40 = **224 €** |
+| ISBW (~27,10 €/h) | ~217 € |
+| Accueil Assistance (8 h) | 200 + 20 = **220 €** |
+| Intérim (28-37 €/h) | 224 à 296 € |
+
+**Lecture des scénarios :**
+- **À 2 €/h et 3 €/h, S7 voie légère est moins cher qu'Accueil Assistance et que l'intérim, et dans la fourchette d'ISBW (22,44 à 27,10 €/h) : moins cher que son tarif le plus haut, plus cher que son tarif le plus bas.** (Note de Claude, relecture du lot 8.) L'écart reste mince face à ISBW et Accueil Assistance (1,10 à 2,50 €/h) : l'argument de vente n'est pas seulement le prix, c'est aussi la disponibilité le matin même et le fait que la crèche choisit sa remplaçante.
+- **À 5 €/h, S7 perd son avantage prix** face à ISBW et Accueil Assistance (journée complète) et rejoint le bas de l'intérim. À ce prix, il faut un autre argument que le prix (rapidité, qualité, disponibilité).
+- **Le prix « juste » se situe entre 2 et 4 €/h** si l'objectif est de rester moins cher qu'Accueil Assistance et que le tarif le plus haut d'ISBW. En dessous de 2 €/h, la marge devient très faible face au coût de la coordination (§ 3.1).
+- ⚠️ **Rappel important :** ISBW et Accueil Assistance sont des services **subventionnés / à but non lucratif** (ISBW est une intercommunale, Accueil Assistance un service de Promemploi asbl) : leurs tarifs ne reflètent pas un coût de marché complet. S7, en tant qu'activité privée, doit en plus couvrir ses frais fixes (RC pro, coordination, outils) avec sa marge — ce que ne font pas ces références.
+- ⚠️ **Le prix du service (2 à 5 €/h) est une hypothèse de travail, pas un prix de marché établi** : aucun service public de mise en relation ne facture ce montant (§ 3.2). Il faut le **tester auprès des crèches en entretien** (« paieriez-vous 2 €/h ? 3 €/h ? ») avant de le figer — voir `entretiens/guide.md` et le test client (au moins 2 structures disent qu'elles paieraient, et combien).
+
+### 3.5. Voie légère ou voie « S7 emploie » : que choisir pour le pilote ?
+
+| | Voie légère (section 3) | Voie « S7 emploie » (section 2) |
+|---|---|---|
+| Qui emploie la remplaçante ? | La crèche (flexi-job ou contrat de remplacement) | S7 (via un agrément d'intérim ou un groupement d'employeurs) |
+| Statut de S7 | Agence de placement **enregistrée** (décret du 03/04/2009, art. 3) | Agence d'intérim **agréée** (lourd) ou groupement d'employeurs (lourd) |
+| Frais fixes de S7 | RC pro ~30-75 €/mois (hypothèse) + coordination bénévole en pilote | 225 €/mois (hypothèse) + coordination + accidents du travail |
+| Prix pour la crèche | **25 à 26 €/h** (service à 2-3 €/h) | 23,94 à 28,63 €/h selon le volume (hors coordination payée) |
+| Risque juridique | Faible si l'enregistrement est fait et si S7 ne devient pas l'employeur | Élevé sans agrément (mise à disposition interdite) |
+| Pour le pilote | **C'est la voie recommandée** : la plus légère, la moins chère, la plus rapide à lancer | À étudier seulement si les crèches préfèrent ne pas employer elles-mêmes |
+
+**En une phrase : pour le pilote, la voie légère est la bonne — la crèche emploie à ~23 €/h, S7 facture 2 à 3 €/h de service, et la crèche paie 25 à 26 €/h tout compris : moins cher qu'Accueil Assistance et que l'intérim, et dans la fourchette d'ISBW (22,44 à 27,10 €/h). Reste à confirmer par devis (RC pro) et en entretien (les crèches paieraient-elles 2 à 3 €/h ?).**
+
+---
+
+## 4. Ce qu'il reste à vérifier (pour Claude / suite des lots 7 et 8)
 
 1. **Trois devis réels :** secrétariat social (pour des flexi-jobs CP 332), RC professionnelle (placement en crèche 0-3 ans), assurance accidents du travail (puéricultrice). Sans devis, les § 2.3-2.4 restent des hypothèses.
 2. **Base du coefficient ONE de 2,73 % :** trouver la circulaire ou l'arrêté de l'ONE qui définit la base de calcul, et confirmer la valeur en 2026.
@@ -160,14 +257,14 @@ Avec 225 €/mois de frais fixes (hypothèse) et une marge de 2 €/h sur le pri
 4. **Page « Avantage financier » d'Accueil Assistance :** fait. Claude l'a trouvée au lot 7 : https://www.accueilassistance.be/avantage-financier-professionnels/ (voir `recherche/remplacements-existants.md`, § 1.2).
 5. **Question à poser aux crèches en entretien :** quand une puéricultrice est malade, remplacez-vous, fermez-vous une section, ou faites-vous autrement — et qui paie ? Aucune source officielle ne répond à ça (voir `entretiens/guide.md`, questions 2 et 4 et leurs relances).
 6. **Réforme APE 2027-2029 :** modalités non publiées à ce jour ; ne pas compter sur l'APE au-delà de 2026 dans un plan à 2-3 ans.
-7. **Faire le modèle de prix de la voie légère (placement) :** la crèche emploie la remplaçante et paie son salaire ; S7 facture son service, qui doit couvrir ses propres frais (assurance RC, coordination). Le comparer avec un partenariat avec une agence d'intérim (l'agence emploie et facture). Voir la note en tête de la section 2.
+7. **Modèle de prix de la voie légère (placement) :** fait au lot 8, section 3 ci-dessus. Reste à confirmer par devis (RC pro) et en entretien (les crèches paieraient-elles 2 à 3 €/h de service ?). Comparer avec un partenariat avec une agence d'intérim (l'agence emploie et facture) — voir `recherche/agences-interim-mons.md` (lot 8, partie A).
 
 ---
 
 ## Sources
 
 - FILE, CCT congés supplémentaires CP 332 (coefficient de remplacement 2,73 %) — https://www.fileasbl.be/membres/cct-conges-supplementaires-en-mae-aes2-saspe-petite-enfance-saemd/
-- COSEGE, vademecum, fiche « Le subventionnement » (gel de l'indexation des subsides en 2026) — https://www.cosege.be/wp-content/uploads/2020/09/3.2-Le-subventionnement.pdf
+- **Lot 8, gel de l'indexation des subsides ONE en 2026 (section 1.1) :** décret-programme de la FWB du 17/12/2025, art. 64 — https://archive.pfwb.be/1000000020de0f0 ; AGCF du 17/07/2026, M.B. 12/08/2026 (non-indexation des subsides, effet au 01/01/2026) — https://refli.be/fr/lex/2026006045 ; FAR.be, 12/12/2025 (reprend le chiffre de 8 M€ cité en question par une députée — source syndicale) — http://www.far.be/far/Publications2025/20251212.pdf ; Parlement wallon, CRAC n° 48, 18/11/2025 (ministre : « un peu plus de 5 millions d'euros », 1,2 %, p. 15) — http://nautilus.parlement-wallon.be/Archives/2025_2026/CRAC/crac48.pdf
 - Fonds Maribel Social CP 332, règlement administratif 2024 (APEF) — https://apef-old.affinitic.be/les-fonds-maribel-emploi/aide-sociale-et-soins-de-sante/reglement-administratif-2024
 - ONSS, Fonds Maribel social du secteur public (instructions 2026/2) — https://www.socialsecurity.be/employer/instructions/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/5640d252b7f3005b6d5f5dd8c8e5afe6d3a468e0/dmfa-le-fonds-maribel-social-du-secteur-public.pdf
 - Le Forem, APE (entreprises) — https://www.leforem.be/entreprises/aides-financieres-aides-promotion-emploi.html ; APE (citoyens) — https://www.leforem.be/citoyens/aides-promotion-emploi.html
@@ -180,3 +277,4 @@ Avec 225 €/mois de frais fixes (hypothèse) et une marge de 2 €/h sur le pri
 - Secrétariat social, comparateur (⚠️ source secondaire) — https://www.secretariat-social-belgique.com/guides/prix-secretariat-social/ ; SD Worx (prix affiché, non vérifié directement) — https://www.bobex.be/fr-be/secretariat-social/changer/sd-worx/
 - RC professionnelle, comparateurs (⚠️ sources secondaires) — https://callmepower.be/fr/assurance/responsabilite-professionnelle ; https://www.yago.be/fr/entreprise/prix-assurances
 - `recherche/flexi-jobs.md` (coût flexi-job 21-23 €/h, ONSS) ; `recherche/remplacements-existants.md` (ISBW, Accueil Assistance, intérim) ; `recherche/s7-juridique.md` (mise à disposition interdite, loi du 24/07/1987).
+- **Lot 8, voie légère (section 3) :** décret wallon du 3 avril 2009, art. 10, § 1er, 2° (interdiction de faire payer le travailleur) et art. 16 (sanctions, montants repris de Securex ⚠️) — https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01 (version consolidée) ; arrêté du Gouvernement wallon du 10 décembre 2009 (numac 2009205889, M.B. 21/12/2009) — https://www.ejustice.just.fgov.be/img_l/pdf/2009/12/10/2009205889_F.pdf ; SPW Emploi, enregistrement agence de placement — https://emploi.wallonie.be/contents/iodda/1915.html ; Parlement wallon, réponse ministérielle du 02/05/2016 (art. 10) — https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=68754 ; Accueil Assistance, tarifs professionnels 2026-2027 — https://www.accueilassistance.be/tarifs-professionnels/ ; RC pro (comparateurs belges ⚠️) — https://www.meilleurcourtier.be/professionnels/assurances/rc-professionnelle/ ; https://callmepower.be/fr/assurance/responsabilite-professionnelle ; https://www.yago.be/fr/entreprise/prix-assurances ; plateformes de mise en relation : Babysits (App Store / Google Play), Sitly — https://www.sitly.be/fr/contact, Yoopies (sources secondaires ⚠️), CoNounou (CGU) — https://www.conounou.fr/cgu, Carezy — https://carezydom.com/blog/remplacement-aide-a-domicile-urgence ; recrutement Belgique — https://joobs.be/fr/blog/comment-les-agences-de-recrutement-facturent-leurs-services-en-belgique.
