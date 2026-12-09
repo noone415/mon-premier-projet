@@ -30,7 +30,7 @@
 |---|---|
 | Salem appelle une crèche de Mons (de préférence une crèche pilote de S7) | « Seriez-vous prêts à ouvrir un samedi matin par mois, avec votre équipe, pour 5 à 8 enfants ? » Noter la réponse (oui / non / peut-être), et les conditions (quelles heures, quel personnel, qui paie les heures supplémentaires). |
 | Salem appelle une halte-accueil existante de Mons | Même question. Une halte-accueil a déjà l'habitude de l'accueil occasionnel : elle sait ce que ça coûte et ce qu'il faut comme personnel. |
-| Amai prépare l'affiche (une page) | « Le samedi matin, vous auriez besoin d'une garde pour votre enfant de moins de 3 ans ? Laissez votre prénom et votre numéro à l'accueil. » Rien d'autre : pas de promesse de date, pas de prix. |
+| Amai prépare l'affiche (une page) | « Le samedi matin, vous auriez besoin d'une garde pour votre enfant de moins de 3 ans ? Dites-le à l'accueil : on compte les familles intéressées, sans noter de nom. » Rien d'autre : pas de promesse de date, pas de prix. |
 
 **À mesurer à la fin de la semaine 1 :** nombre de crèches contactées, nombre de réponses oui / non / peut-être, conditions posées par chacune.
 
@@ -38,8 +38,8 @@
 
 | Qui fait quoi | Détail |
 |---|---|
-| La crèche (ou la halte-accueil) affiche l'affiche à l'accueil et en parle aux parents | Une affiche dans la crèche et un mot aux parents suffisent. Les parents intéressés laissent leur prénom et leur numéro sur une feuille à l'accueil. |
-| Salem passe dans la crèche en fin de semaine | Compter les noms sur la feuille. Demander aux parents (à l'oral, 2 minutes) : quel samedi, quelles heures, quel âge a l'enfant. |
+| La crèche (ou la halte-accueil) affiche l'affiche à l'accueil et en parle aux parents | Une affiche dans la crèche et un mot aux parents suffisent. Les parents intéressés le disent à l'accueil, qui fait une simple croix sur une feuille : **aucun nom, aucun numéro** (pas de données des parents sans plan RGPD, `PROJET.md` § 2). |
+| Salem passe dans la crèche en fin de semaine | Compter les croix sur la feuille. Demander aux parents présents (à l'oral, 2 minutes) : quel samedi, quelles heures, quel âge a l'enfant. |
 
 **À mesurer à la fin de la semaine 2 :** nombre de familles inscrites, âges des enfants, samedis et heures demandés.
 
@@ -103,7 +103,7 @@
 |---|---|
 | Le Forem oriente 2 parents (ou plus) vers la crèche | Les parents rencontrent la direction, visitent la crèche, comprennent les règles (10 h minimum, 3 mois, réévaluation chaque mois). |
 | Salem est présent à la rencontre | Il note : les parents comprennent-ils les règles ? Sont-ils d'accord ? Ont-ils des questions ? Il ne promet rien : la réservation ne commence qu'après la décision de la semaine 4. |
-| Amai prépare la feuille de suivi | Une ligne par parent : date d'arrivée prévue, heures par semaine, objectif (emploi ? formation ?), rendez-vous de réévaluation mensuelle. |
+| Amai prépare la feuille de suivi | **Seulement des totaux anonymes** : nombre de parents orientés, nombre de places demandées, heures par semaine en tout. Le suivi de chaque parent (dates, objectif emploi ou formation) reste chez la crèche et le Forem, jamais chez nous : pas de données des parents sans plan RGPD (`PROJET.md` § 2). |
 
 **À mesurer à la fin de la semaine 3 :** nombre de parents orientés par le Forem, nombre de parents rencontrés, nombre de parents d'accord avec les règles.
 
@@ -148,16 +148,16 @@
 |---|---|
 | Amai additionne les chiffres | Total par crèche, par semaine, et par tâche. Le seuil est écrit d'avance : **plus de 5 heures par semaine et par crèche** = il y a quelque chose à gagner. |
 | Salem montre les chiffres aux 2 directions | « Vos équipes passent X heures par semaine au ménage et à la cuisine. Si une personne faisait ces tâches, vos puéricultrices récupéreraient X heures avec les enfants. On cherche ensemble une personne ? » |
-| Salem + les directions cherchent une personne | Pistes à explorer, sans rien signer : titres-services, ALE (agence locale pour l'emploi), étudiant·e. Une seule condition : la personne doit pouvoir travailler dans 2 crèches (horaires compatibles). |
+| Salem + les directions cherchent une personne | Pistes à explorer, sans rien signer : ALE (agence locale pour l'emploi), étudiant·e, ou un contrat partagé entre les 2 crèches. **Pas les titres-services** : ils sont réservés aux particuliers, pas aux crèches (SPF Emploi ; Wallonie). Une seule condition : la personne doit pouvoir travailler dans 2 crèches (horaires compatibles). |
 
-**À mesurer à la fin de la semaine 2 :** heures de ménage et de cuisine par semaine et par crèche (chiffre exact), seuil de 5 h atteint ou non, pistes trouvées pour une personne (titres-services / ALE / étudiant·e).
+**À mesurer à la fin de la semaine 2 :** heures de ménage et de cuisine par semaine et par crèche (chiffre exact), seuil de 5 h atteint ou non, pistes trouvées pour une personne (ALE / étudiant·e / contrat partagé).
 
 ### Semaine 3 — Vérifier le cadre légal et le coût
 
 | Qui fait quoi | Détail |
 |---|---|
 | Salem demande à un secrétariat social (par écrit, une question) | « Deux crèches peuvent-elles partager une personne de ménage et de cuisine (contrat de service, pas de mise à disposition de personnel d'encadrement) ? Quelles sont les conditions ? » ⚠️ Réponse à obtenir avant de continuer : si c'est une mise à disposition interdite, on arrête. |
-| Salem + les directions chiffrent le coût | Combien coûterait la personne (titres-services : prix de l'heure ; ALE ; étudiant·e) ? Combien paierait chaque crèche si elles partagent ? Aucun chiffre inventé : on demande les prix, on ne les devine pas. |
+| Salem + les directions chiffrent le coût | Combien coûterait la personne (ALE ; étudiant·e ; contrat partagé) ? Combien paierait chaque crèche si elles partagent ? Aucun chiffre inventé : on demande les prix, on ne les devine pas. |
 | Salem rencontre la personne pressentie (si elle est trouvée) | Elle est d'accord de travailler dans 2 crèches ? Quels horaires ? Elle sait que c'est du ménage et de la cuisine, pas de l'accueil d'enfants ? |
 
 **À mesurer à la fin de la semaine 3 :** réponse du secrétariat social (possible / impossible / conditions), coût par crèche et par mois (chiffre demandé, pas deviné), personne trouvée et d'accord (oui / non).

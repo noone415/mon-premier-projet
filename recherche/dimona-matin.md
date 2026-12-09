@@ -161,7 +161,7 @@ Ce n'est pas la même chose qu'un NOK : c'est quand on n'arrive pas à déclarer
   > « Aucune formalité n'est à remplir par l'employeur. Le montant à payer lui sera communiqué par lettre recommandée. »
   > https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/special_contributions/other_specialcontributions/omission_dimona.html
 
-**Ce que ça veut dire pour S7 :** faire commencer une remplaçante sans Dimona OK, « pour dépanner », peut coûter au minimum 3 674,09 € à la crèche en 2026, plus des sanctions pénales (article 181 du Code pénal social). **On ne le fait jamais.** Mieux vaut dire non à 7 h 30 que de payer 3 674,09 € — et de perdre la confiance de la crèche.
+**Ce que ça veut dire pour S7 :** faire travailler une remplaçante **sans avoir fait de Dimona** peut coûter au minimum 3 674,09 € à la crèche en 2026, plus des sanctions pénales (article 181 du Code pénal social). Si la Dimona a été faite mais que la réponse est « NOK », l'ONSS ne dit pas si la même cotisation s'applique ⚠️ (à demander à l'ONSS) : on ne la fait pas commencer non plus. **On ne le fait jamais.** Mieux vaut dire non à 7 h 30 que de payer 3 674,09 € — et de perdre la confiance de la crèche.
 
 ⚠️ **Ce que l'ONSS ne dit pas :** les montants des amendes pénales ou administratives de l'article 181 du Code pénal social. L'ONSS cite l'article, sans montants. Les montants qui circulent ailleurs (par exemple 3 000 à 35 000 € d'amende administrative, 6 000 à 70 000 € d'amende pénale) **ne viennent pas de l'ONSS** : ils ne sont pas cités ici comme des faits. Pour les citer, il faudrait lire le texte du Code pénal social lui-même (ejustice) — ce n'est pas fait dans ce lot.
 
