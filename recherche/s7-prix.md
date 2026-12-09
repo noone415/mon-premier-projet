@@ -200,16 +200,18 @@ Il n'y a que **deux dérogations** (art. 10, § 2), qui ne concernent pas S7 : l
 
 ### 3.4. Trois scénarios : combien la crèche paie en tout par heure ?
 
+> ⚠️ **Note de Claude (relecture du lot 8) :** les ~23 €/h comptent le salaire et la cotisation de 28 %, mais pas l'**assurance accidents du travail**. La crèche doit y inclure la remplaçante, car c'est elle l'employeur (Fedris : https://www.fedris.be/fr/themes/definition-et-assurance/qui-est-assure-contre-les-accidents-du-travail). La plupart des crèches ont déjà une police, mais le coût en plus n'est pas connu : à demander à un assureur. Les totaux ci-dessous sont donc un minimum. Remarque de Codex.
+
 **Base :** coût flexi-job CP 332 pour la crèche ≈ **23 €/h tout compris** (salaire + cotisation ONSS de 28 %), voir § 2.1. S7 ajoute son prix de service par heure de remplacement.
 
-| Prix du service S7 | Coût total pour la crèche (23 € flexi + service) | Contre ISBW ~27,10 €/h | Contre Accueil Assistance ~27,50 €/h (journée de 8 h) | Contre intérim ~28-37 €/h |
+| Prix du service S7 | Coût total pour la crèche (23 € flexi + service) | Contre ISBW (22,44 à 27,10 €/h) | Contre Accueil Assistance ~27,50 €/h (journée de 8 h) | Contre intérim ~28-37 €/h |
 |---|---|---|---|---|
-| **2 €/h** | **25,00 €/h** | ✅ 2,10 € moins cher | ✅ 2,50 € moins cher | ✅ 3 à 12 € moins cher |
-| **3 €/h** | **26,00 €/h** | ✅ 1,10 € moins cher | ✅ 1,50 € moins cher | ✅ 2 à 11 € moins cher |
-| **5 €/h** | **28,00 €/h** | ❌ 0,90 € plus cher | ❌ 0,50 € plus cher (journée de 8 h) | ≈ égal au bas de la fourchette (28 €/h) |
+| **2 €/h** | **25,00 €/h** | ≈ dans la fourchette : moins cher que le tarif haut, plus cher que le tarif bas | ✅ 2,50 € moins cher | ✅ 3 à 12 € moins cher |
+| **3 €/h** | **26,00 €/h** | ≈ dans la fourchette : moins cher que le tarif haut, plus cher que le tarif bas | ✅ 1,50 € moins cher | ✅ 2 à 11 € moins cher |
+| **5 €/h** | **28,00 €/h** | ❌ plus cher que toute la fourchette | ❌ 0,50 € plus cher (journée de 8 h) | ≈ égal au bas de la fourchette (28 €/h) |
 
 **Seuils : à partir de quel prix de service S7 devient-il plus cher que les références ?**
-- Plus cher qu'**ISBW** dès que le service dépasse **27,10 − 23 = 4,10 €/h**.
+- Plus cher que le tarif le plus haut d'**ISBW** dès que le service dépasse **27,10 − 23 = 4,10 €/h**. Face à son tarif le plus bas (22,44 €/h), S7 est toujours plus cher, puisque la remplaçante seule coûte déjà ~23 €/h.
 - Plus cher qu'**Accueil Assistance** (journée de 8 h) dès que le service dépasse **27,50 − 23 = 4,50 €/h**. Pour une journée courte, le seuil monte (journée de 4 h : 30 €/h tout compris chez Accueil Assistance, soit un seuil de 7,00 €/h ; journée de 6 h : ~28,33 €/h, soit un seuil d'environ 5,33 €/h).
 - Plus cher que l'**intérim** dès que le service dépasse **28 − 23 = 5,00 €/h** (bas de fourchette).
 
@@ -226,9 +228,9 @@ Il n'y a que **deux dérogations** (art. 10, § 2), qui ne concernent pas S7 : l
 | Intérim (28-37 €/h) | 224 à 296 € |
 
 **Lecture des scénarios :**
-- **À 2 €/h et 3 €/h, S7 voie légère est moins cher que toutes les références.** L'écart reste mince face à ISBW et Accueil Assistance (1,10 à 2,50 €/h) : l'argument de vente n'est pas seulement le prix, c'est aussi la disponibilité le matin même et le fait que la crèche choisit sa remplaçante.
+- **À 2 €/h et 3 €/h, S7 voie légère est moins cher qu'Accueil Assistance et que l'intérim, et dans la fourchette d'ISBW (22,44 à 27,10 €/h) : moins cher que son tarif le plus haut, plus cher que son tarif le plus bas.** (Note de Claude, relecture du lot 8.) L'écart reste mince face à ISBW et Accueil Assistance (1,10 à 2,50 €/h) : l'argument de vente n'est pas seulement le prix, c'est aussi la disponibilité le matin même et le fait que la crèche choisit sa remplaçante.
 - **À 5 €/h, S7 perd son avantage prix** face à ISBW et Accueil Assistance (journée complète) et rejoint le bas de l'intérim. À ce prix, il faut un autre argument que le prix (rapidité, qualité, disponibilité).
-- **Le prix « juste » se situe entre 2 et 4 €/h** si l'objectif est de rester moins cher qu'ISBW et Accueil Assistance. En dessous de 2 €/h, la marge devient très faible face au coût de la coordination (§ 3.1).
+- **Le prix « juste » se situe entre 2 et 4 €/h** si l'objectif est de rester moins cher qu'Accueil Assistance et que le tarif le plus haut d'ISBW. En dessous de 2 €/h, la marge devient très faible face au coût de la coordination (§ 3.1).
 - ⚠️ **Rappel important :** ISBW et Accueil Assistance sont des services **subventionnés / à but non lucratif** (ISBW est une intercommunale, Accueil Assistance un service de Promemploi asbl) : leurs tarifs ne reflètent pas un coût de marché complet. S7, en tant qu'activité privée, doit en plus couvrir ses frais fixes (RC pro, coordination, outils) avec sa marge — ce que ne font pas ces références.
 - ⚠️ **Le prix du service (2 à 5 €/h) est une hypothèse de travail, pas un prix de marché établi** : aucun service public de mise en relation ne facture ce montant (§ 3.2). Il faut le **tester auprès des crèches en entretien** (« paieriez-vous 2 €/h ? 3 €/h ? ») avant de le figer — voir `entretiens/guide.md` et le test client (au moins 2 structures disent qu'elles paieraient, et combien).
 
@@ -243,7 +245,7 @@ Il n'y a que **deux dérogations** (art. 10, § 2), qui ne concernent pas S7 : l
 | Risque juridique | Faible si l'enregistrement est fait et si S7 ne devient pas l'employeur | Élevé sans agrément (mise à disposition interdite) |
 | Pour le pilote | **C'est la voie recommandée** : la plus légère, la moins chère, la plus rapide à lancer | À étudier seulement si les crèches préfèrent ne pas employer elles-mêmes |
 
-**En une phrase : pour le pilote, la voie légère est la bonne — la crèche emploie à ~23 €/h, S7 facture 2 à 3 €/h de service, et la crèche paie 25 à 26 €/h tout compris, moins cher qu'ISBW, qu'Accueil Assistance et que l'intérim. Reste à confirmer par devis (RC pro) et en entretien (les crèches paieraient-elles 2 à 3 €/h ?).**
+**En une phrase : pour le pilote, la voie légère est la bonne — la crèche emploie à ~23 €/h, S7 facture 2 à 3 €/h de service, et la crèche paie 25 à 26 €/h tout compris : moins cher qu'Accueil Assistance et que l'intérim, et dans la fourchette d'ISBW (22,44 à 27,10 €/h). Reste à confirmer par devis (RC pro) et en entretien (les crèches paieraient-elles 2 à 3 €/h ?).**
 
 ---
 

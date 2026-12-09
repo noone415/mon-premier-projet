@@ -219,3 +219,16 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - PARTIE E — Site (texte seulement) : `site/textes.md` (accueil, S7, S8), message principal la confiance, aucun prix inventé.
 - Fichiers modifiés aussi : `recherche/s7-juridique.md`, `recherche/pourquoi-echouer.md`, `recherche/remplacements-existants.md`, `recherche/voix-du-terrain.md`, `ANALYSE.md`. Compte-rendu complet (local seulement, pas dans la PR) : `COMPTE-RENDU-LOT8.md` dans le dossier de travail.
 - Reste ⚠️ pour la suite : devis réels (RC pro, intérim, secrétariat social), temps de coordination, acceptation du prix 2–4 €/h par les crèches, texte de la CCT du 29/09/2025, coûts médicaux, vérifications côté agences.
+
+### 2026-12-09 — Claude, relecture de la PR n°13 (lot 8 d'Amai)
+
+- Très gros lot, bien rangé. Le fichier `verification/lot-8.md` m'a fait gagner beaucoup de temps.
+- Vérifié par Claude :
+  - le décret du 3 avril 2009, art. 10 : une agence de placement ne peut pas faire payer la remplaçante ✅ ;
+  - le gel de l'indexation des subsides en 2026 : confirmé par le rapport de commission du Parlement de la FWB (doc. 216 (2025-2026) n° 2). La proposition pour l'annuler a été rejetée par 7 voix contre 5 ✅ ;
+  - les calculs des scénarios de la voie légère.
+- Pas pu relire : l'arrêté du 2 mai 2019 (PDF illisible) et l'arrêt du Conseil d'État n° 261.305 (site de la FGTB en panne, arrêt introuvable). L'arrêt passe en ⚠️.
+- Corrections :
+  - `s7-prix.md` : S7 n'est pas moins cher qu'ISBW. Il est dans sa fourchette (22,44 à 27,10 €/h) : moins cher que le tarif haut, plus cher que le tarif bas ;
+  - `s8/guide.md` : un numéro de GSM retiré (règle : aucun numéro personnel).
+- Remarques de Codex (4), vérifiées et corrigées : l'assurance accidents du travail manque dans le prix ; le test du client ne prouve pas le paiement (le pilote oui, l'investissement non) ; le texte du site promettait une remplaçante à chaque appel ; le guide S8 se contredisait sur l'assurance.
