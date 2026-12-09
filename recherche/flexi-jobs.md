@@ -20,7 +20,7 @@
 >
 > **Vérification du lot 7 (2026-12-09)**
 > - La **loi du 28 juin 2026** est confirmée : publiée au Moniteur belge le 2 juillet 2026 (numac 2026005019), entrée en vigueur le 1er juillet 2026 (texte lu sur Justel).
-> - L'**arrêté royal du 29 novembre 2026** existe et est publié : Moniteur belge du 4 décembre 2026, p. 65850, C − 2026/008929. Il exclut partiellement la CP 121 (nettoyage) des flexi-jobs, sauf pour les pensionné·e·s, avec entrée en vigueur le 1er janvier 2027 (Factbox citant le Moniteur ; VLAIO). ⚠️ Securex évoque une application dès le 1er octobre 2026 (rétroactive) : à confirmer sur le texte du Moniteur si besoin. L'absence de cette modification dans le texte consolidé relu par Claude s'explique par le délai de mise à jour de Justel.
+> - L'**arrêté royal du 29 novembre 2026** existe et est publié : Moniteur belge du 4 décembre 2026, p. 65850, C − 2026/008929. Il exclut partiellement la CP 121 (nettoyage) des flexi-jobs, sauf pour les pensionné·e·s, avec entrée en vigueur le 1er janvier 2027 (Factbox citant le Moniteur ; VLAIO). ⚠️ Securex évoque une application dès le 1er octobre 2026 (rétroactive) : à confirmer sur le texte du Moniteur si besoin. Le texte consolidé relu par Claude au lot 6 (refli.be) ne contenait pas encore cette modification, sans doute parce qu'il n'était pas encore à jour ⚠️.
 
 ## En bref
 

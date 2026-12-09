@@ -9,8 +9,9 @@
 
 - **Aujourd'hui, c'est la crèche elle-même qui paie un remplacement, sur son budget.** Aucune aide publique directe pour payer un remplacement ponctuel (maladie, absence courte) n'a été trouvée.
 - **Une seule exception, très étroite :** quand l'absence est due à une **formation qualifiante** reconnue au congé-éducation payé, le Fonds social MAE (CP 332) rembourse une partie du remplacement — maximum 35 €/h, plafonné à 120 h/an (180 h dans certains cas). Pas la maladie, qui est le cas principal de S7.
-- **Le prix de S7 dépend du volume.** Avec un coût flexi-job de 22 €/h et des frais fixes de 225 €/mois (hypothèse), S7 coûte 27,63 €/h à 40 h/mois, 23,88 €/h à 120 h/mois et 22,94 €/h à 240 h/mois. À faible volume, S7 coûte plus cher que l'intérim.
+- **Le prix de S7 dépend du volume.** Avec un coût flexi-job de 22 €/h et des frais fixes de 225 €/mois (hypothèse), S7 coûte 27,63 €/h à 40 h/mois, 23,88 €/h à 120 h/mois et 22,94 €/h à 240 h/mois. À faible volume, S7 coûte presque autant que l'intérim le moins cher (~28 €/h).
 - **La coordination payée rend le pilote impossible.** En pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée — sinon le prix explose. C'est le point à trancher avant de lancer S7.
+- **Qui emploie la remplaçante ?** Les chiffres de la section 2 décrivent un S7 employeur, ce qui demande un agrément d'agence d'intérim (`s7-juridique.md`). Dans la voie légère, la crèche emploie la remplaçante et S7 facture seulement son service : ce modèle reste à faire (note de Claude en tête de la section 2).
 
 ---
 
@@ -18,12 +19,13 @@
 
 ### 1.1. Réponse courte : la crèche, sur son budget
 
-Aucune aide publique trouvée qui paie directement la facture d'un remplacement ponctuel (maladie, absence courte) en crèche. Aujourd'hui, c'est la crèche elle-même qui paie — intérim (~28-37 €/h, lot 5), Accueil Assistance (25 €/h + 20 €/jour en 2026-2027), ou son propre CDD de remplacement. Pendant l'absence, la crèche continue souvent à payer le salaire de l'absente (salaire garanti, puis mutuelle) : elle paie donc **deux fois** — l'absente et la remplaçante. C'est pour ça que beaucoup de crèches ferment une section au lieu de remplacer.
+Aucune aide publique trouvée qui paie directement la facture d'un remplacement ponctuel (maladie, absence courte) en crèche. Aujourd'hui, c'est la crèche elle-même qui paie — intérim (~28-37 €/h, lot 5), Accueil Assistance (25 €/h + 20 €/jour en 2026-2027), ou son propre CDD de remplacement. Au début d'une maladie, la crèche paie souvent encore le salaire de l'absente (salaire garanti ; ensuite, c'est la mutuelle) : pendant ce temps, elle paie donc **deux fois** — l'absente et la remplaçante. C'est peut-être une des raisons pour lesquelles des crèches ferment une section au lieu de remplacer ⚠️ (hypothèse à vérifier en entretien).
 
 ⚠️ Aucune source officielle trouvée qui chiffre ce « double coût », ni qui dise quelle part des crèches remplace et quelle part ferme. À demander aux crèches en entretien, pas à inventer.
 
-Contexte : les subsides de l'ONE sont gelés en indexation en 2026 (le gouvernement de la FWB a décidé fin 2025 de geler l'indexation des subsides, alors que les rémunérations, elles, sont indexées — soit environ 2 % de perte pour les pouvoirs organisateurs). Les crèches subventionnées ont donc déjà un budget sous tension en 2026.
+Contexte ⚠️ (à confirmer) : les subsides de l'ONE seraient gelés en indexation en 2026 (le gouvernement de la FWB a décidé fin 2025 de geler l'indexation des subsides, alors que les rémunérations, elles, sont indexées — soit environ 2 % de perte pour les pouvoirs organisateurs). Les crèches subventionnées ont donc déjà un budget sous tension en 2026.
 Source : COSEGE, vademecum, fiche « Le subventionnement » — https://www.cosege.be/wp-content/uploads/2020/09/3.2-Le-subventionnement.pdf
+⚠️ Claude n'a pas pu lire ce PDF au lot 7, et son adresse date de 2020 : il faut une source officielle (budget de la FWB, ONE) avant de citer ce gel.
 
 ### 1.2. Les pistes vérifiées — une par une
 
@@ -64,13 +66,13 @@ Une crèche qui a une décision APE peut donc engager **son propre** remplaçant
 
 C'est la **seule aide trouvée qui paie réellement des heures de remplacement** — mais dans un cas très précis.
 
-La **Bourse Embauche Compensatoire** (conditions générales 2026-2027) finance une embauche mise en place pour compenser l'absence d'une personne en **formation qualifiante reconnue dans le cadre du congé-éducation payé (CEP)** : le Fonds prend en charge un coût salarial de **maximum 35 € par heure** de formation suivie, en déduisant le montant obtenu par le service congé-éducation payé. Volume maximum : **120 heures par année scolaire** (180 h si la formation est reconnue comme telle au CEP, par exemple si elle mène à un métier en pénurie, ou si la personne n'a pas le CESS).
+La **Bourse Embauche Compensatoire** (conditions générales 2026-2027) finance une embauche mise en place pour compenser l'absence d'une personne en **formation qualifiante reconnue dans le cadre du congé-éducation payé (CEP)** : le Fonds prend en charge un coût salarial de **maximum 35 € par heure** de formation suivie, en déduisant le montant obtenu par le service congé-éducation payé. Volume maximum : **120 heures par année scolaire** (180 h si la formation est reconnue comme telle au CEP, par exemple si elle mène à un métier en pénurie, ou si la personne n'a pas le CESS ; +25 % si la personne a au maximum le CESS). Parmi les façons de remplacer, le document cite aussi le « recours à un service externe de remplacement » et le « recours à une société d'intérim ». ✅ (PDF relu par Claude, lot 7)
 Source : APEF, « Bourse Embauche Compensatoire, conditions générales 2026-2027 » — https://apefasbl.org/app/uploads/2026/09/bourse-embauche-compensatoire-conditions-generales-2026-2027-v-18-09-26.pdf
 
 Le Fonds social MAE concerne les institutions de la CP 332 pour la petite enfance — crèches (milieux d'accueil collectifs), services d'accueil d'enfants, services d'accueil d'enfants malades à domicile et services d'accueil spécialisés.
 Source : APEF, bilan des projets pilotes VAE MAE 2018-2026 — https://apefasbl.org/app/uploads/2026/09/bilan-des-projets-pilotes-vae-mae-2018-2026-v-22-septembre-2026-1.pdf
 
-**Verdict : oui, mais étroit.** La bourse ne couvre pas la maladie, les congés, une vacance de poste, ni un remplacement « à la demande ». Une crèche ne peut donc pas l'utiliser pour payer S7 quand une puéricultrice est malade — qui est le cas principal de S7.
+**Verdict : oui, mais étroit.** La bourse ne couvre pas la maladie, les congés, une vacance de poste, ni un remplacement « à la demande ». Une crèche ne peut donc pas l'utiliser pour payer S7 quand une puéricultrice est malade — qui est le cas principal de S7. En revanche, pour une absence due à une formation, une crèche pourrait sans doute s'en servir pour payer S7 : le document accepte un service externe de remplacement.
 
 ### 1.3. Conséquence pour S7
 
@@ -87,11 +89,13 @@ Source : APEF, bilan des projets pilotes VAE MAE 2018-2026 — https://apefasbl.
 
 ## 2. Le prix de S7 — modèle en trois scénarios
 
+> **Note de Claude (relecture du lot 7) : qui emploie la remplaçante ?** Ce modèle décrit un S7 qui emploie lui-même les remplaçantes et refacture leurs heures aux crèches. C'est légal seulement si S7 devient une **agence d'intérim agréée** (ou un groupement d'employeurs) : sinon, c'est une mise à disposition interdite (loi du 24/07/1987, art. 31 ; voir `s7-juridique.md`, section 6). Dans la voie la plus légère (agence de placement), **c'est la crèche qui emploie** la flexi-jobber : elle paie son salaire (~22 €/h), signe le contrat et fait la Dimona. S7 ne paie donc pas ce salaire : il facture seulement son service (trouver la remplaçante, vérifier son dossier), et ce service doit couvrir ses propres frais (assurance RC, coordination). Le modèle de cette voie reste à faire.
+
 ### 2.1. Coût d'une heure de remplaçante
 
-| Statut de la remplaçante | Coût pour S7 | Source |
+| Statut de la remplaçante | Coût d'une heure pour l'employeur | Source |
 |---|---|---|
-| **Flexi-job** | **21 à 23 €/h** (base de calcul : 22 €/h) | ONSS, cotisation patronale 28 % (lot 5, vérifié par Claude) ✅ |
+| **Flexi-job** | **21 à 23 €/h** (base de calcul : 22 €/h) | Calcul illustratif du lot 5 ⚠️ ; la cotisation patronale de 28 % est vérifiée ✅ (ONSS) |
 | **Salariée (CDD de remplacement)** | ⚠️ À chiffrer | Barème D2 : environ 2 657 € brut/mois (offre IRSIA, août 2026) à 2 820 € brut/mois (CPAS de Mons) — le coût horaire chargé (charges patronales en plus) n'a pas été calculé ici : à chiffrer avec un secrétariat social avant de l'utiliser. |
 | **Intérim** | **~28 à 37 €/h** (estimé) | Lot 5, à confirmer par devis. C'est le prix le plus cher — S7 doit rester en dessous. |
 
@@ -132,8 +136,8 @@ Base de calcul : coût flexi-job **22 €/h** (milieu de la fourchette sourcée 
 \* Prix de vente suggéré = coût total + petite marge (1 à 2 €/h) pour imprévus et trésorerie. Hypothèse, pas un tarif décidé.
 
 **Lecture des scénarios :**
-- **Le volume décide de tout.** À 40 h/mois, les frais fixes pèsent 5,63 €/h et S7 coûte plus cher que l'intérim bas de fourchette (~28 €/h). À 240 h/mois, S7 tombe à ~23-25 €/h, sous l'intérim et proche d'Accueil Assistance (~27,50 €/h tout compris en 2026-2027).
-- **La coordination payée change tout.** Exemple illustratif (hypothèse, non sourcé) : si le coordinateur est payé 25 €/h chargé, 10 h/semaine = ~43 h/mois = ~1 075 €/mois de plus. Au scénario A, ça ajoute ~27 €/h — le prix deviendrait impossible. Au scénario C, ça ajoute ~4,50 €/h — le prix passerait à ~27-29 €/h. **Conclusion : en pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée, sinon S7 ne tient pas. C'est le point à trancher avant de lancer.**
+- **Le volume décide de tout.** À 40 h/mois, les frais fixes pèsent 5,63 €/h et S7 coûte presque autant que l'intérim le moins cher (27,63 €/h contre ~28 €/h ; ~28-30 €/h avec la marge). À 240 h/mois, S7 tombe à ~23-25 €/h, sous l'intérim et proche d'Accueil Assistance (~27,50 €/h tout compris en 2026-2027).
+- **La coordination payée change tout.** Exemple illustratif (hypothèse, non sourcé) : si le coordinateur est payé 25 €/h chargé, 10 h/semaine = ~43 h/mois = ~1 075 €/mois de plus. Au scénario A, ça ajoute ~27 €/h — le prix deviendrait impossible. Au scénario C, ça ajoute ~4,50 €/h — le coût passerait à ~27,40 €/h, et le prix à ~28,50-29,50 €/h avec la marge. **Conclusion : en pilote, la coordination doit être bénévole, portée par un fondateur non payé, ou subventionnée, sinon S7 ne tient pas. C'est le point à trancher avant de lancer.**
 - **L'assurance accidents du travail n'est pas dans ces chiffres** (§ 2.3) : elle ajoutera un petit pourcentage de la masse salariale. À ajouter dès qu'un devis existe.
 - **Le seul cas où un tiers paie une partie :** un remplacement pour formation CEP, via la Bourse Embauche Compensatoire du Fonds MAE (max 35 €/h moins le CEP, 120-180 h/an — § 1.2 d). Dans ce cas précis, une crèche pourrait accepter un prix S7 de ~28-30 €/h puisque le Fonds en rembourse une partie. Pour une maladie, elle paie tout.
 
@@ -153,9 +157,10 @@ Avec 225 €/mois de frais fixes (hypothèse) et une marge de 2 €/h sur le pri
 1. **Trois devis réels :** secrétariat social (pour des flexi-jobs CP 332), RC professionnelle (placement en crèche 0-3 ans), assurance accidents du travail (puéricultrice). Sans devis, les § 2.3-2.4 restent des hypothèses.
 2. **Base du coefficient ONE de 2,73 % :** trouver la circulaire ou l'arrêté de l'ONE qui définit la base de calcul, et confirmer la valeur en 2026.
 3. **Nouveau règlement Accueil Assistance 2026 :** le règlement lu s'arrête au 31/01/2026 ; confirmer le tarif normal 2026-2027 (25 €/h selon la page « Tarifs professionnels » relue par Claude).
-4. **Page « Avantage financier professionnels » d'Accueil Assistance :** URL exacte à fournir par Claude — page introuvable en l'état (voir `recherche/remplacements-existants.md`, § 1.2).
-5. **Question à poser aux crèches en entretien :** quand une puéricultrice est malade, remplacez-vous, fermez-vous une section, ou faites-vous autrement — et qui paie ? Aucune source officielle ne répond à ça (voir `entretiens/guide.md`, questions S7).
+4. **Page « Avantage financier » d'Accueil Assistance :** fait. Claude l'a trouvée au lot 7 : https://www.accueilassistance.be/avantage-financier-professionnels/ (voir `recherche/remplacements-existants.md`, § 1.2).
+5. **Question à poser aux crèches en entretien :** quand une puéricultrice est malade, remplacez-vous, fermez-vous une section, ou faites-vous autrement — et qui paie ? Aucune source officielle ne répond à ça (voir `entretiens/guide.md`, questions 2 et 4 et leurs relances).
 6. **Réforme APE 2027-2029 :** modalités non publiées à ce jour ; ne pas compter sur l'APE au-delà de 2026 dans un plan à 2-3 ans.
+7. **Faire le modèle de prix de la voie légère (placement) :** la crèche emploie la remplaçante et paie son salaire ; S7 facture son service, qui doit couvrir ses propres frais (assurance RC, coordination). Le comparer avec un partenariat avec une agence d'intérim (l'agence emploie et facture). Voir la note en tête de la section 2.
 
 ---
 

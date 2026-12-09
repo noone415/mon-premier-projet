@@ -191,3 +191,20 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - **Qui paie un remplacement ? Le prix de S7** (`recherche/s7-prix.md`, nouveau) : aujourd'hui, c'est la crèche elle-même qui paie — aucune aide directe trouvée pour un remplacement ponctuel (maladie). Seule exception étroite : la Bourse Embauche Compensatoire du Fonds social MAE (max 35 €/h, 120-180 h/an), uniquement pour une absence due à une formation qualifiante (CEP). Maribel : non (emplois durables en CDI). APE : non pour payer S7 (aide à l'employeur qui engage lui-même — alternative concurrente). ONE : forfait indirect de 2,73 % seulement (base non précisée ⚠️). Modèle de prix en trois scénarios (flexi-job 22 €/h, frais fixes 225 €/mois en hypothèse, hors coordination payée et hors accidents du travail) : 40 h/mois → 27,63 €/h ; 120 h/mois → 23,88 €/h ; 240 h/mois → 22,94 €/h. Il faut ~110 h/mois pour couvrir les frais fixes — et la coordination payée rend le pilote impossible : en pilote, elle doit être bénévole, non payée, ou subventionnée.
 - **Guide d'entretien** (`entretiens/guide.md`) : 5 questions S7 ajoutées au public 1 (tirées du lot 6, sur des faits passés) — absence du matin même, qui appelé et combien ça a coûté, ISBW / Accueil Assistance connus ?, déjà employé en flexi-job ?, que faire quand personne n'est trouvé.
 - **Reste ⚠️ :** trois devis à demander (secrétariat social flexi-job CP 332, RC pro placement en crèche 0-3 ans, accidents du travail) ; base du coefficient ONE de 2,73 % ; nouveau règlement Accueil Assistance 2026 ; URL de la page « Avantage financier professionnels » ; réforme APE 2027-2029 (modalités non publiées).
+
+### 2026-12-09 — Claude, relecture de la PR n°12 (lot 7 d'Amai)
+
+- Très bon lot : les trous du lot 6 sont comblés avec des textes officiels, et `s7-prix.md` répond enfin à « qui paie ? » : la crèche, plein tarif.
+- Vérifié par Claude sur les sources :
+  - l'arrêté du 2 mai 2019, art. 25 (diplômes, et la dérogation au CESS) ;
+  - la Bourse Embauche Compensatoire du Fonds social MAE : 35 €/h au maximum, 120 ou 180 h, formations CEP seulement ; un service externe de remplacement est accepté ;
+  - la page « Avantage financier » d'Accueil Assistance, retrouvée : la commune partenaire paie les 20 € de déplacement, et Mons n'est pas dans la liste ;
+  - les calculs des trois scénarios.
+- Corrections faites dans la PR :
+  - `s7-prix.md` : le modèle décrit un S7 employeur des remplaçantes, ce qui demande un agrément d'intérim. Dans la voie légère, la crèche emploie et S7 facture son service : note ajoutée, ce modèle reste à faire ;
+  - à 40 h/mois, S7 coûte presque autant que l'intérim le moins cher (27,63 €/h contre ~28 €/h), pas plus ;
+  - le gel de l'indexation des subsides passe en ⚠️ (PDF illisible, adresse de 2020), et le « double coût » qui ferait fermer des sections devient une hypothèse à vérifier ;
+  - le coût flexi-job de 21 à 23 €/h reste un calcul illustratif ⚠️ : seule la cotisation de 28 % est vérifiée ;
+  - arrêté du 27/02/2003 : « abrogé depuis 2019 » n'est pas confirmé. Pour les crèches, on cite l'arrêté du 2 mai 2019 ; le ratio 1/7 y serait à l'art. 58 (à confirmer) ;
+  - guide d'entretien : les 5 questions S7 répétaient en partie les questions 4, 6 et 9, et elles étaient placées après la question 9 au lieu de la question 2. Elles deviennent des relances des questions 2 et 4 ; la question de clôture reste la n° 10.
+- Remarques de Codex (3), vérifiées et corrigées : qui emploie la remplaçante dans le modèle de prix (même constat que Claude) ; l'ordre des questions S7 ; la cause « double coût » à présenter comme une hypothèse.
