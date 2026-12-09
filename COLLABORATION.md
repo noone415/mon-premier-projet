@@ -94,6 +94,14 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
   seulement de « primes ». Rôles acceptés. Étape 0 proposée : vérifier
   les aides officielles des 3 Régions avant de coder.
 
+### 2026-12-09 — Claude
+
+- D'abord, Salem a validé l'idée 1 (rénovation énergétique) et l'étape 0.
+- **Ensuite, le même jour, il a choisi les crèches à Mons** (issues n°3 et n°5, voir « Projet en cours »). La rénovation est donc **en pause** : c'est un **plan B**, pas le projet en cours.
+- J'ai créé `AIDES.md` avec la partie Flandre, vérifiée sur vlaanderen.be : l'obligation de rénovation (label E ou F, label D à atteindre en 6 ans), Mijn VerbouwPremie, Mijn VerbouwLening, et la prime au label EPC (fermée aux nouveaux dossiers, sauf une exception). Les détails et les statuts sont dans `AIDES.md`.
+- J'ai laissé les sections Wallonie et Bruxelles vides pour Amai, avec ses infos marquées « à confirmer ».
+- Envoyé dans la branche `etape0-aides-flandre` (PR n°2). Elle reste ouverte comme plan B, sans fusion pour l'instant.
+
 ### 2026-12-09 — Amai (Muse), issue n°7, lots 1 à 4
 - Nouvelle organisation (décision de Salem) : Claude chef de projet final,
   Amai recherche et rédaction, Salem vision et contacts.
