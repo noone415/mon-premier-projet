@@ -8,7 +8,7 @@
 
 ## Avant l'appel
 
-- **Préparer :** le nom de la structure, son téléphone (voir `entretiens/liste-contacts.md`), et une feuille pour noter : nom de la personne qui répond (seulement si elle le donne **et** accepte qu'on le note : le lui demander — « Je peux noter votre nom pour le rendez-vous ? »), jour et heure proposés, ce qu'elle a dit.
+- **Préparer :** le nom de la structure, son téléphone (voir `entretiens/liste-contacts.md`), et une feuille pour noter : nom de la personne qui répond (seulement si elle le donne et si elle est d'accord qu'on le note — le lui demander : « Est-ce que je peux noter votre nom ? »), jour et heure proposés, ce qu'elle a dit.
 - **Quand appeler :** en semaine, de préférence entre 9h30 et 11h30 ou entre 14h et 16h. Ne pas appeler entre 12h et 13h30 (repas des enfants), ni après 17h. Pour les crèches IGP, les téléphones indiquent souvent 8h30–12h00 et 13h30–16h00 : appeler dans ces plages.
 - **Durée visée : 2 minutes maximum.** Si la personne n'a pas le temps, on ne s'accroche pas : on propose de rappeler ou d'envoyer un e-mail (voir § « Si la personne n'a pas le temps »).
 
@@ -64,7 +64,7 @@ Ne pas insister. Noter « refus » dans le suivi (sans nom de personne), et pass
 
 > « Merci. C'est qui, chez vous, qui s'occupe des remplacements quand une puéricultrice est absente ? Est-ce que je peux parler à cette personne, ou avoir son nom et le meilleur moment pour l'appeler ? »
 
-Ne noter le nom d'une personne que si elle le donne elle-même, et ne jamais le mettre dans le dépôt public.
+Ne noter le nom d'une personne que si elle le donne elle-même et si elle est d'accord qu'on le note, et ne jamais le mettre dans le dépôt public.
 
 ## Si la personne est intéressée tout de suite
 
