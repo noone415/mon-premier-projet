@@ -26,7 +26,7 @@ Les 5 idées sont bonnes, mais pas dans le même ordre : **les entretiens d'abor
 
 ## 2. Commencer par les remplacements pendant les formations
 
-**Ce qui est fort.** C'est l'idée la plus solide des cinq : l'argent existe déjà. La Bourse Embauche Compensatoire du Fonds social MAE accepte le « recours à un service externe de remplacement » (vérifié ✅ dans le lot 11, texte officiel APEF lu en entier) — max 35 €/h moins le remboursement du congé-éducation payé, plafond 120 h/an. C'est planifié, la Dimona se fait la veille, sans stress. Et ça rôde le système avant les urgences du matin.
+**Ce qui est fort.** C'est l'idée la plus solide des cinq : l'argent pour payer le remplacement existe déjà (pour la crèche, via la Bourse). La Bourse Embauche Compensatoire du Fonds social MAE accepte le « recours à un service externe de remplacement » (vérifié ✅ dans le lot 11, texte officiel APEF lu en entier) — max 35 €/h moins le remboursement du congé-éducation payé, plafond 120 h/an. C'est planifié, la Dimona se fait la veille, sans stress. Et ça rôde le système avant les urgences du matin.
 
 **Ce qui est fragile.**
 - La Bourse ne couvre **que** les absences pour formation reconnue en congé-éducation payé — pas les congés, pas la maladie, pas les rendez-vous. Le marché « absences prévues » est donc plus petit que ce que le nom suggère.
@@ -94,7 +94,7 @@ Règles : une ligne par jour, même quand il ne se passe rien (un jour sans abse
 3. **Un mois de carnet + au moins 2 engagements concrets** de crèches (« on paierait », avec un montant, ou un 2e rendez-vous daté).
 4. **Dossier chiffré** (besoin, modèle ISBW, coût) — seulement après les chiffres.
 5. **Pitch à l'IGP, au CPAS ou à la Province** — seulement après le dossier.
-6. **En parallèle, préparer les remplacements pendant les formations** (Bourse MAE) — le seul cas où un tiers aide déjà à payer **la crèche**. Ce n'est pas un revenu de S7 : la Bourse rembourse la crèche, et les 2 à 4 €/h de S7 restent à valider en entretien. Rien ne démarre avant l'enregistrement de S7 (voir § 2).
+6. **En parallèle, préparer les remplacements pendant les formations** (Bourse MAE) — le seul cas où un tiers aide déjà à payer **la crèche**. Ce n'est pas un revenu de S7 : la Bourse rembourse la crèche, et les 2 à 4 €/h de S7 restent à valider en entretien. Rien ne démarre avant l'enregistrement de S7 (voir § 2). (Remarque Codex, PR #16.)
 
 ## Recherches « → À chercher »
 
