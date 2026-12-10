@@ -317,3 +317,5 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - Confidentialité :
   - une crèche de la liste est retirée de la version publique et gardée dans les notes privées de Salem (choix de Claude) ;
   - le 2e numéro de GSM d'une crèche privée est retiré : il pourrait être le téléphone personnel d'une gérante. Le GSM de la crèche de Cuesmes est gardé : il est publié par l'Intercommunale pour la crèche.
+- Remarques de Codex (4) corrigées par Claude : question du guide sur les absences prévues remplacée par une question sur ce qui s'est vraiment passé ; accord demandé avant de noter un nom au téléphone ; l'enregistrement d'agence de placement est un préalable à toute vente de S7 ; la Bourse MAE aide la crèche, ce n'est pas un revenu de S7.
+- Choix de Salem : la crèche de l'université reste dans la liste publique, avec ses coordonnées publiques (version d'Amai).

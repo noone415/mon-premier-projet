@@ -31,9 +31,9 @@ Les 5 idées sont bonnes, mais pas dans le même ordre : **les entretiens d'abor
 **Ce qui est fragile.**
 - La Bourse ne couvre **que** les absences pour formation reconnue en congé-éducation payé — pas les congés, pas la maladie, pas les rendez-vous. Le marché « absences prévues » est donc plus petit que ce que le nom suggère.
 - L'argent de la Bourse va à la **crèche**, pas à S7. S7 ne touche que son service de mise en relation (2 à 4 €/h, à tester). Il faut être clair là-dessus : on ne touche pas la Bourse.
-- La réserve de Claude est juste : pour une absence prévue, une crèche a le temps de s'organiser seule (contrat de remplacement, équipe). Notre service vaut peut-être moins pour elle. La question clé reste celle du guide : « Pour une absence prévue, est-ce que vous paieriez quelqu'un pour vous trouver la remplaçante ? »
+- La réserve de Claude est juste : pour une absence prévue, une crèche a le temps de s'organiser seule (contrat de remplacement, équipe). Notre service vaut peut-être moins pour elle. La question clé du guide demande ce qui s'est vraiment passé : « Pour cette absence prévue, avez-vous payé quelqu'un pour trouver la remplaçante ? » (corrigé après Codex : une intention ne prouve rien)
 
-**Pour que ça marche.** Vendre le service comme « on vous trouve la remplaçante **et** on vous aide avec le dossier Bourse » — la demande doit être faite avant le remplacement, et beaucoup de crèches ne connaissent pas la Bourse (la relance « connaissez-vous la Bourse ? » est déjà dans le guide, Q9). Commencer par les formations, oui — mais ne pas appeler ça « les absences prévues » en général : dire « les remplacements pendant les formations », c'est plus honnête et ça correspond à ce qui est payé.
+**Pour que ça marche.** Préalable obligatoire : S7 doit d'abord être **enregistré comme agence de placement** en Wallonie (décret du 3 avril 2009, art. 3, voir `recherche/s7-juridique.md`). Mettre des crèches en relation avec des remplaçantes qu'elles embauchent, c'est du recrutement et de la sélection : sans enregistrement, pas de vente. Ensuite, proposer le service comme « on vous trouve la remplaçante **et** on vous aide avec le dossier Bourse » — la demande doit être faite avant le remplacement, et beaucoup de crèches ne connaissent pas la Bourse (la relance « connaissez-vous la Bourse ? » est déjà dans le guide, Q9). Commencer par les formations, oui — mais ne pas appeler ça « les absences prévues » en général : dire « les remplacements pendant les formations », c'est plus honnête et ça correspond à ce qui est payé.
 
 ## 3. Les futurs mini-accueils seront de futurs clients
 
@@ -94,7 +94,7 @@ Règles : une ligne par jour, même quand il ne se passe rien (un jour sans abse
 3. **Un mois de carnet + au moins 2 engagements concrets** de crèches (« on paierait », avec un montant, ou un 2e rendez-vous daté).
 4. **Dossier chiffré** (besoin, modèle ISBW, coût) — seulement après les chiffres.
 5. **Pitch à l'IGP, au CPAS ou à la Province** — seulement après le dossier.
-6. **En parallèle, démarrer par les remplacements pendant les formations** (Bourse MAE) — le seul revenu qui existe déjà.
+6. **En parallèle, préparer les remplacements pendant les formations** (Bourse MAE) — le seul cas où un tiers aide déjà à payer **la crèche**. Ce n'est pas un revenu de S7 : la Bourse rembourse la crèche, et les 2 à 4 €/h de S7 restent à valider en entretien. Rien ne démarre avant l'enregistrement de S7 (voir § 2).
 
 ## Recherches « → À chercher »
 
