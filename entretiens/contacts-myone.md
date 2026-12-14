@@ -1,7 +1,7 @@
 # Contacts élargis via my.one — lot 12 (relance vers le 17 décembre 2026)
 
 > Préparation du 14 décembre 2026 (PR n°20). Coordonnées publiques génériques seulement.
-> **Correction du 14/12/2026 au soir :** cette liste n'est pas entièrement « nouvelle ». Le 10/12, l'e-mail pilote est parti à **22 structures** (22 adresses génériques différentes, avec cet objet ; d'autres envois avec un autre objet restent à confirmer par Salem) et a reçu **3 réponses** — pas 5 envois. Sur les 24 structures ci-dessous : **11 déjà contactées le 10/12, 2 à confirmer, 11 non contactées** (voir colonne « Déjà contactée le 10/12 »). Aucun premier contact 3B ne doit partir vers une structure déjà contactée ou à confirmer.
+> **Correction du 14/12/2026 au soir :** cette liste n'est pas entièrement « nouvelle ». Le 10/12, l'e-mail pilote est parti à **23 structures** (même objet pour les 23 ; aucun autre envoi crèches du 07 au 13/12 — éléments envoyés de Salem vérifiés par Orion le 14/12) et a reçu **3 réponses, donc 20 sans réponse** — pas 5 envois. Sur les 24 structures ci-dessous : **11 déjà contactées le 10/12, 2 à confirmer, 11 non contactées** (voir colonne « Déjà contactée le 10/12 »). Aucun premier contact 3B ne doit partir vers une structure déjà contactée ou à confirmer.
 
 # Contacts élargis Mons et environs — faits vérifiés (recherche du 14 décembre 2026)
 
@@ -47,7 +47,7 @@
 | 23 | Les P'tits Câlins | Maison communale d'accueil (CPAS) | 7050 Herchies (Jurbise) | 35 | 065/35.71.44 | creches@cpas-jurbise.be ⚠️ | Non | Premier contact 3B |
 | 24 | Au Jardin des Lutins | Crèche (CPAS) | 7050 Erbisoeul (Jurbise) | 70 | 065/38.89.80 | creches@cpas-jurbise.be | Non | Premier contact 3B |
 
-**Comptage e-mails :** 16 structures avec e-mail générique utilisable (dont 5 via l'adresse réseau IRSIA et 1 via la commune de Quévy, marqués ⚠️), 8 sans e-mail générique (dont 2 sans téléphone vérifié : n° 4 et 5). Avec la règle « tout par e-mail », ces 8 restent de côté.
+**Comptage e-mails :** 16 structures avec e-mail générique utilisable (dont 6 via l'adresse réseau IRSIA et 1 via la commune de Quévy, marqués ⚠️), 8 sans e-mail générique (dont 2 sans téléphone vérifié : n° 4 et 5). Avec la règle « tout par e-mail », ces 8 restent de côté.
 
 **Plan du 17/12, en adresses distinctes (pas en structures) :**
 - **Relance 3A : 11 structures, mais 6 adresses distinctes** — n° 3, n° 8, l'adresse réseau IRSIA pour les n° 9 à 14 (un seul e-mail réseau, pas six), n° 16, n° 17, et le n° 19 à l'adresse utilisée le 10/12 (autre adresse de la même crèche que celle du tableau ⚠️ : relancer dans le fil du 10/12, ne pas repartir sur l'adresse du tableau sans vérification).
@@ -179,4 +179,4 @@ Sources : https://my.one.be/milieu-accueil/6164 — « Maximum 70 enfants : De 0
 2. Téléphones directs des deux nouvelles crèches IRSIA (n° 12 Quaribouts, n° 14 Cabane d'Émile, ouvertes le 31/08/2026) et e-mail propre de plusieurs crèches IRSIA : passer par le réseau (065/45.09.81, creches@irsia.be).
 3. Contradictions ⚠️ signalées dans les fiches : places Minipousses (28/24) et Doux Rêveurs (56/54), téléphones Maison des Malices, Bas Flénu, Nid'Artistes, Petits Pas, numéros d'adresse Bambinade (8/6) et P'tits Filous (42/44), code postal Au Nid'Anges (7012/7010).
 4. E-mails hotmail/gmail de structure (n° 3, 17, 19) : génériques et publiés, mais à confirmer par un premier appel avant un envoi important.
-5. Envois du 10/12 : 22 structures avec l'objet vérifié dans les éléments envoyés, 3 réponses. D'autres envois avec un autre objet sont possibles : à confirmer par Salem. Statut des n° 15 et 18 à confirmer avant tout envoi.
+5. Envois du 10/12 : 23 structures, même objet, 3 réponses, 20 sans réponse (éléments envoyés de Salem du 07 au 13/12 vérifiés par Orion le 14/12 ; la 23e structure fait partie du lot 11, pas de cette liste). Statut des n° 15 et 18 à confirmer avant tout envoi.
