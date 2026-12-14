@@ -54,3 +54,11 @@ Source : https://emploi.belgique.be/fr/themes/contrats-de-travail/mise-dispositi
    - à l'**ONE** : « Une puéricultrice employée par le pouvoir organisateur peut-elle compter dans l'encadrement de plusieurs de ses milieux d'accueil, selon les jours ? Comment la déclarer dans l'inventaire du personnel (art. 86/1) ? »
 2. **Les réseaux concernés** (déjà contactés le 10/12, coordonnées publiques dans le dépôt) : l'IRSIA et l'Intercommunale Gabrielle Passelecq. À vérifier pour chacun : toutes ses crèches relèvent-elles de la même personne morale ?
 3. **Notre rôle reste le placement** : nous trouvons et vérifions les candidates, le réseau les emploie. Enregistrement comme agence de placement obligatoire avant (décret du 03/04/2009, art. 3).
+
+## Ajout du 14/12/2026 (Orion) : une autre exception légale, le « groupement d'employeurs »
+
+La page du SPF Emploi (https://emploi.belgique.be/fr/themes/contrats-de-travail/mise-disposition-de-travailleurs, lue le 14/12/2026 ✅) cite parmi les exceptions à l'interdiction : la mise à disposition **dans le cadre d'un groupement d'employeurs**, avec **autorisation préalable du Ministre de l'Emploi**.
+
+- Intérêt : ce serait peut-être la voie légale pour des crèches de **plusieurs employeurs différents** qui veulent partager des volantes (le cas ISBW, qu'on ne copie pas faute de base légale).
+- ⚠️ À confirmer : conditions exactes, délai, et si des crèches (asbl, communes, intercommunales) peuvent former un tel groupement. Aucun texte détaillé lu à ce stade.
+- Ce n'est pas notre service : nous restons une agence de placement. Rien n'est proposé à une crèche avant confirmation écrite.

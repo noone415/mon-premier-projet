@@ -21,7 +21,7 @@ Places Ouvertes aide les crèches de Mons à trouver une remplaçante vérifiée
 ### Les 9 règles
 
 **1. Votre crèche reste l'employeur.**
-La remplaçante est engagée par votre crèche, avec un contrat signé par vous. Nous ne la « prêtons » pas : en Belgique, la loi interdit de mettre du personnel à disposition d'une autre entreprise.
+La remplaçante est engagée par votre crèche, avec un contrat signé par vous. Nous ne la « prêtons » pas : en Belgique, le prêt de personnel à une autre entreprise est en principe interdit.
 
 **2. Nous serons enregistrés comme agence de placement avant de placer qui que ce soit.**
 Pour proposer des remplaçantes sans être leur employeur, il faut un enregistrement auprès de la Wallonie. Tant qu'il n'est pas obtenu, nous ne plaçons personne. Pendant ce temps, nous construisons le service avec les crèches pilotes.
@@ -59,7 +59,7 @@ Pendant le pilote, notre service est sans frais pour la crèche. Le salaire de l
 
 | Règle | Source | Statut |
 |---|---|---|
-| 1. La crèche reste l'employeur, pas de prêt de personnel | Loi du 24/07/1987, art. 31 : la mise à disposition de travailleurs à un utilisateur est interdite. Voir `recherche/s7-juridique.md` ; conséquences d'une mise à disposition illégale (nullité, CDI présumé, solidarité) notées dans `COLLABORATION.md` (relecture B10, lot 9). | ✅ |
+| 1. La crèche reste l'employeur, pas de prêt de personnel | Loi du 24/07/1987, art. 31 : la mise à disposition de travailleurs à un tiers (utilisateur) est interdite en principe, sauf exceptions prévues par la loi (intérim agréé, art. 32 avec autorisation de l'inspection, groupement d'employeurs, secteur public…). Source vérifiée le 14/12/2026 : https://emploi.belgique.be/fr/themes/contrats-de-travail/mise-disposition-de-travailleurs (correction d'Amai). Voir `recherche/s7-juridique.md` ; conséquences d'une mise à disposition illégale (nullité, CDI présumé, solidarité) notées dans `COLLABORATION.md` (relecture B10, lot 9). | ✅ |
 | 2. Enregistrement comme agence de placement | Décret wallon du 03/04/2009, art. 3. Démarche : https://wallonie.be/fr/demarches/se-faire-enregistrer-en-tant-quagence-de-placement. Voir `recherche/enregistrement-placement.md` (lot 12). Délai et coût : ⚠️ à confirmer au SPW. | ✅ (règle) / ⚠️ (délai) |
 | 3. Rien à payer pour la remplaçante | Décret du 03/04/2009, art. 10, §1er, 2° : ne demander aucune indemnité au travailleur — https://wallex.wallonie.be/eli/loi-decret/2009/04/03/2009201944/2026/04/01 | ✅ |
 | 4. Dossier vérifié (diplôme, casier, certificat médical) | AGCF du 02/05/2019 : casier art. 16 (modèle 2, moins de 6 mois), certificat médical art. 17, diplôme art. 23 et 25, dossier du personnel tenu par le pouvoir organisateur art. 56. Voir `recherche/dossier-remplacante.md`. | ✅ |
