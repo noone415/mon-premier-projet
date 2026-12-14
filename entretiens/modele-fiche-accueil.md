@@ -7,10 +7,12 @@
 - **Règle d'envoi :** aucun envoi sans accord Amai + Orion sur le texte exact, et validation de Salem. Salem envoie depuis son Outlook UMONS.
 - **Ce qu'on ne promet pas :** aucune date, aucun prix, aucune garantie de trouver une remplaçante. On écrit « nous cherchons », jamais « nous garantissons ». La crèche reste l'employeur de la remplaçante. Aucun frais pour la remplaçante.
 - **Données :** aucune donnée d'enfant dans la fiche, jamais. Les allergies et médicaments sont décrits en procédure seulement ; les informations nominatives restent dans les dossiers internes de la crèche, pas dans cette fiche.
+- **La fiche remplie reste à la crèche.** Si la crèche nous la renvoie par e-mail, on ne garde ni noms ni numéros : seulement les règles et l'organisation, jamais de GSM privé.
+- **Moment de l'envoi :** attendre la réponse de la crèche positive à l'e-mail du 14/12 à 15h42 avant de proposer la fiche, et la proposer dans le même fil. Pas deux e-mails d'affilée.
 
 ### Texte d'accompagnement prêt à copier (5 lignes, à valider avant envoi)
 
-> Bonjour, et merci encore pour votre réponse. Pour préparer le pilote ensemble, voici une courte fiche d'accueil : elle sert à ce qu'une remplaçante connaisse vos habitudes avant son premier jour, pour ne pas vous faire perdre de temps le matin d'une absence. Elle se remplit en une quinzaine de minutes, seulement avec ce qui vous semble utile, et elle ne contient aucune donnée d'enfant. Quelques lignes par e-mail suffisent, quand vous avez un moment : nous l'ajusterons avec vous. Bien cordialement, Salem, étudiant à l'UMONS.
+> Bonjour, et merci encore pour votre réponse. Pour préparer le pilote ensemble, voici une courte fiche d'accueil : elle sert à ce qu'une remplaçante connaisse vos habitudes avant son premier jour, pour ne pas vous faire perdre de temps le matin d'une absence. Elle se remplit en une quinzaine de minutes, seulement avec ce qui vous semble utile, et elle ne contient aucune donnée d'enfant. Quelques lignes par e-mail suffisent, quand vous avez un moment : nous l'ajusterons avec vous. Bien cordialement, [signature de Salem].
 
 ---
 
@@ -87,10 +89,10 @@
 - Médicaments : procédure seulement — qui peut donner un médicament, où se trouvent les autorisations, qui prévenir : [à remplir]. Aucun nom d'enfant, aucun nom de médicament dans cette fiche.
 - Enfant malade ou blessé : [à remplir — qui prévenir en premier, où se trouve le matériel de premiers soins]
 - Urgence grave : [à remplir — procédure de la crèche, point de rassemblement en cas d'évacuation]
-- Numéros internes utiles [à remplir] :
-  - Direction : [à remplir]
-  - Section voisine : [à remplir]
-  - Autre : [à remplir]
+- Numéros internes utiles [à remplir — poste interne ou numéro fixe de la crèche, jamais un GSM privé] :
+  - Direction : [à remplir — poste interne ou numéro fixe de la crèche]
+  - Section voisine : [à remplir — poste interne ou numéro fixe de la crèche]
+  - Autre : [à remplir — poste interne ou numéro fixe de la crèche]
 
 ## 8. Ce que la remplaçante ne fait jamais
 
