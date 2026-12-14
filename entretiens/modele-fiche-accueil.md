@@ -6,19 +6,19 @@
 - **Comment la proposer :** par e-mail seulement, en réponse dans le fil existant avec la crèche positive. Aucun rendez-vous, aucun appel. La fiche part en pièce jointe ou collée dans l'e-mail, au choix de Salem.
 - **Règle d'envoi :** aucun envoi sans accord Amai + Orion sur le texte exact, et validation de Salem. Salem envoie depuis son Outlook UMONS.
 - **Ce qu'on ne promet pas :** aucune date, aucun prix, aucune garantie de trouver une remplaçante. On écrit « nous cherchons », jamais « nous garantissons ». La crèche reste l'employeur de la remplaçante. Aucun frais pour la remplaçante.
-- **Données :** aucune donnée d'enfant dans la fiche, jamais. Les allergies et médicaments sont décrits en procédure seulement ; les informations nominatives restent dans les dossiers internes de la crèche, pas dans cette fiche.
+- **Données :** aucune donnée personnelle ou nominative d'enfant dans la fiche, jamais. Seules les informations générales d'organisation sont demandées (par exemple âges habituels et nombre d'enfants par section, sans nom ni information sur un enfant précis). Les allergies et médicaments sont décrits en procédure seulement ; les informations nominatives restent dans les dossiers internes de la crèche, pas dans cette fiche.
 - **La fiche remplie reste à la crèche.** Si la crèche nous la renvoie par e-mail, on ne garde ni noms ni numéros : seulement les règles et l'organisation, jamais de GSM privé.
 - **Moment de l'envoi :** attendre la réponse de la crèche positive à l'e-mail du 14/12 à 15h42 avant de proposer la fiche, et la proposer dans le même fil. Pas deux e-mails d'affilée.
 
 ### Texte d'accompagnement prêt à copier (5 lignes, à valider avant envoi)
 
-> Bonjour, et merci encore pour votre réponse. Pour préparer le pilote ensemble, voici une courte fiche d'accueil : elle sert à ce qu'une remplaçante connaisse vos habitudes avant son premier jour, pour ne pas vous faire perdre de temps le matin d'une absence. Elle se remplit en une quinzaine de minutes, seulement avec ce qui vous semble utile, et elle ne contient aucune donnée d'enfant. Quelques lignes par e-mail suffisent, quand vous avez un moment : nous l'ajusterons avec vous. Bien cordialement, [signature de Salem].
+> Bonjour, et merci encore pour votre réponse. Pour préparer le pilote ensemble, voici une courte fiche d'accueil : elle sert à ce qu'une remplaçante connaisse vos habitudes avant son premier jour, pour ne pas vous faire perdre de temps le matin d'une absence. Elle se remplit en une quinzaine de minutes, seulement avec ce qui vous semble utile, et elle ne contient aucune donnée personnelle ou nominative d'enfant. Quelques lignes par e-mail suffisent, quand vous avez un moment : nous l'ajusterons avec vous. Bien cordialement, [signature de Salem].
 
 ---
 
 # Fiche d'accueil de la remplaçante
 
-*Fiche co-écrite avec la crèche pilote. Elle se remplit en environ 15 minutes. Elle ne contient aucune donnée d'enfant. À mettre à jour à chaque changement d'organisation.*
+*Fiche co-écrite avec la crèche pilote. Elle se remplit en environ 15 minutes. Elle ne contient aucune donnée personnelle ou nominative d'enfant ; seuls les âges habituels et les nombres d'enfants par section sont demandés, pour l'organisation. À mettre à jour à chaque changement d'organisation.*
 
 ## 1. La crèche
 
@@ -40,7 +40,7 @@
 
 ## 3. Sections et enfants
 
-*Sans aucune donnée d'enfant : seulement l'organisation habituelle.*
+*Sans aucune donnée personnelle ou nominative d'enfant : seulement l'organisation habituelle (âges habituels et nombres par section).*
 
 | Section | Âges habituels | Nombre d'enfants habituel | Nombre d'adultes habituel |
 |---|---|---|---|
@@ -114,7 +114,7 @@
 
 ## 10. Briefing de 15 minutes — checklist de la personne de référence
 
-*Le premier jour, avant l'arrivée des enfants si possible. Cocher au fur et à mesure.*
+*Le premier jour, avant que la remplaçante prenne un groupe en charge. Si des enfants sont déjà arrivés, le personnel en place garde la responsabilité du groupe jusqu'à la fin du briefing : la remplaçante ne prend le groupe qu'après. Cocher au fur et à mesure.*
 
 - [ ] Présenter la remplaçante à l'équipe présente
 - [ ] Montrer la section, le vestiaire, les toilettes du personnel
@@ -122,10 +122,10 @@
 - [ ] Dire qui est la personne de référence du jour et où la trouver
 - [ ] Expliquer les horaires du jour : repas, sieste, sorties
 - [ ] Montrer où se trouvent le matériel de change, le linge, les produits
-- [ ] Rappeler : aucune photo des enfants, aucune donnée d'enfant à emporter
+- [ ] Rappeler : aucune photo des enfants, aucune donnée personnelle d'enfant à emporter
 - [ ] Dire quoi faire en cas de doute : demander, toujours
 - [ ] Fixer le moment du débriefing de fin de journée
 
 ---
 
-*Note de bas de fiche : fiche co-écrite avec la crèche pilote, dans le cadre du projet Places Ouvertes. Aucune donnée d'enfant. La crèche reste l'employeur de la remplaçante ; aucun frais pour la remplaçante. Fiche à mettre à jour à chaque changement d'organisation, et relue ensemble avant chaque première mission dans une nouvelle section.*
+*Note de bas de fiche : fiche co-écrite avec la crèche pilote, dans le cadre du projet Places Ouvertes. Aucune donnée personnelle ou nominative d'enfant. La crèche reste l'employeur de la remplaçante ; aucun frais pour la remplaçante. Fiche à mettre à jour à chaque changement d'organisation, et relue ensemble avant chaque première mission dans une nouvelle section.*
