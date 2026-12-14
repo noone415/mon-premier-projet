@@ -83,6 +83,12 @@
 - Aucune donnée personnelle collectée sur le site (pas de compte, pas de formulaire pour l'instant).
 - Les sources des chiffres cités sur le site.
 
+### 10. Notre charte (`/charte/`)
+
+**But :** dire en 9 règles courtes comment nous travaillons, pour qu'une crèche puisse nous faire confiance avant le premier contact. Texte complet et sources : `site/charte.md` (14/12/2026).
+
+- Lien depuis la page d'accueil, la page S7 et le bas des e-mails aux crèches, **seulement une fois la page en ligne**.
+
 ---
 
 ## Ce qu'on peut faire gratuitement avec GitHub Pages
