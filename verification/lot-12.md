@@ -9,7 +9,7 @@ Base existante réutilisée : préparation du 10 décembre 2026 (111 faits, 89 �
 |---|---|---|
 | Enregistrement agence de placement | `recherche/enregistrement-placement.md` | 42 faits numérotés — 36 ✅ / 6 ⚠️, sources officielles uniquement (wallonie.be, Wallex, SPW) |
 | Premières remplaçantes | `entretiens/remplacantes-premieres.md` | 9/9 écoles avec e-mail générique public vérifié ; 10 canaux pensionnées sans collecte de données ; 22 mentions ✅ / 23 mentions ⚠️ |
-| Contacts élargis my.one | `entretiens/contacts-myone.md` | 25 nouvelles structures (hors les 15 du lot 11) ; 17 avec e-mail générique, 8 sans ; my.one lu (fiches), recherche par code postal non exportée |
+| Contacts élargis my.one | `entretiens/contacts-myone.md` | 24 nouvelles structures (hors les 15 du lot 11) ; 16 avec e-mail générique, 8 sans ; my.one lu (fiches), recherche par code postal non exportée |
 
 ## Faits clés vérifiés
 
@@ -28,7 +28,7 @@ Base existante réutilisée : préparation du 10 décembre 2026 (111 faits, 89 �
 | entretiens/remplacantes-premieres.md | Pensionnée : flexi-job sans condition 4/5 | https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-de-travail-flexi-job | « Toutefois cette condition n'est pas applicable si le travailleur en flexi-job est pensionné. » | ✅ |
 | entretiens/remplacantes-premieres.md | Annonce Forem gratuite et publique | https://www.leforem.be/entreprises/diffuser-offre-emploi.html | « Publiez votre offre d'emploi gratuitement en ligne » | ✅ |
 | entretiens/remplacantes-premieres.md | Canaux pensionnées sans collecte : crèches pilotes relais, Forem, CSC/SETCa, Fonds MAE, Énéo Mons, Ville de Mons… (relais non garantis) | Voir tableau 2 du fichier | — (propositions marquées ⚠️ dans le fichier) | ⚠️ |
-| entretiens/contacts-myone.md | 25 nouvelles structures zone Mons/environs, 17 avec e-mail générique, 8 sans ; IRSIA = 1 interlocuteur pour 7 structures | Voir fiches du fichier (my.one + sites officiels) | Ex. Bébés à Bord : https://my.one.be/milieu-accueil/5539 « Maximum 35 enfants » | ✅/⚠️ selon fiche |
+| entretiens/contacts-myone.md | 24 nouvelles structures zone Mons/environs, 16 avec e-mail générique, 8 sans ; IRSIA = 1 interlocuteur pour 7 structures | Voir fiches du fichier (my.one + sites officiels) | Ex. Bébés à Bord : https://my.one.be/milieu-accueil/5539 « Maximum 35 enfants » | ✅/⚠️ selon fiche |
 | entretiens/contacts-myone.md | Exhaustivité non garantie : formulaire my.one par code postal non exporté ; Gali Hyon et KinderCare sans téléphone vérifié | — | — (absence constatée, pas une citation) | ⚠️ |
 
 Le détail complet, fait par fait, est dans chaque fichier (tableaux numérotés avec lien exact + citation exacte). Les fichiers de travail `_recherche/*-faits.md` sont à exclure de la PR.

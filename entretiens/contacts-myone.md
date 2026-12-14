@@ -6,6 +6,7 @@
 
 > Projet « Places Ouvertes » (Mons). Liste **nouvelle** pour une relance vers le 17 décembre 2026.
 > Les 15 structures déjà connues (lot 11 : Intercommunale Gabrielle Passelecq et ses 8 crèches, Les P'tits Génies UMONS, Les Enfantill'Âges, Le P'tit Jardin des Fées, Les Zamis de Wally, ALIS, Bébé Bulle) ne sont **pas** reprises ici.
+> Correction du 14/12/2026 (relecture Orion) : une structure déjà en contact avec nous a été retirée de cette liste « nouvelles » (25 → 24) ; les numéros mobiles (04xx) des n° 1, 2 et 6 ont été retirés (contact par e-mail uniquement, aucun appel).
 > **Règle respectée :** coordonnées publiques de structures uniquement. Aucun nom de particulier, aucun e-mail nominatif (les e-mails prénom.nom publiés sur my.one ou les sites communaux sont volontairement omis : contact par téléphone ou par l'adresse générique du réseau/commune quand elle existe).
 > ✅ = lu sur my.one ou un site officiel (commune, IRSIA, structure). ⚠️ = contradiction, source secondaire, ou point non vérifié sur my.one.
 
@@ -16,16 +17,16 @@
 - Aucune structure collective nouvelle trouvée à 7020 Maisières, 7021 Havré, 7024 Ciply, 7030 Saint-Symphorien, 7031 Villers-Saint-Ghislain, 7032 Spiennes, 7033 Cuesmes (hors crèche IGP déjà connue), 7034 Obourg, 7010 Flénu : on n'y trouve que des accueillant·e·s individuel·le·s des services déjà connus (ALIS/Bébé Bulle) et de l'accueil extrascolaire (hors sujet 0-3 ans). ⚠️ Ce constat repose sur la recherche web, pas sur l'export exhaustif my.one par code postal.
 - **Aucune halte-accueil** identifiée dans la zone dans les sources consultées (même constat que le lot 11 pour Mons).
 
-## Synthèse — 25 nouvelles structures
+## Synthèse — 24 nouvelles structures
 
 | # | Structure | Type | Commune / CP | Places | Téléphone public | E-mail générique |
 |---|---|---|---|---|---|---|
-| 1 | Bébés à Bord | Crèche privée non subventionnée | 7000 Mons | 35 | 0486/82.71.77 | — (nominatif seulement) |
-| 2 | Le Nid'Artistes | Maison d'enfants | 7000 Mons | 10 | 0477/67.48.41 ⚠️ | — (nominatif seulement) |
+| 1 | Bébés à Bord | Crèche privée non subventionnée | 7000 Mons | 35 | — (mobile retiré, e-mail uniquement) | — (nominatif seulement) |
+| 2 | Le Nid'Artistes | Maison d'enfants | 7000 Mons | 10 | — (mobile retiré, e-mail uniquement) | — (nominatif seulement) |
 | 3 | La Boîte à Malice | Maison d'enfants | 7011 Ghlin (Mons) | 21 | 065/84.27.08 | laboiteamalice5@hotmail.com |
 | 4 | Gali Hyon | Maison d'enfants ⚠️ | 7000 Mons (Hyon) | ? | non vérifié ⚠️ | — |
 | 5 | KinderCare | Maison d'enfants ⚠️ | 7012 Jemappes (Mons) | ? | non vérifié ⚠️ | — |
-| 6 | Au Nid'Anges | Co-accueil autonome | 7012 Flénu (Mons) ⚠️ | 8 ETP / 10 max | 0497/21.12.70 ⚠️ | — |
+| 6 | Au Nid'Anges | Co-accueil autonome | 7012 Flénu (Mons) ⚠️ | 8 ETP / 10 max | — (mobile retiré, e-mail uniquement) | — |
 | 7 | Les Coquins d'Abord | Crèche (ASBL Maison Marie Immaculée) | 7330 Saint-Ghislain | 42 | 065/78.90.92 | — (nominatif seulement) |
 | 8 | L'Île aux Enfants | Crèche communale | 7331 Baudour (Saint-Ghislain) | 12 | 065/64.10.30 | ileauxenfants@saint-ghislain.be |
 | 9 | La Bambinade (IRSIA) | Crèche intercommunale | 7330 Saint-Ghislain | 36 | 065/77.85.41 | creches@irsia.be (réseau) ⚠️ |
@@ -39,28 +40,27 @@
 | 17 | Maison d'enfants du Bas Flénu | Maison d'enfants communale (18-30 mois) | 7390 Quaregnon | 9 | 065/67.56.33 ⚠️ | maisondenfantsquaregnon@gmail.com |
 | 18 | Les Doux Rêveurs (AGAPE) | Crèche communale | 7370 Dour | 56 ⚠️ (54 selon commune) | 065/65.41.37 | lesdouxreveurs@asbl-agape.be |
 | 19 | Les P'tits Doux Rois (AGAPE) | Crèche communale | 7370 Dour | 56 | 065/65.92.84 | lespetitsdourois@hotmail.com ⚠️ |
-| 20 | Le Jardin d'Eden (Entraide Protestante) | Crèche | 7370 Dour | 18 | 065/75.12.39 | jardindeden@entraideprotestante.be |
-| 21 | Les P'tits Filous | Crèche communale | 7040 Quévy-le-Petit | 33 | 065/36.30.62 | — (nominatif seulement) |
-| 22 | Les Canaillous | Milieu d'accueil communal (18-30 mois) | 7040 Aulnois (Quévy) | 12 | via n° 21 : 065/36.30.62 | — (nominatif seulement) |
-| 23 | Les Écureuils | Milieu d'accueil communal (18-30 mois) | 7040 Bougnies (Quévy) | 9 | pas de fixe publié ⚠️ | administration@ac-quevy.be (commune) ⚠️ |
-| 24 | Les P'tits Câlins | Maison communale d'accueil (CPAS) | 7050 Herchies (Jurbise) | 35 | 065/35.71.44 | creches@cpas-jurbise.be ⚠️ |
-| 25 | Au Jardin des Lutins | Crèche (CPAS) | 7050 Erbisoeul (Jurbise) | 70 | 065/38.89.80 | creches@cpas-jurbise.be |
+| 20 | Les P'tits Filous | Crèche communale | 7040 Quévy-le-Petit | 33 | 065/36.30.62 | — (nominatif seulement) |
+| 21 | Les Canaillous | Milieu d'accueil communal (18-30 mois) | 7040 Aulnois (Quévy) | 12 | via n° 20 : 065/36.30.62 | — (nominatif seulement) |
+| 22 | Les Écureuils | Milieu d'accueil communal (18-30 mois) | 7040 Bougnies (Quévy) | 9 | pas de fixe publié ⚠️ | administration@ac-quevy.be (commune) ⚠️ |
+| 23 | Les P'tits Câlins | Maison communale d'accueil (CPAS) | 7050 Herchies (Jurbise) | 35 | 065/35.71.44 | creches@cpas-jurbise.be ⚠️ |
+| 24 | Au Jardin des Lutins | Crèche (CPAS) | 7050 Erbisoeul (Jurbise) | 70 | 065/38.89.80 | creches@cpas-jurbise.be |
 
-**Comptage e-mails :** 17 structures avec e-mail générique utilisable (dont 5 via l'adresse réseau IRSIA et 1 via la commune de Quévy, marqués ⚠️), 8 sans e-mail générique (contact téléphone, dont 2 sans téléphone vérifié : n° 4 et 5).
+**Comptage e-mails :** 16 structures avec e-mail générique utilisable (dont 5 via l'adresse réseau IRSIA et 1 via la commune de Quévy, marqués ⚠️), 8 sans e-mail générique (contact téléphone, dont 2 sans téléphone vérifié : n° 4 et 5).
 
-**Note réseaux :** l'IRSIA (n° 9 à 15) est un seul interlocuteur pour 6 crèches + 1 service d'accueillant·e·s dans la zone : un seul contact réseau (creches@irsia.be / 065/45.09.81 inscriptions) peut ouvrir toutes ces portes. Même logique AGAPE à Dour (n° 18-19), commune de Colfontaine (n° 16), commune de Quévy (n° 21-23), CPAS de Jurbise (n° 24-25).
+**Note réseaux :** l'IRSIA (n° 9 à 15) est un seul interlocuteur pour 6 crèches + 1 service d'accueillant·e·s dans la zone : un seul contact réseau (creches@irsia.be / 065/45.09.81 inscriptions) peut ouvrir toutes ces portes. Même logique AGAPE à Dour (n° 18-19), commune de Colfontaine (n° 16), commune de Quévy (n° 20-22), CPAS de Jurbise (n° 23-24).
 
 ## Fiches courtes
 
 ### Mons et sections
 
 **1. Bébés à Bord — 7000 Mons ✅**
-Crèche privée autorisée ONE, non subventionnée. Chemin à Baraques 4, 7000 Mons. 35 enfants max (3-36 mois), 7h15-18h. Tél. 0486/82.71.77 (numéro de la structure publié sur my.one). E-mail : nominatif seulement, non repris.
-Source : https://my.one.be/milieu-accueil/5539 — « Maximum 35 enfants : De 3 à 36 mois » ; « Téléphone 0486/82.71.77 ».
+Crèche privée autorisée ONE, non subventionnée. Chemin à Baraques 4, 7000 Mons. 35 enfants max (3-36 mois), 7h15-18h. Téléphone mobile retiré de cette liste (contact par e-mail uniquement). E-mail : nominatif seulement, non repris.
+Source : https://my.one.be/milieu-accueil/5539 — « Maximum 35 enfants : De 3 à 36 mois » ; « Téléphone mobile publié sur my.one, retiré ici ».
 
 **2. Le Nid'Artistes — 7000 Mons ✅/⚠️ téléphone**
-Maison d'enfants. Rue de la Poterie 37 rez, 7000 Mons. 10 enfants max (1-36 mois), 7h30-18h. Tél. my.one : 0477/67.48.41 (second numéro 0476/21.25.81). ⚠️ La cartographie Yapaka (ONE) donne un fixe différent : 065/62.14.27 — essayer le fixe d'abord, puis le mobile my.one. E-mail : nominatif seulement, non repris.
-Sources : https://my.one.be/milieu-accueil/7565 — « Maximum 10 enfants » ; « Téléphone 0477674841 ». https://cartographie.yapaka.be/contact/36154 — « Rue de la Poterie 37, 7000 Mons — 065/62.14.27 » ; « Maison d'enfants : structure autorisée par l'ONE ».
+Maison d'enfants. Rue de la Poterie 37 rez, 7000 Mons. 10 enfants max (1-36 mois), 7h30-18h. Téléphones retirés de cette liste (mobiles publiés sur my.one ; un fixe différent figure sur la cartographie Yapaka ⚠️) — contact par e-mail uniquement, aucun appel. E-mail : nominatif seulement, non repris.
+Sources : https://my.one.be/milieu-accueil/7565 — « Maximum 10 enfants » ; « Téléphone mobile publié sur my.one, retiré ici ». https://cartographie.yapaka.be/contact/36154 — « Rue de la Poterie 37, 7000 Mons » (téléphone retiré ici) ; « Maison d'enfants : structure autorisée par l'ONE ».
 
 **3. La Boîte à Malice — 7011 Ghlin ✅**
 Maison d'enfants (ASBL). Rue de l'Enseignement 2, 7011 Ghlin. 21 enfants max (0-36 mois), 7h30-18h. Tél. 065/84.27.08. E-mail générique de la structure : laboiteamalice5@hotmail.com.
@@ -75,7 +75,7 @@ Maison d'enfants repérée au lot 11. Rue de Quaregnon (Jem. II) 137, 7012 Mons 
 Sources : https://votrecreche.be/creches/mons — « KinderCare Rue de Quaregnon (Jem. II) 137, 7012 Mons Maison d'enfants ». https://be.welipro.com/c/kindercare-900548829 (annuaire BCE, secondaire).
 
 **6. Au Nid'Anges — Flénu ⚠️**
-Co-accueil autonome autorisé ONE (2 accueillantes). Avenue du Champ de Bataille 415 bte 1, 7012 Flénu selon le site de la structure (⚠️ le code postal officiel de Flénu est 7010 ; le site indique 7012). Capacité : 8 enfants ETP inscrits, 10 présents max, 7h30-17h30. Tél. publiés par la structure : 0497/21.12.70 et 0472/23.96.83 (mobiles de la structure ; pas de fixe, pas d'e-mail générique trouvé). ⚠️ Pas de fiche my.one retrouvée.
+Co-accueil autonome autorisé ONE (2 accueillantes). Avenue du Champ de Bataille 415 bte 1, 7012 Flénu selon le site de la structure (⚠️ le code postal officiel de Flénu est 7010 ; le site indique 7012). Capacité : 8 enfants ETP inscrits, 10 présents max, 7h30-17h30. Mobiles publiés par la structure retirés de cette liste (co-accueil autonome : numéros de particuliers possibles) ; pas de fixe, pas d'e-mail générique trouvé ⚠️. ⚠️ Pas de fiche my.one retrouvée.
 Source : https://aunidanges.sitew.be/ — « milieu d'accueil pour les enfants de 0 à 3 ans, autorisé par l'ONE » ; « Capacité d'accueil : 8 enfants équivalents temps plein inscrits ».
 
 ### Saint-Ghislain / Quiévrain / Quaregnon / Colfontaine — réseau IRSIA et autres
@@ -134,31 +134,28 @@ Sources : https://my.one.be/milieu-accueil/7306 — « Maximum 56 enfants » ; �
 Crèche communale gérée par l'ASBL AGAPE. Rue du Chêne Brûlé 40, 7370 Dour. 56 places, 7h-18h. Tél. 065/65.92.84 (second numéro communal : 065/66.57.86). E-mail générique de la structure : lespetitsdourois@hotmail.com ⚠️ (publié par Yapaka et l'annuaire provincial, pas sur my.one/commune : à confirmer par téléphone).
 Sources : https://www.communedour.be/vivreadour/education-enseignement/la-petite-enfance/les-doux-reveurs — « Les P'tits Doux Rois — Rue du Chêne Brûlé, 40 - 7370 Dour — Tél. : 065/65.92.84 — Capacité: 56 places ». https://cartographie.yapaka.be/contact/35027 — « 065/65.92.84 — lespetitsdourois@hotmail.com ».
 
-**20. Le Jardin d'Eden (Entraide Protestante) — 7370 Dour ✅**
-Crèche. Rue des Andrieux 178, 7370 Dour. 18 enfants max (3-36 mois), 6h-18h. Tél. 065/75.12.39. E-mail générique : jardindeden@entraideprotestante.be.
-Source : https://my.one.be/milieu-accueil/6999 — « Maximum 18 enfants : De 3 à 36 mois » ; « Téléphone 065/751239 » ; « E-mail jardindeden@entraideprotestante.be ».
 
 ### Quévy
 
-**21. Les P'tits Filous — 7040 Quévy-le-Petit ✅**
+**20. Les P'tits Filous — 7040 Quévy-le-Petit ✅**
 Crèche communale contrôlée et subventionnée ONE. Rue de Frameries 42, 7040 Quévy (⚠️ un marché public communal indique le n° 44). 33 places, une dizaine de puéricultrices. Tél. fixe de la structure : 065/36.30.62. E-mail : nominatif seulement, non repris.
 Source : https://www.quevy.be/vivre-a-quevy/education/acceuil-0-2-5-ans/nos-milieux-daccueil-communaux/les-ptits-filous — « Notre capacité d'accueil est de 33 places » ; « rue de Frameries 42 7040 Quévy ».
 
-**22. Les Canaillous — 7040 Aulnois (Quévy) ✅**
+**21. Les Canaillous — 7040 Aulnois (Quévy) ✅**
 Milieu d'accueil communal 18-30 mois, 7h-17h. Rue de Malplaquet 16, 7040 Aulnois. 12 places. Contact : via Les P'tits Filous (my.one rattache les inscriptions à la crèche Les P'tits Filous, tél. 065/36.30.62). E-mail : nominatif seulement, non repris. (Ne pas confondre avec Les Canailloux IRSIA de Quiévrain, n° 10.)
 Sources : https://my.one.be/milieu-accueil/4847 — « LES CANAILLOUS — Rue de Malplaquet 16, 7040 Aulnois » ; « Maximum 12 enfants : De 18 à 30 mois ». https://www.quevy.be/vivre-a-quevy/education/acceuil-0-2-5-ans/nos-milieux-daccueil-communaux/les-canaillous — « Notre capacité d'accueil est de 12 places ».
 
-**23. Les Écureuils — 7040 Bougnies (Quévy) ✅/⚠️ contact**
+**22. Les Écureuils — 7040 Bougnies (Quévy) ✅/⚠️ contact**
 Milieu d'accueil communal 18-30 mois, 7h-17h. Rue Louis Piérard 63, 7040 Bougnies. 9 places, 2 puéricultrices. ⚠️ Aucun téléphone fixe ni e-mail générique propre publié (seuls des contacts nominatifs, non repris) : passer par l'administration communale de Quévy, Rue de Pâturages 50, 7041 Givry, tél. 065/58.64.40, e-mail générique administration@ac-quevy.be.
 Source : https://www.quevy.be/vivre-a-quevy/education/acceuil-0-2-5-ans/nos-milieux-daccueil-communaux/les-ecureuils — « Notre capacité d'accueil est de 9 places » ; « Rue Louis Pierard 63 7040 Bougnies ».
 
 ### Jurbise
 
-**24. Les P'tits Câlins — 7050 Herchies (Jurbise) ✅/⚠️ e-mail**
-Maison communale d'accueil de l'enfance (CPAS de Jurbise). Place d'Herchies 1, 7050 Jurbise. 35 places. Tél. 065/35.71.44. E-mail générique creches@cpas-jurbise.be ⚠️ (publié sur la page communale de l'autre crèche du CPAS, n° 25 ; à confirmer pour Herchies).
+**23. Les P'tits Câlins — 7050 Herchies (Jurbise) ✅/⚠️ e-mail**
+Maison communale d'accueil de l'enfance (CPAS de Jurbise). Place d'Herchies 1, 7050 Jurbise. 35 places. Tél. 065/35.71.44. E-mail générique creches@cpas-jurbise.be ⚠️ (publié sur la page communale de l'autre crèche du CPAS, n° 24 ; à confirmer pour Herchies).
 Sources : https://cpas.jurbise.be/milieux-daccueil-de-la-petite-enfance/maison-communale-daccueil-de-lenfance-les-ptits-calins — « la capacité a atteint 35 places ». https://cartographie.yapaka.be/contact/36200 — « Place d'Herchies 1, 7050 Jurbise — 065/35.71.44 ».
 
-**25. Au Jardin des Lutins — 7050 Erbisoeul (Jurbise) ✅**
+**24. Au Jardin des Lutins — 7050 Erbisoeul (Jurbise) ✅**
 Crèche du CPAS de Jurbise. Servitude de la Drève 5, 7050 Erbisoeul. 70 enfants max (0-36 mois), 6h30-18h30. Tél. 065/38.89.80. E-mail générique : creches@cpas-jurbise.be.
 Sources : https://my.one.be/milieu-accueil/6164 — « Maximum 70 enfants : De 0 à 36 mois » ; « Téléphone 065/38.89.80 ». https://www.jurbise.be/ma-commune/social/c-p-a-s/milieux-daccueil-de-la-petite-enfance/creche-derbisoeul-au-jardin-des-lutins — « capacité d'accueil actuelle est de 70 places » ; « creches@cpas-jurbise.be ».
 
