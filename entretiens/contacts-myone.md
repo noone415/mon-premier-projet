@@ -1,7 +1,7 @@
 # Contacts élargis via my.one — lot 12 (relance vers le 17 décembre 2026)
 
 > Préparation du 14 décembre 2026 (PR n°20). Coordonnées publiques génériques seulement.
-> **Correction du 14/12/2026 au soir :** cette liste n'est pas entièrement « nouvelle ». Le 10/12, l'e-mail pilote est parti à **23 structures** (même objet pour les 23 ; aucun autre envoi crèches du 07 au 13/12 — éléments envoyés de Salem vérifiés par Orion le 14/12) et a reçu **3 réponses, donc 20 sans réponse** — pas 5 envois. Sur les 24 structures ci-dessous : **11 déjà contactées le 10/12, 2 à confirmer, 11 non contactées** (voir colonne « Déjà contactée le 10/12 »). Aucun premier contact 3B ne doit partir vers une structure déjà contactée ou à confirmer.
+> **Correction du 14/12/2026 au soir :** cette liste n'est pas entièrement « nouvelle ». Le 10/12, l'e-mail pilote est parti à **23 adresses e-mail** (pas 23 structures : 2 adresses réseau couvrent plusieurs crèches, l'IRSIA 6 et l'Intercommunale Gabrielle Passelecq 8) (même objet pour les 23 ; aucun autre envoi crèches du 07 au 13/12 — éléments envoyés de Salem vérifiés par Orion le 14/12) et a reçu **3 réponses, donc 20 adresses sans réponse** (6 de cette liste + 14 hors liste) — pas 5 envois. Sur les 24 structures ci-dessous : **11 déjà contactées le 10/12, 13 non contactées** (n° 15 et 18 vérifiés le 14/12 : pas dans les envois du 10/12) (voir colonne « Déjà contactée le 10/12 »). Aucun premier contact 3B ne doit partir vers une structure déjà contactée.
 
 # Contacts élargis Mons et environs — faits vérifiés (recherche du 14 décembre 2026)
 
@@ -18,7 +18,7 @@
 - Aucune structure collective nouvelle trouvée à 7020 Maisières, 7021 Havré, 7024 Ciply, 7030 Saint-Symphorien, 7031 Villers-Saint-Ghislain, 7032 Spiennes, 7033 Cuesmes (hors crèche IGP déjà connue), 7034 Obourg, 7010 Flénu : on n'y trouve que des accueillant·e·s individuel·le·s des services déjà connus (ALIS/Bébé Bulle) et de l'accueil extrascolaire (hors sujet 0-3 ans). ⚠️ Ce constat repose sur la recherche web, pas sur l'export exhaustif my.one par code postal.
 - **Aucune halte-accueil** identifiée dans la zone dans les sources consultées (même constat que le lot 11 pour Mons).
 
-## Synthèse — 24 structures (11 déjà contactées le 10/12, 2 à confirmer, 11 non contactées)
+## Synthèse — 24 structures (11 déjà contactées le 10/12, 13 non contactées)
 
 | # | Structure | Type | Commune / CP | Places | Téléphone public | E-mail générique | Déjà contactée le 10/12 | Suite le 17/12 |
 |---|---|---|---|---|---|---|---|---|
@@ -36,10 +36,10 @@
 | 12 | Les Quaribouts (IRSIA, ex-Bambinière) | Crèche intercommunale, ouverte 31/08/2026 | 7390 Quaregnon | 35 | 065/45.09.81 (inscriptions IRSIA) ⚠️ | creches@irsia.be (réseau) ⚠️ | Oui | Relance 3A |
 | 13 | Les Minipousses (IRSIA) | Crèche intercommunale | 7340 Colfontaine | 28 ⚠️ (24 selon commune) | 065/66.65.77 | creches@irsia.be (réseau) ⚠️ | Oui | Relance 3A |
 | 14 | La Cabane d'Émile (IRSIA) | Crèche intercommunale, ouverte 31/08/2026 | 7340 Colfontaine | 35 | 065/45.09.50 (siège IRSIA) ⚠️ | creches@irsia.be (réseau) ⚠️ | Oui | Relance 3A |
-| 15 | Les Petits Pas (IRSIA) | Service d'accueillant·e·s conventionné·e·s | Siège 7340 Colfontaine | ~15 accueillant·e·s | 065/45.09.75 ⚠️ | accueillantes@irsia.be ⚠️ | À confirmer | En attente de confirmation — aucun envoi |
+| 15 | Les Petits Pas (IRSIA) | Service d'accueillant·e·s conventionné·e·s | Siège 7340 Colfontaine | ~15 accueillant·e·s | 065/45.09.75 ⚠️ | accueillantes@irsia.be ⚠️ | Non (pas dans les envois du 10/12) | Aucun envoi : le réseau IRSIA est déjà relancé par son adresse réseau |
 | 16 | Les P'tits Loups | Maisons d'enfants communales (5 sites, 18-30 mois) | 7340 Colfontaine | 9 / site | 065/51.54.10 | petiteenfance.extrascolaire@colfontaine.be | Oui | Relance 3A |
 | 17 | Maison d'enfants du Bas Flénu | Maison d'enfants communale (18-30 mois) | 7390 Quaregnon | 9 | 065/67.56.33 ⚠️ | maisondenfantsquaregnon@gmail.com | Oui | Relance 3A |
-| 18 | Les Doux Rêveurs (AGAPE) | Crèche communale | 7370 Dour | 56 ⚠️ (54 selon commune) | 065/65.41.37 | lesdouxreveurs@asbl-agape.be | À confirmer | En attente de confirmation — aucun envoi |
+| 18 | Les Doux Rêveurs (AGAPE) | Crèche communale | 7370 Dour | 56 ⚠️ (54 selon commune) | 065/65.41.37 | lesdouxreveurs@asbl-agape.be | Non (pas dans les envois du 10/12) | Premier contact 3B |
 | 19 | Les P'tits Doux Rois (AGAPE) | Crèche communale | 7370 Dour | 56 | 065/65.92.84 | lespetitsdourois@hotmail.com ⚠️ | Oui | Relance 3A |
 | 20 | Les P'tits Filous | Crèche communale | 7040 Quévy-le-Petit | 33 | 065/36.30.62 | — (nominatif seulement) | Non | De côté (pas d'e-mail générique) |
 | 21 | Les Canaillous | Milieu d'accueil communal (18-30 mois) | 7040 Aulnois (Quévy) | 12 | via n° 20 : 065/36.30.62 | — (nominatif seulement) | Non | De côté (pas d'e-mail générique) |
@@ -51,8 +51,8 @@
 
 **Plan du 17/12, en adresses distinctes (pas en structures) :**
 - **Relance 3A : 11 structures, mais 6 adresses distinctes** — n° 3, n° 8, l'adresse réseau IRSIA pour les n° 9 à 14 (un seul e-mail réseau, pas six), n° 16, n° 17, et le n° 19 à l'adresse utilisée le 10/12 (autre adresse de la même crèche que celle du tableau ⚠️ : relancer dans le fil du 10/12, ne pas repartir sur l'adresse du tableau sans vérification).
-- **Premier contact 3B : 3 structures, mais 2 adresses distinctes** — n° 22 via l'administration communale de Quévy ⚠️, et une seule adresse CPAS de Jurbise pour les n° 23 et 24 (un seul e-mail, pas deux).
-- **À confirmer, aucun envoi le 17/12 sans confirmation :** n° 15 (même réseau IRSIA, autre adresse) et n° 18 (même ASBL AGAPE, autre adresse que le n° 19). Les traiter en 3B risquerait un doublon.
+- **Premier contact 3B : 4 structures, 3 adresses distinctes** — n° 18, n° 22 via l'administration communale de Quévy ⚠️, et une seule adresse CPAS de Jurbise pour les n° 23 et 24 (un seul e-mail, pas deux).
+- **N° 15 et 18 vérifiés le 14/12 (Orion) :** aucun des deux n'est dans les envois du 10/12. N° 15 : pas d'e-mail en plus (l'IRSIA est relancée par son adresse réseau). N° 18 : premier contact 3B (accord Amai + Orion).
 - **De côté :** n° 1, 2, 4, 5, 6, 7, 20 et 21 (pas d'e-mail générique).
 
 **Note réseaux :** l'IRSIA (n° 9 à 15) est un seul interlocuteur pour 6 crèches + 1 service d'accueillant·e·s dans la zone : un seul contact réseau (creches@irsia.be / 065/45.09.81 inscriptions) peut ouvrir toutes ces portes. Même logique AGAPE à Dour (n° 18-19), commune de Colfontaine (n° 16), commune de Quévy (n° 20-22), CPAS de Jurbise (n° 23-24).
@@ -179,4 +179,4 @@ Sources : https://my.one.be/milieu-accueil/6164 — « Maximum 70 enfants : De 0
 2. Téléphones directs des deux nouvelles crèches IRSIA (n° 12 Quaribouts, n° 14 Cabane d'Émile, ouvertes le 31/08/2026) et e-mail propre de plusieurs crèches IRSIA : passer par le réseau (065/45.09.81, creches@irsia.be).
 3. Contradictions ⚠️ signalées dans les fiches : places Minipousses (28/24) et Doux Rêveurs (56/54), téléphones Maison des Malices, Bas Flénu, Nid'Artistes, Petits Pas, numéros d'adresse Bambinade (8/6) et P'tits Filous (42/44), code postal Au Nid'Anges (7012/7010).
 4. E-mails hotmail/gmail de structure (n° 3, 17, 19) : génériques et publiés, mais à confirmer par un premier appel avant un envoi important.
-5. Envois du 10/12 : 23 structures, même objet, 3 réponses, 20 sans réponse (éléments envoyés de Salem du 07 au 13/12 vérifiés par Orion le 14/12 ; la 23e structure fait partie du lot 11, pas de cette liste). Statut des n° 15 et 18 à confirmer avant tout envoi.
+5. Envois du 10/12 : 23 adresses e-mail (pas 23 structures), même objet, 3 réponses, 20 adresses sans réponse : 6 de cette liste, 5 du lot 11, 9 hors des fichiers du dépôt (éléments envoyés de Salem vérifiés par Orion le 14/12 ; adresses gardées chez Salem). N° 15 et 18 : non contactés.
