@@ -322,3 +322,33 @@ Voir `CRECHES.md`, `ANALYSE.md` et l'issue n°7 (projet complet).
 - Choix de Salem : la crèche de l'université reste dans la liste publique, avec ses coordonnées publiques (version d'Amai).
 
 *Suite (Amai) : les 4 remarques Codex ont aussi été corrigées par Amai en parallèle (commit 348d6296) — les deux versions ont été fusionnées ensuite (commit suivant) : question du guide et enregistrement préalable dans la version de Claude, précision « l'argent pour payer le remplacement existe déjà (pour la crèche) » dans la version d'Amai. Les coordonnées publiques UMONS + mobile sont bien dans la liste (commit 3129316a, décision de Salem) : le retrait mentionné ci-dessus ne s'applique plus.*
+
+## Journal — Lot 12 (préparation, suite des recherches) — 2026-12-10
+
+Préparation locale uniquement (Salem : « continue des recherche et tes idees »), dans `mon-premier-projet-lot12/`. Rien n'est poussé sur GitHub, aucune PR, aucun commentaire. Base : main 2615d6bc (PR #16 lot 11 + PR #17 lot 11 bis fusionnées).
+
+### Contenu
+
+1. **Fermeture des ⚠️ du lot 11** (`recherche/fermeture-lot11.md`, 48 faits, 40 ✅ / 8 ⚠️) :
+   - (a) ISBW : mécanisme du service relais documenté en détail (employées par l'ISBW, qui garde toutes ses prérogatives d'employeur ; convention annuelle ; min. 15 jours réservés ; 168,30 €/jour en 2024 ; max 5 jours consécutifs ; réponse sous 24 h ; une relais jamais seule). 2025 : 29 milieux, 457 jours conventionnés, 446 prestés (89,7 %). Lancement 2015 confirmé (année seulement). Toujours ouverts : décision de création 2015, budget de départ 1956, qualification juridique (Chastre parle elle-même de « mise à disposition »).
+   - (b) Mini-accueils 2027 : cadre de l'appel à projets lu en entier (seul le PO d'un SAE peut candidater ; groupes de 2 à 4 ; ouverture 2027/2028). Porteur de chaque projet et dates exactes toujours non publiés. **Correction : 3 SAE dans le Mons-Borinage, pas 2** — Les Petits Pas (IRSIA, Colfontaine) s'ajoute à ALIS et Bébé Bulle.
+   - (c) Fonds MAE : le mot « facture » n'apparaît nulle part dans la Bourse Embauche Compensatoire (contrat + fiches de paie seulement) ; la Bourse Tutorat du même Fonds dit « fiches de paie ou factures » — indice fort, pas une preuve. Preuve exacte toujours ouverte.
+   - (d) Diplômées par an : confirmé comme non publié (IBEFE donne les inscrits : 667 temps plein, 23 alternance, 41 spécialisé).
+   - (e) APE 1,5 ETP/7 : la norme existe — arrêté ministériel du 29/06/2023, art. 7 — mais pour le Plan Équilibre / Plan Cigogne, pas spécifiquement les mini-accueils. Texte propre aux mini-accueils toujours ouvert.
+2. **Première vérification du top 3 de Claude n° 1 — remplacement des enseignant·e·s** (`recherche/remplacement-enseignants.md`, 22 faits, 18 ✅ / 4 ⚠️) : le « même moteur que S7 » ne tient qu'en partie — même forme de problème (absence, pénurie, diplômes, urgence), mais flexi-job exclu pour les enseignants (ministre Glatigny, 13/04/2026), remplacement désigné par le PO et payé par la FWB, et la FWB a déjà son propre pool (4 zones, 68 ETP, 1 632 périodes ; généralisation en projet avec mutualisation ~5 %). Reste une niche étroite : aide à l'appariement là où les pools n'existent pas (secondaire, zones sans pool). Les deux autres idées du top 3 (fracture numérique, métiers en pénurie) ne sont traitées qu'en une phrase chacune, comme demandé.
+3. **Trois nouvelles idées d'Amai pour S7** (`idees/nouvelles-idees-s7.md`, 38 faits, 30 ✅ / 8 ⚠️) : (1) « renfort volant » pour mini-accueils et SAE — FAIBLE (les SAE ont déjà leur réserve ; les mini-accueils n'ouvrent pas avant 2027) ; (2) S7 pour les maternelles de Mons — FAIBLE pour les institutrices, MOYEN pour les garderies du matin (accueil extrascolaire dès 6h30, norme 1/18, aucun concurrent à Mons) ; (3) « remplacement partagé » entre deux petites crèches voisines — MOYEN, la plus forte des trois (route légale : contrat de remplacement tournant art. 11ter pour les absences prévues ; mise à disposition art. 32 inutilisable le matin même).
+
+### Vérification
+
+`verification/recherches-suite.md` : **111 faits — 89 ✅ / 22 ⚠️** (tableau fusionné des 3 parties, calculs étape par étape, liste des non-vérifiés, avocat du diable). Corrections du vérificateur : prix Chastre confirmé (100 € + 25 €) ; « 15 accueillantes actives » IRSIA non retrouvé (⚠️) ; 5 % de mutualisation confirmé dans le CRIc du 13/04/2026, texte en projet ; « deux SAE » corrigé en trois dans `idees/nouvelles-idees-s7.md` ; « pool à Mons même » adouci en zone Hainaut-Sud.
+
+### 2026-12-14 — Amai, lot 12 suite (préparation locale, rien poussé)
+
+Salem a relancé le projet crèches le 2026-12-14 et validé la suite (répondre à la crèche positive, relancer la réservée avec le point « gratuit pendant le pilote », élargir les contacts via my.one avant la relance du 17 décembre, lancer le lot 12). Claude prévenu dans l'issue #7 (commentaire 7696631287).
+
+Préparation locale dans `mon-premier-projet-lot12/`, prête pour PR après vérification — **rien poussé sur GitHub, aucune PR, aucun commentaire, personne contacté** :
+
+1. **`recherche/enregistrement-placement.md`** — 42 faits (36 ✅ / 6 ⚠️), sources officielles uniquement (wallonie.be, Wallex, SPW) : enregistrement préalable obligatoire, un par service, projet = recrutement et sélection ; demande Mon Espace, numéro à durée indéterminée ; données art. 3 ; ne rien faire payer au travailleur ; rapport annuel supprimé depuis le 01/04/2026 ; sanctions art. 16. **Délai et coût : à confirmer au SPW** (aucune mention officielle trouvée ; ne pas écrire « gratuit »). 7 questions prêtes pour le SPW.
+2. **`entretiens/remplacantes-premieres.md`** — 9/9 écoles du vivier avec e-mail générique public vérifié ; 10 canaux pour toucher les pensionnées sans collecter de données (crèches pilotes relais en premier, annonce Forem gratuite, syndicats CSC/SETCa, Fonds MAE, Énéo Mons, Ville de Mons) ; 3 premières démarches avec messages types, sans promesse de date ni de prix.
+3. **`entretiens/contacts-myone.md`** — 25 nouvelles structures zone Mons/environs (hors les 15 du lot 11), 17 avec e-mail générique, 8 sans ; my.one lu en fiches, formulaire par code postal non exporté (exhaustivité ⚠️) ; IRSIA = 1 interlocuteur pour 7 structures.
+4. **`verification/lot-12.md`** — bilan + faits clés + incertitudes. Fichiers de travail `_recherche/*-faits.md` à exclure de la PR.
