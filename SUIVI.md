@@ -43,3 +43,9 @@
 - `COLLABORATION.md` (journal du travail, lots 1 à 9).
 - `verification/lot-8.md` et `verification/lot-9.md` (faits vérifiés, points ⚠️).
 - `recherche/s7-prix.md`, `recherche/s7-matin.md`, `recherche/groupement-employeurs.md`, `s8/blocages.md`.
+
+## Point au 14/12/2026 — contacts pilote (correction Amai)
+
+- **10/12 : e-mail pilote envoyé à 23 structures** (même objet pour les 23 ; aucun autre envoi crèches du 07 au 13/12 — éléments envoyés de Salem vérifiés par Orion le 14/12), **3 réponses, 20 sans réponse** : 1 positive (pilote potentielle), 1 réservée (budget + « trop petite », même crèche), 1 neutre (oriente vers my.one). Pas « 5 envois ».
+- **14/12 : réponses 01 (positive) et 02 (réservée) envoyées** par Salem via son Outlook UMONS, après accord Orion + Amai. Aucun appel ni rendez-vous, aucune date ni prix promis.
+- **17/12 :** relance 3A aux déjà-contactées et premier contact 3B aux nouvelles avec e-mail générique seulement, selon la colonne corrigée de `entretiens/contacts-myone.md` (PR n°20) : 3A = 11 structures / 6 adresses distinctes, 3B = 3 structures / 2 adresses distinctes, n° 15 et 18 en attente de confirmation, 8 structures sans e-mail générique de côté.
