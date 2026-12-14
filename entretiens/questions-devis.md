@@ -78,6 +78,7 @@ Pour obtenir un devis utile, il faut donner les mêmes informations à tout le m
 8. La **crèche** a-t-elle besoin d'une RC supplémentaire quand elle emploie une remplaçante trouvée par S7, ou son assurance actuelle suffit-elle ?
 9. Si S7 travaille **en partenariat avec une agence d'intérim** (c'est l'agence qui emploie la remplaçante), qui doit être assuré, et pour quoi ?
 10. Que faut-il vous donner pour faire un devis (nombre de crèches, nombre d'heures, nombre de remplaçant·e·s, chiffre d'affaires estimé) ?
+11. Quand une puéricultrice est **malade**, la crèche lui paie son salaire garanti pendant les premiers jours, et doit en plus payer une remplaçante. Existe-t-il une assurance qui **rembourse à l'employeur le salaire garanti en cas de maladie** (pas seulement en cas d'accident du travail) ? Combien coûte-t-elle pour une crèche de 10 à 20 personnes ? ⚠️ Nous n'en avons trouvé aucune : les produits que nous avons vus ne couvrent que les accidents.
 
 ---
 

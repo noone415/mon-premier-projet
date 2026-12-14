@@ -75,12 +75,34 @@ Source : APEF, bilan des projets pilotes VAE MAE 2018-2026 — https://apefasbl.
 
 **Verdict : oui, mais étroit.** La bourse ne couvre pas la maladie, les congés, une vacance de poste, ni un remplacement « à la demande ». Une crèche ne peut donc pas l'utiliser pour payer S7 quand une puéricultrice est malade — qui est le cas principal de S7. En revanche, pour une absence due à une formation, une crèche pourrait sans doute s'en servir pour payer S7 : le document accepte un service externe de remplacement.
 
+#### (e) L'aide « fin de carrière » de l'ONE : oui, mais seulement pour les crèches publiques et les congés des 50 ans et plus
+
+*Ajouté le 14/12/2026 par Orion (Claude), issue #7.*
+
+Depuis le 1er janvier 2024, les puéricultrices de **50 ans et plus** des milieux d'accueil **publics** (commune, CPAS, intercommunale) reçoivent des heures de congé en plus, **sans perte de salaire**, avec une **embauche compensatoire** obligatoire :
+- 15 h par an et par ETP de 50 à 54 ans ;
+- 30 h de 55 à 59 ans ;
+- 45 h à partir de 60 ans.
+
+L'ONE paie un subside qui sert « uniquement au remboursement de la rémunération des remplaçantes ». Sans remplaçante, il n'y a pas de subside.
+
+- **Base légale ✅ :** AGCF du 21/12/2023, art. 4 (enveloppe de 1,2 M€ par an) — https://gallilex.cfwb.be/sites/default/files/imports/51991_000.pdf ; AGCF du 11/04/2024 (M.B. 06/05/2024), art. 1er : le subside va aux pouvoirs organisateurs publics qui le demandent et prouvent les embauches compensatoires ; il est calculé avec le barème de l'AGCF du 01/12/2006 — https://gallilex.cfwb.be/document/pdf/52539_000.pdf ⚠️ (le contenu de l'art. 1er vient d'une lecture du PDF par un agent ; une 2e lecture a échoué, le PDF était inaccessible. À relire avant de citer mot pour mot).
+- **Toujours en vigueur en 2026 ✅ :** sur Gallilex, les fiches des deux arrêtés n'indiquent aucun « modifié par » ni « abrogé par » (vérifié le 14/12/2026) — https://gallilex.cfwb.be/textes-normatifs/52539 et https://gallilex.cfwb.be/textes-normatifs/51991. Le seul texte de 2026 qui touche l'arrêté de 2023 (AGCF du 17/07/2026, non-indexation) vise l'art. 3, pas l'art. 4.
+- **Explications ⚠️ (source secondaire) :** UVCW, 3 juin 2024 — https://uvcw.be/jeunesse/actus/art-8927. L'enveloppe est fermée : plus il y a de candidats, moins chacun reçoit. Le subside « ne remboursera pas l'entièreté des frais avancés par les communes » (lettre UVCW/Brulocalis du 11/04/2024). La candidature peut être refusée.
+- **Pas trouvé ⚠️ :** la date limite, le formulaire, le montant en euros par remplaçante. Ces informations sont sans doute dans la circulaire ONE du 26/04/2024, sur Inforum, que nous n'avons pas pu lire. À demander à l'ONE, par e-mail.
+- **Le privé (CP 332) n'y a pas droit.** Il a son propre système : un subside pour les embauches compensatoires (AGCF du 02/05/2019, art. 105 §4 et 110 §4, cités dans le préambule de l'AGCF de 2023 ✅) et le « Plan Tandem » (⚠️ FILE).
+
+**Verdict : oui, mais étroit.** Ce sont des **absences prévues** (congés de fin de carrière), pas la maladie. Mais pour une crèche **publique** de Mons, une remplaçante trouvée par S7 pour couvrir ces heures peut être payée en grande partie par l'ONE. C'est un argument concret pour les crèches publiques déjà dans notre liste (Intercommunale Gabrielle Passelecq, IRSIA, CPAS de Mons — `structures-mons.md`). ⚠️ Il faut d'abord confirmer qu'une remplaçante trouvée par une agence de placement, mais employée par la crèche, compte bien comme « embauche compensatoire ».
+
+**Assurance du « salaire garanti » (maladie) ⚠️ :** aucune assurance trouvée qui rembourse à l'employeur le salaire garanti en cas de **maladie** ordinaire. Les produits « salaire garanti » des courtiers ne couvrent que les accidents du travail. Exemple : « En cas de maladie, ce salaire reste intégralement à charge de l'employeur » (courtier Meuwese-Gulbis — https://www.meuwese-gulbis.be/fr/assurances-du-personnel). Cela ne prouve pas qu'un tel produit n'existe nulle part : la question est ajoutée pour l'assureur (`entretiens/questions-devis.md`, B, question 11).
+
 ### 1.3. Conséquence pour S7
 
 | Cas | Qui paie ? |
 |---|---|
 | Maladie, absence courte (le cas principal de S7) | **La crèche, plein tarif, sans tiers payeur.** |
 | Remplacement pour une formation qualifiante (CEP) | Le Fonds social MAE rembourse une partie : max 35 €/h (moins le CEP), 120 à 225 h/an par personne formée. |
+| Congés fin de carrière (50 ans et +) dans une crèche **publique** | Subside ONE (AGCF 11/04/2024) : rembourse le salaire des remplaçantes, enveloppe fermée de 1,2 M€/an (voir (e)). |
 | Congés (embauche compensatoire) | Forfait indirect de l'ONE (2,73 % des forfaits ✅, FAQ PRO.DIG.E 21/10/2026) — pas un remboursement par jour. |
 | La crèche engage elle-même un remplaçant | APE possible (aide à l'employeur), Maribel possible (poste durable en CDI) — ce sont des alternatives à S7, pas son financement. |
 
