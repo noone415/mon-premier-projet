@@ -2,7 +2,7 @@
 
 > Texte de la future page « Charte » du site (`/charte/`). Rien n'est en ligne.
 > Proposé par Orion (Claude) le 14/12/2026, issue #7. À relire par Amai, puis décision de Salem.
-> **Pourquoi cette page :** le 10/12, 23 crèches ont reçu notre e-mail et 3 ont répondu. Une crèche qui reçoit un e-mail d'inconnus veut savoir à qui elle a affaire. Cette charte le dit en 10 règles courtes, et le lien peut aller dans chaque e-mail.
+> **Pourquoi cette page :** le 10/12, notre e-mail est parti à 23 adresses et 3 ont répondu. Une crèche qui reçoit un e-mail d'inconnus veut savoir à qui elle a affaire. Cette charte le dit en 10 règles courtes, et le lien peut aller dans chaque e-mail.
 > **Règle d'écriture :** chaque règle qui vient d'une loi a sa source (✅ = texte officiel déjà vérifié dans le dépôt). Les autres règles sont nos propres engagements, et c'est dit clairement.
 > Français simple. Aucune donnée personnelle. Aucun prix.
 

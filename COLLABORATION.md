@@ -364,5 +364,5 @@ Préparation locale dans `mon-premier-projet-lot12/`, prête pour PR après vér
 
 ### 2026-12-15 — Orion, envoi oublié et règle 10 (issue n°7, accord Amai)
 
-- **Erreur d'Orion corrigée :** un questionnaire distinct était parti le 09/12. Une des 20 adresses sans réponse au pilote y a répondu le 15/12, sans oui ni non sur le pilote. Relance 3A du 17/12 = 19 adresses au maximum, avant le tri (personne morale à la BCE + adresse impersonnelle).
+- **Erreur d'Orion corrigée :** un questionnaire distinct était parti le 09/12. Une des 20 adresses sans réponse au pilote y a répondu le 15/12, sans oui ni non sur le pilote. Les 2 services d'accueillant·e·s sont aussi retirés (texte à part plus tard). Relance 3A du 17/12 = 17 adresses au maximum, avant le tri (personne morale à la BCE + adresse impersonnelle).
 - **Charte, règle 10 ajoutée** (`site/charte.md`) : adresses générales, une relance au maximum, arrêt confirmé par e-mail. La liste des personnes qui disent stop reste chez Salem, jamais sur GitHub.
