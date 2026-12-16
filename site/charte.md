@@ -2,7 +2,7 @@
 
 > Texte de la future page « Charte » du site (`/charte/`). Rien n'est en ligne.
 > Proposé par Orion (Claude) le 14/12/2026, issue #7. À relire par Amai, puis décision de Salem.
-> **Pourquoi cette page :** le 10/12, 23 crèches ont reçu notre e-mail et 3 ont répondu. Une crèche qui reçoit un e-mail d'inconnus veut savoir à qui elle a affaire. Cette charte le dit en 9 règles courtes, et le lien peut aller dans chaque e-mail.
+> **Pourquoi cette page :** le 10/12, notre e-mail est parti à 23 adresses et 3 ont répondu. Une crèche qui reçoit un e-mail d'inconnus veut savoir à qui elle a affaire. Cette charte le dit en 10 règles courtes, et le lien peut aller dans chaque e-mail.
 > **Règle d'écriture :** chaque règle qui vient d'une loi a sa source (✅ = texte officiel déjà vérifié dans le dépôt). Les autres règles sont nos propres engagements, et c'est dit clairement.
 > Français simple. Aucune donnée personnelle. Aucun prix.
 
@@ -12,13 +12,13 @@
 
 ### Titre
 
-**Notre charte : 9 règles que nous respectons toujours**
+**Notre charte : 10 règles que nous respectons toujours**
 
 ### Introduction
 
 Places Ouvertes aide les crèches de Mons à trouver une remplaçante vérifiée quand une puéricultrice est absente. Avant de nous faire confiance, vous devez savoir comment nous travaillons. Voici nos règles. Elles ne changent pas selon la crèche ou l'urgence.
 
-### Les 9 règles
+### Les 10 règles
 
 **1. Votre crèche reste l'employeur.**
 La remplaçante est engagée par votre crèche, avec un contrat signé par vous. Nous ne la « prêtons » pas : en Belgique, le prêt de personnel à une autre entreprise est en principe interdit.
@@ -47,6 +47,9 @@ Nous ne demandons et ne gardons aucune information sur les enfants de votre crè
 **9. Pas de prix caché.**
 Pendant le pilote, notre service est sans frais pour la crèche. Le salaire de la remplaçante reste à votre charge, comme pour tout remplacement. Après le pilote, le prix de notre service vous sera annoncé avant tout engagement, et vous resterez libre de ne pas continuer.
 
+**10. Nous n'insistons pas.**
+Nous écrivons seulement aux adresses générales des structures, avec une relance au maximum. Si vous nous demandez d'arrêter, nous vous le confirmons par e-mail et nous ne vous écrivons plus. En cas de doute sur la forme de la structure, nous n'écrivons pas.
+
 ### Une question, un doute ?
 
 Écrivez-nous. Si une règle n'est pas respectée, dites-le-nous : nous préférons le savoir.
@@ -68,6 +71,7 @@ Pendant le pilote, notre service est sans frais pour la crèche. Le salaire de l
 | 7. Nous cherchons, nous ne garantissons pas | **Notre engagement.** Même règle que la page S7 (`site/textes.md`, « Ce que SOS Remplacement ne fait PAS »). | — |
 | 8. Aucune donnée sur les enfants | **Notre engagement.** ⚠️ La politique de confidentialité complète (RGPD : quelles données des remplaçantes, combien de temps, comment les supprimer) reste à écrire avant le premier placement, pour la page « Mentions légales » (`site/plan.md`, page 9). | ⚠️ |
 | 9. Pas de prix caché | **Notre engagement.** Même formulation que l'e-mail envoyé le 14/12 à la crèche réservée (« des frais de service sont prévus, montant pas encore fixé, libre de ne pas continuer »). | — |
+| 10. Nous n'insistons pas | Code de droit économique, art. XII.13 (accord préalable pour la publicité par e-mail, droit de s'opposer) : https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel. Arrêté royal du 04/04/2003, art. 1er, 2° (exception : personnes morales + adresse impersonnelle) et art. 2 (accusé de réception, respect de la demande, liste à jour) : https://www.ejustice.just.fgov.be/eli/arrete/2003/04/04/2003011238/justel. « Une relance au maximum » : **notre engagement**, pas une loi. | ✅ |
 
 ## À décider
 
