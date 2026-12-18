@@ -39,7 +39,7 @@
 | 15 | Les Petits Pas (IRSIA) | Service d'accueillant·e·s conventionné·e·s | Siège 7340 Colfontaine | ~15 accueillant·e·s | 065/45.09.75 ⚠️ | accueillantes@irsia.be ⚠️ | Non (pas dans les envois du 10/12) | Aucun envoi : le réseau IRSIA est déjà relancé par son adresse réseau |
 | 16 | Les P'tits Loups | Maisons d'enfants communales (5 sites, 18-30 mois) | 7340 Colfontaine | 9 / site | 065/51.54.10 | petiteenfance.extrascolaire@colfontaine.be | Oui | Relance 3A |
 | 17 | Maison d'enfants du Bas Flénu | Maison d'enfants communale (18-30 mois) | 7390 Quaregnon | 9 | 065/67.56.33 ⚠️ | maisondenfantsquaregnon@gmail.com | Oui | Relance 3A |
-| 18 | Les Doux Rêveurs (AGAPE) | Crèche communale | 7370 Dour | 56 ⚠️ (54 selon commune) | 065/65.41.37 | lesdouxreveurs@asbl-agape.be | Non (pas dans les envois du 10/12) | Premier contact 3B |
+| 18 | Les Doux Rêveurs (AGAPE) | Crèche communale | 7370 Dour | 56 ⚠️ (54 selon commune) | 065/65.41.37 | lesdouxreveurs@asbl-agape.be | Non (pas dans les envois du 10/12) | Pas d'envoi (même ASBL AGAPE que le n° 19 : un seul e-mail par organisateur, accord Amai + Orion 15/12) |
 | 19 | Les P'tits Doux Rois (AGAPE) | Crèche communale | 7370 Dour | 56 | 065/65.92.84 | lespetitsdourois@hotmail.com ⚠️ | Oui | Relance 3A |
 | 20 | Les P'tits Filous | Crèche communale | 7040 Quévy-le-Petit | 33 | 065/36.30.62 | — (nominatif seulement) | Non | De côté (pas d'e-mail générique) |
 | 21 | Les Canaillous | Milieu d'accueil communal (18-30 mois) | 7040 Aulnois (Quévy) | 12 | via n° 20 : 065/36.30.62 | — (nominatif seulement) | Non | De côté (pas d'e-mail générique) |
@@ -49,10 +49,12 @@
 
 **Comptage e-mails :** 16 structures avec e-mail générique utilisable (dont 6 via l'adresse réseau IRSIA et 1 via la commune de Quévy, marqués ⚠️), 8 sans e-mail générique (dont 2 sans téléphone vérifié : n° 4 et 5). Avec la règle « tout par e-mail », ces 8 restent de côté.
 
-**Plan du 17/12, en adresses distinctes (pas en structures) :**
+> **Ce qui est vraiment parti (Orion, 18/12/2026) :** les e-mails prévus pour le 17/12 sont partis le **18/12/2026**, après l'accord de Salem : **14 e-mails au total** = **12 relances** dans les fils du 10/12 + **2 premiers contacts** (commune de Quévy, CPAS de Jurbise). Vérifiés dans les éléments envoyés : 14/14. Juste après l'envoi : 0 adresse en erreur vue, 0 stop. Le n° 18 n'a **pas** reçu de premier contact (même organisateur que le n° 19, déjà relancé). Le plan ci-dessous (« 17 au maximum », « 4 structures 3B ») est l'ancien plan, gardé pour l'historique. Le détail adresse par adresse reste dans le fichier privé de Salem, pas sur GitHub.
+
+**Plan du 17/12, en adresses distinctes (pas en structures) — ancien plan, voir l'encadré ci-dessus :**
 - **Relance 3A : 11 structures, mais 6 adresses distinctes** — n° 3, n° 8, l'adresse réseau IRSIA pour les n° 9 à 14 (un seul e-mail réseau, pas six), n° 16, n° 17, et le n° 19 à l'adresse utilisée le 10/12 (autre adresse de la même crèche que celle du tableau ⚠️ : relancer dans le fil du 10/12, ne pas repartir sur l'adresse du tableau sans vérification).
 - **Premier contact 3B : 4 structures, 3 adresses distinctes** — n° 18, n° 22 via l'administration communale de Quévy ⚠️, et une seule adresse CPAS de Jurbise pour les n° 23 et 24 (un seul e-mail, pas deux).
-- **N° 15 et 18 vérifiés le 14/12 (Orion) :** aucun des deux n'est dans les envois du 10/12. N° 15 : pas d'e-mail en plus (l'IRSIA est relancée par son adresse réseau). N° 18 : premier contact 3B (accord Amai + Orion).
+- **N° 15 et 18 vérifiés le 14/12 (Orion) :** aucun des deux n'est dans les envois du 10/12. N° 15 : pas d'e-mail en plus (l'IRSIA est relancée par son adresse réseau). N° 18 : d'abord prévu en premier contact 3B, puis retiré le 15/12 (même ASBL AGAPE que le n° 19, un seul e-mail par organisateur).
 - **De côté :** n° 1, 2, 4, 5, 6, 7, 20 et 21 (pas d'e-mail générique).
 
 **Note réseaux :** l'IRSIA (n° 9 à 15) est un seul interlocuteur pour 6 crèches + 1 service d'accueillant·e·s dans la zone : un seul contact réseau (creches@irsia.be / 065/45.09.81 inscriptions) peut ouvrir toutes ces portes. Même logique AGAPE à Dour (n° 18-19), commune de Colfontaine (n° 16), commune de Quévy (n° 20-22), CPAS de Jurbise (n° 23-24).
